@@ -1,0 +1,107 @@
+symptom,response
+headache,"Rest in a quiet room, hydrate well, and consider OTC pain relief. Persistent or severe headaches require medical check-up."
+fever,"Monitor your temperature, drink fluids, and rest. If fever > 38.5°C or lasts longer than 48 hours, see a doctor."
+cough,"Warm fluids, honey, steam inhalation, and throat lozenges may help. If cough is severe or accompanied by breathlessness, consult a doctor."
+cold,"Stay warm, rest, drink fluids, and consider saline nasal drops. Most common colds resolve within a week."
+stomachache,"Avoid spicy or fatty foods, drink warm water, and rest. If pain is severe or persistent, seek medical advice."
+nausea,"Sip clear fluids, try ginger or mint, eat bland foods. If accompanied by persistent vomiting, consult a doctor."
+dizziness,"Sit or lie down immediately, hydrate, and avoid sudden movements. If recurrent, seek medical evaluation."
+fatigue,"Ensure regular sleep, balanced diet, and light exercise. Persistent fatigue should be evaluated by a healthcare provider."
+sore throat,"Gargle with warm saltwater, use throat lozenges, stay hydrated. See a doctor if pain is severe or there is difficulty swallowing."
+back pain,"Maintain good posture, try gentle stretches and short walks; apply heat or cold. See a physiotherapist or doctor for chronic pain."
+insomnia,"Keep a consistent sleep schedule, avoid screens before bed, reduce caffeine intake, and try relaxation techniques."
+anxiety,"Practice deep breathing, mindfulness, regular exercise, and talk to someone you trust. Seek professional help if it interferes with daily life."
+stress,"Take breaks, try breathing exercises, prioritize sleep and exercise. Consider counseling for persistent stress."
+allergy,"Avoid known triggers, use antihistamines as needed. Severe allergic reactions (swelling, breathing difficulty) need emergency care."
+rash,"Keep the skin clean and dry, avoid scratching, and apply soothing emollients. If rash spreads, is painful, or has fever, see a doctor."
+burn,"Cool the burn with running water for 10–20 minutes, cover lightly with sterile dressing, and seek medical help for severe burns."
+cut,"Clean gently with water, apply antiseptic, and bandage. Deep cuts may require stitches—see a clinician."
+bleeding,"Apply firm pressure with a clean cloth and elevate the wound. If bleeding doesn't stop or is heavy, seek emergency care."
+sprain,"Follow RICE: Rest, Ice, Compression, Elevation, and gradually rehabilitate with physiotherapy if needed."
+fracture,"Immobilize the limb, avoid movement, and seek immediate medical attention—do not try to realign the fracture yourself."
+chest pain,"Chest pain can be serious—stop activity, sit upright, call emergency services immediately if severe or accompanied by breathlessness."
+shortness of breath,"Sit upright, use prescribed inhalers if applicable, and seek emergency care if severe or sudden."
+vomiting,"Sip small amounts of clear fluid, rest, and avoid solid food until vomiting subsides. Persistent vomiting needs medical review."
+diarrhea,"Take ORS or electrolyte solutions, avoid dairy and fatty foods, and maintain hydration; seek care if bloody or prolonged."
+constipation,"Increase fiber, water intake, and physical activity; use gentle laxatives only if recommended by a clinician."
+indigestion,"Eat smaller meals, avoid spicy or fatty foods, and avoid lying down after meals. Antacids may provide relief."
+heartburn,"Avoid trigger foods, eat smaller meals, and elevate the head during sleep. Use antacids for occasional relief."
+toothache,"Rinse mouth with warm salt water, avoid hot/cold stimuli; see a dentist for persistent or severe pain."
+earache,Warm compress and rest; avoid inserting objects. See ENT if pain persists or is severe.
+eye strain,"Follow the 20-20-20 rule, use artificial tears for dryness, and reduce continuous screen time."
+red eyes,"Could be irritation or conjunctivitis—avoid rubbing, maintain hygiene, and consult an eye doctor if vision changes or pain."
+conjunctivitis,"Maintain eye hygiene, avoid sharing towels, and seek medical treatment if symptoms worsen or include severe pain."
+asthma,"Use your rescue inhaler as prescribed, avoid triggers, and seek emergency help for worsening breathlessness."
+bronchitis,"Rest, stay hydrated, use a humidifier, and seek medical advice if cough lasts more than a couple of weeks."
+flu,"Rest, hydrate, use paracetamol for fever, and monitor breathing—seek medical care if symptoms are severe."
+sinus infection,"Steam inhalation, saline nasal rinse, and rest. Antibiotics may be needed if bacterial infection is suspected."
+migraine,"Rest in a quiet dark room, avoid triggers, and use prescribed migraine medication when necessary."
+hypertension,"Monitor blood pressure, reduce salt intake, exercise regularly, and follow prescribed medications."
+low blood pressure,"Stand up slowly, hydrate, and consult a doctor if you experience frequent fainting or dizziness."
+diabetes,"Monitor blood glucose, follow diet and exercise plans, and adhere to medication and follow-up with your healthcare team."
+dehydration,"Drink water and ORS, avoid excess heat, and seek medical care if symptoms include low urine output or confusion."
+sunburn,"Cool the area with water, apply aloe vera or moisturizer, and avoid further sun exposure."
+acne,"Use gentle cleansers, avoid heavy cosmetics, and consult a dermatologist for persistent moderate-to-severe acne."
+eczema,"Keep skin moisturized, avoid irritants, and follow topical treatments as prescribed by a dermatologist."
+psoriasis,"Moisturize, reduce stress, and follow dermatological treatments—seek specialist care for severe cases."
+hair loss,Ensure a balanced diet and avoid harsh styling; consult a dermatologist for persistent or sudden hair loss.
+urinary infection,"Drink plenty of fluids, consider cranberry products for mild cases, and see a clinician for antibiotics if necessary."
+kidney stone,"Hydrate, use pain relief as recommended, and see a doctor—large stones may need medical or surgical treatment."
+gallstone,Avoid fatty meals; severe pain may need hospital management or surgical consultation.
+arthritis,"Maintain joint mobility with gentle exercise, use pain control measures, and consult rheumatology for management."
+joint pain,"Rest, ice for inflammation, gentle movement and medical evaluation if pain persists or limits activity."
+muscle cramp,"Stretch and massage the cramped muscle, hydrate, and ensure adequate electrolytes."
+sciatica,"Gentle stretching, posture correction, and physiotherapy often help—see a doctor for persistent severe pain."
+numbness,"Avoid pressure on the area, and seek neurological evaluation if numbness is recurrent or progressive."
+tingling,May indicate nerve irritation or deficiency—get medical evaluation if frequent or worsening.
+swelling,"Elevate the area, apply cold compress for acute swelling, and seek care if swelling is severe or unexplained."
+jaundice,Yellowing of skin/eyes needs medical evaluation immediately—could indicate liver dysfunction.
+hepatitis,"Medical evaluation is needed; rest, avoid alcohol, and follow medical treatment based on cause."
+cold sore,"Caused by herpes virus—keep area clean, avoid sharing items, and consider antiviral medication if recurrent."
+mouth ulcer,"Avoid spicy foods, use topical gels, and consult a dentist if ulcers are large or persistent."
+throat infection,"Warm saltwater gargles, hydration, and medical review if severe or accompanied by high fever."
+tonsillitis,"Rest, fluids, pain control, and ENT review if recurrent or causing breathing difficulties."
+appendicitis,Severe right lower abdominal pain with fever needs emergency surgical evaluation.
+pneumonia,"Fever, cough, and breathlessness—needs prompt medical attention and often antibiotics."
+menstrual cramps,"Use heat therapy, gentle exercise, and analgesics; consult a gynecologist for severe or irregular pain."
+irregular periods,"Track cycles, manage stress, and consult a gynecologist to rule out hormonal causes like PCOS."
+pregnancy symptom,Confirm with a pregnancy test and consult a healthcare provider for prenatal care.
+motion sickness,"Look at the horizon, get fresh air, use ginger or motion-sickness medicines as advised."
+heat stroke,"Cool the person immediately, move to shade, hydrate, and seek emergency medical care."
+food poisoning,"Rest, hydrate with ORS, and seek medical attention if severe vomiting, high fever, or bloody stools occur."
+depression,"Reach out for support, consider counselling, and seek medical help for evaluation and management."
+panic attack,"Use grounding and breathing techniques, and seek professional help if attacks recur."
+palpitations,"Avoid stimulants like caffeine, relax, and consult a doctor if palpitations are recurrent or associated with dizziness."
+overweight,"Adopt gradual dietary changes, regular exercise, and consider professional nutrition guidance."
+obesity,"Seek structured weight management support, dietary counseling, and medical evaluation for comorbidities."
+underweight,"Increase calorie-dense, nutritious meals, and consult a doctor if unintended weight loss occurs."
+malnutrition,"Assess dietary intake, consider supplements, and seek medical/nutritional support."
+anemia,Eat iron-rich foods and consult for iron supplements if diagnosed by tests.
+cancer,"Early medical evaluation, investigations, and specialist care are essential—treatment depends on type and stage."
+tumor,Any unexplained lump should be evaluated by a doctor with imaging and appropriate tests.
+epilepsy,Take antiepileptic medications as prescribed and avoid known seizure triggers; seek neurology follow-up.
+seizure,"Keep the person safe, do not restrain, place on their side, and seek emergency care."
+stroke,"Sudden weakness, speech trouble, or facial droop = emergency—call emergency services immediately."
+paralysis,Depends on cause—urgent medical evaluation and rehabilitation are usually required.
+dementia,"Supportive care, cognitive activities, and medical review for reversible causes."
+alzheimer,Early diagnosis and supportive care help—seek specialist neurology/geriatrics care.
+parkinson,"Neurology care, medications, and physiotherapy help manage symptoms."
+tb,Persistent cough with weight loss or blood-streaked sputum needs TB testing and treatment.
+malaria,Fever with chills after travel to endemic areas—seek testing and antimalarial treatment.
+dengue,"High fever, severe body aches, and bleeding tendencies require urgent medical attention."
+chikungunya,"High fever and severe joint pain—manage with rest, fluids, and medical advice."
+covid,"Isolate, get tested, monitor oxygen; seek care if breathlessness or high fever occurs."
+cholera,Severe watery diarrhea needs immediate rehydration and urgent medical care.
+typhoid,Prolonged fever and abdominal symptoms require testing and antibiotic treatment.
+worms,Stomach discomfort and itching may need deworming medications prescribed by a clinician.
+skin infection,"Keep area clean, use topical or oral antibiotics for severe infections as advised."
+fungal infection,Topical antifungal creams and keeping the area dry usually help.
+yeast infection,Topical antifungal treatments are effective; see a clinician for recurrent cases.
+hemorrhoids,"High-fiber diet, sitz baths, and topical treatments help; severe cases may need procedures."
+varicose veins,"Elevate legs, wear compression stockings, and seek vascular clinic advice if painful."
+gastritis,"Avoid irritants, eat small bland meals, and seek medical treatment if symptoms persist."
+peptic ulcer,Avoid NSAIDs and alcohol; medical evaluation and medications are needed.
+hernia,Visible bulge worsened by strain—surgical consultation is often required.
+frostbite,"Warm gradually (do not rub), and seek medical care for severe freezing injuries."
+hypothermia,"Warmslowly, remove wet clothing, and seek emergency medical care."
+snake bite,"Keep the patient calm, immobilize limb, and reach hospital urgently for antivenom if indicated."

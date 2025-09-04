@@ -1,0 +1,39 @@
+# Linux/macOS
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Streamlit/Secrets
+.streamlit/secrets.toml
+.env
+*.env
+
+# Data/DB
+app.db
+*.sqlite
+*.sqlite3
+
+# Caches/Tests
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Models/Checkpoints (uncomment if needed)
+# models/
+# checkpoints/
+
+# Node (if any frontend)
+node_modules/
+EOF
