@@ -47,9 +47,29 @@ def init_db() -> None:
          intent TEXT,
          entities TEXT,
          metadata TEXT,
+         language TEXT DEFAULT 'en',
+         kb_key TEXT,
          created_at TEXT DEFAULT (datetime('now'))
         );
         """)
+
+
+def migrate_chat_history():
+    """Add language and kb_key columns to chat_history if they do not exist."""
+    conn = get_conn()
+    with conn:
+        # Check existing columns
+        cur = conn.execute("PRAGMA table_info(chat_history);")
+        columns = [row["name"] for row in cur.fetchall()]
+
+        if "language" not in columns:
+            conn.execute("ALTER TABLE chat_history ADD COLUMN language TEXT DEFAULT 'en';")
+            print("[migration] Added 'language' column to chat_history.")
+
+        if "kb_key" not in columns:
+            conn.execute("ALTER TABLE chat_history ADD COLUMN kb_key TEXT;")
+            print("[migration] Added 'kb_key' column to chat_history.")
+    conn.close()
 
 
 def _row_to_dict(row: sqlite3.Row) -> Dict[str, Any]:
@@ -69,14 +89,19 @@ def save_chat(
     user_message: str,
     bot_response: str,
     user_email: Optional[str] = None,
-    metadata: Optional[Dict] = None
+    metadata: Optional[Dict] = None,
+    language: str = "en",
+    kb_key: Optional[str] = None
 ) -> int:
     """Save a conversation turn and return inserted row ID."""
     meta_json = json.dumps(metadata, ensure_ascii=False) if metadata else None
     with get_conn() as conn:
         cur = conn.execute(
-            "INSERT INTO chat_history (user_email, user_message, bot_response, metadata) VALUES (?, ?, ?, ?)",
-            (user_email, user_message, bot_response, meta_json),
+            """
+            INSERT INTO chat_history (user_email, user_message, bot_response, metadata, language, kb_key)
+            VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            (user_email, user_message, bot_response, meta_json, language, kb_key),
         )
         return cur.lastrowid
 
@@ -87,7 +112,7 @@ def get_chat_history(
     since: Optional[str] = None
 ) -> List[Dict[str, Any]]:
     """Fetch recent chat history (newest first)."""
-    sql = "SELECT id, user_email, user_message, bot_response, metadata, created_at FROM chat_history"
+    sql = "SELECT id, user_email, user_message, bot_response, metadata, language, kb_key, created_at FROM chat_history"
     params: List[Any] = []
     clauses: List[str] = []
 
@@ -136,4 +161,5 @@ def clear_chat_history(user_email: Optional[str] = None) -> int:
 
 if __name__ == "__main__":
     init_db()
-    print("[database] Initialized DB and created tables.")
+    migrate_chat_history()
+    print("[database] Initialized DB and applied migrations.")
