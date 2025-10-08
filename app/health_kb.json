@@ -4,22 +4,46 @@
     "condition_hi": "मुझे सिर दर्द है",
     "description_en": "Headache is a common condition that can range from mild discomfort to severe pain. It may result from stress, dehydration, eye strain, infections, or underlying medical conditions such as migraines and hypertension.",
     "description_hi": "सिरदर्द एक सामान्य स्थिति है जो हल्के दर्द से लेकर गंभीर पीड़ा तक हो सकती है। यह तनाव, पानी की कमी, आंखों पर ज़ोर, संक्रमण या माइग्रेन और उच्च रक्तचाप जैसी बीमारियों के कारण हो सकता है।",
-    "symptoms_en": ["Pain in head or temples", "Throbbing sensation", "Light sensitivity", "Nausea in severe cases"],
-    "symptoms_hi": ["सिर या कनपटी में दर्द", "धड़कन जैसा अहसास", "रोशनी के प्रति संवेदनशीलता", "गंभीर मामलों में मतली"],
+    "symptoms_en": [
+      "Pain in head or temples",
+      "Throbbing sensation",
+      "Light sensitivity",
+      "Nausea in severe cases"
+    ],
+    "symptoms_hi": [
+      "सिर या कनपटी में दर्द",
+      "धड़कन जैसा अहसास",
+      "रोशनी के प्रति संवेदनशीलता",
+      "गंभीर मामलों में मतली"
+    ],
     "first_aid_en": "Rest in a quiet, dark room, hydrate well, and take paracetamol if required.",
     "first_aid_hi": "शांत और अंधेरे कमरे में आराम करें, पर्याप्त पानी पिएं और आवश्यकता होने पर पैरासिटामोल लें।",
     "prevention_en": "Maintain posture, avoid screen overuse, manage stress, ensure proper hydration and sleep.",
     "prevention_hi": "सही मुद्रा बनाए रखें, लंबे समय तक स्क्रीन का उपयोग न करें, तनाव नियंत्रित करें, पर्याप्त पानी पिएं और नींद लें।",
     "disclaimer_en": "If headache is persistent, worsening, or sudden and severe, consult a doctor immediately.",
-    "disclaimer_hi": "यदि सिरदर्द लगातार, बढ़ता हुआ या अचानक और गंभीर हो तो तुरंत डॉक्टर से परामर्श लें।"
+    "disclaimer_hi": "यदि सिरदर्द लगातार, बढ़ता हुआ या अचानक और गंभीर हो तो तुरंत डॉक्टर से परामर्श लें।",
+    "response_en": "",
+    "response_hi": ""
   },
   {
     "condition_en": "I have a fever",
     "condition_hi": "मुझे बुखार है",
     "description_en": "Fever is a temporary increase in body temperature, usually caused by an infection. It is the body’s defense mechanism against bacteria, viruses, or other foreign agents.",
     "description_hi": "बुखार शरीर के तापमान में अस्थायी वृद्धि है, जो आमतौर पर संक्रमण के कारण होती है। यह शरीर की बैक्टीरिया, वायरस या अन्य बाहरी कारकों से लड़ने की प्रक्रिया है।",
-    "symptoms_en": ["Elevated temperature", "Chills", "Sweating", "Body aches", "Fatigue"],
-    "symptoms_hi": ["शरीर का तापमान बढ़ना", "कंपकंपी आना", "पसीना आना", "शरीर में दर्द", "थकान"],
+    "symptoms_en": [
+      "Elevated temperature",
+      "Chills",
+      "Sweating",
+      "Body aches",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "शरीर का तापमान बढ़ना",
+      "कंपकंपी आना",
+      "पसीना आना",
+      "शरीर में दर्द",
+      "थकान"
+    ],
     "first_aid_en": "Drink fluids, rest, use paracetamol to reduce fever and discomfort.",
     "first_aid_hi": "पानी ज्यादा पिएं, आराम करें और बुखार कम करने के लिए पैरासिटामोल लें।",
     "prevention_en": "Wash hands frequently, maintain hygiene, and take recommended vaccinations.",
@@ -32,8 +56,18 @@
     "condition_hi": "मुझे खाँसी है",
     "description_en": "Cough is a reflex action to clear the airways of mucus, irritants, or pathogens. It may occur due to infections, allergies, asthma, or other conditions.",
     "description_hi": "खांसी श्वसन मार्ग से बलगम, उत्तेजक या संक्रमण को साफ करने की एक प्राकृतिक प्रतिक्रिया है। यह संक्रमण, एलर्जी, अस्थमा या अन्य कारणों से हो सकती है।",
-    "symptoms_en": ["Dry or wet cough", "Throat irritation", "Chest tightness", "Shortness of breath"],
-    "symptoms_hi": ["सूखी या बलगम वाली खांसी", "गले में खराश", "छाती में जकड़न", "सांस लेने में कठिनाई"],
+    "symptoms_en": [
+      "Dry or wet cough",
+      "Throat irritation",
+      "Chest tightness",
+      "Shortness of breath"
+    ],
+    "symptoms_hi": [
+      "सूखी या बलगम वाली खांसी",
+      "गले में खराश",
+      "छाती में जकड़न",
+      "सांस लेने में कठिनाई"
+    ],
     "first_aid_en": "Drink warm fluids, take honey with tea, inhale steam, use OTC syrups if necessary.",
     "first_aid_hi": "गर्म तरल पदार्थ पिएं, चाय में शहद लें, भाप लें और आवश्यकता होने पर सिरप लें।",
     "prevention_en": "Avoid smoking, wear a mask in polluted areas, and maintain strong immunity.",
@@ -46,8 +80,20 @@
     "condition_hi": "मुझे सर्दी हो गई है",
     "description_en": "Common cold is a viral infection of the upper respiratory tract. It spreads through droplets and contaminated surfaces.",
     "description_hi": "साधारण जुकाम ऊपरी श्वसन तंत्र का एक वायरल संक्रमण है। यह बूंदों और संक्रमित सतहों के माध्यम से फैलता है।",
-    "symptoms_en": ["Runny/stuffy nose", "Sneezing", "Sore throat", "Cough", "Mild headache"],
-    "symptoms_hi": ["नाक बहना/बंद होना", "छींक आना", "गला दर्द", "खांसी", "हल्का सिरदर्द"],
+    "symptoms_en": [
+      "Runny/stuffy nose",
+      "Sneezing",
+      "Sore throat",
+      "Cough",
+      "Mild headache"
+    ],
+    "symptoms_hi": [
+      "नाक बहना/बंद होना",
+      "छींक आना",
+      "गला दर्द",
+      "खांसी",
+      "हल्का सिरदर्द"
+    ],
     "first_aid_en": "Take rest, drink fluids, inhale steam, and use saline nasal drops.",
     "first_aid_hi": "आराम करें, पर्याप्त तरल पिएं, भाप लें और नेज़ल ड्रॉप्स का उपयोग करें।",
     "prevention_en": "Wash hands, avoid close contact with sick people, and maintain hygiene.",
@@ -60,8 +106,18 @@
     "condition_hi": "मेरे पेट में दर्द है",
     "description_en": "Stomachache refers to abdominal pain caused by indigestion, infections, gastritis, constipation, or other gastrointestinal issues.",
     "description_hi": "पेट दर्द अपच, संक्रमण, गैस्ट्राइटिस, कब्ज या अन्य जठरांत्र संबंधी समस्याओं के कारण हो सकता है।",
-    "symptoms_en": ["Cramping pain", "Nausea", "Bloating", "Loss of appetite"],
-    "symptoms_hi": ["मरोड़ वाला दर्द", "मतली", "पेट फूलना", "भूख कम लगना"],
+    "symptoms_en": [
+      "Cramping pain",
+      "Nausea",
+      "Bloating",
+      "Loss of appetite"
+    ],
+    "symptoms_hi": [
+      "मरोड़ वाला दर्द",
+      "मतली",
+      "पेट फूलना",
+      "भूख कम लगना"
+    ],
     "first_aid_en": "Drink warm water, avoid spicy/oily food, rest, and use OTC antacids if needed.",
     "first_aid_hi": "गुनगुना पानी पिएं, मसालेदार/तेल वाला भोजन न खाएं, आराम करें और आवश्यकता होने पर एंटासिड लें।",
     "prevention_en": "Eat fresh, hygienic food, wash hands, and avoid overeating.",
@@ -74,8 +130,18 @@
     "condition_hi": "मुझे मतली हो रही है",
     "description_en": "Nausea is the uneasy sensation of wanting to vomit. It may be caused by infections, motion sickness, indigestion, pregnancy, or medication side effects.",
     "description_hi": "मतली वह असहज भावना है जिसमें उल्टी करने का मन होता है। यह संक्रमण, यात्रा में उल्टी, अपच, गर्भावस्था या दवाइयों के कारण हो सकती है।",
-    "symptoms_en": ["Queasy feeling", "Sweating", "Dizziness", "Abdominal discomfort"],
-    "symptoms_hi": ["उल्टी जैसा मन होना", "पसीना आना", "चक्कर आना", "पेट में असहजता"],
+    "symptoms_en": [
+      "Queasy feeling",
+      "Sweating",
+      "Dizziness",
+      "Abdominal discomfort"
+    ],
+    "symptoms_hi": [
+      "उल्टी जैसा मन होना",
+      "पसीना आना",
+      "चक्कर आना",
+      "पेट में असहजता"
+    ],
     "first_aid_en": "Sip clear fluids, eat bland food, avoid strong odors, and rest.",
     "first_aid_hi": "पानी या साफ तरल पिएं, हल्का भोजन करें, तेज़ गंध से बचें और आराम करें।",
     "prevention_en": "Eat small meals, avoid greasy foods, stay hydrated, and manage triggers.",
@@ -88,8 +154,18 @@
     "condition_hi": "मुझे चक्कर आ गया है",
     "description_en": "Dizziness is the feeling of lightheadedness or imbalance. It can be due to dehydration, low blood pressure, inner ear issues, or neurological conditions.",
     "description_hi": "चक्कर आना हल्कापन या असंतुलन महसूस करना है। यह पानी की कमी, कम रक्तचाप, कान की समस्या या तंत्रिका संबंधी रोगों के कारण हो सकता है।",
-    "symptoms_en": ["Lightheadedness", "Imbalance", "Nausea", "Blurred vision"],
-    "symptoms_hi": ["हल्कापन महसूस होना", "संतुलन बिगड़ना", "मतली", "धुंधली दृष्टि"],
+    "symptoms_en": [
+      "Lightheadedness",
+      "Imbalance",
+      "Nausea",
+      "Blurred vision"
+    ],
+    "symptoms_hi": [
+      "हल्कापन महसूस होना",
+      "संतुलन बिगड़ना",
+      "मतली",
+      "धुंधली दृष्टि"
+    ],
     "first_aid_en": "Sit or lie down immediately, drink water, and avoid sudden movements.",
     "first_aid_hi": "तुरंत बैठें या लेटें, पानी पिएं और अचानक हरकत से बचें।",
     "prevention_en": "Stay hydrated, eat regularly, avoid standing quickly, and manage blood pressure.",
@@ -102,8 +178,18 @@
     "condition_hi": "मुझे थकान है",
     "description_en": "Fatigue is persistent tiredness or lack of energy not relieved by rest. It may be due to overwork, poor sleep, stress, anemia, thyroid disorders, or chronic illness.",
     "description_hi": "थकान लगातार थकावट या ऊर्जा की कमी है जो आराम से भी दूर नहीं होती। यह अधिक काम, नींद की कमी, तनाव, एनीमिया, थायरॉयड रोग या पुरानी बीमारियों से हो सकती है।",
-    "symptoms_en": ["Constant tiredness", "Low energy", "Difficulty concentrating", "Weakness"],
-    "symptoms_hi": ["लगातार थकान", "ऊर्जा की कमी", "ध्यान केंद्रित करने में कठिनाई", "कमज़ोरी"],
+    "symptoms_en": [
+      "Constant tiredness",
+      "Low energy",
+      "Difficulty concentrating",
+      "Weakness"
+    ],
+    "symptoms_hi": [
+      "लगातार थकान",
+      "ऊर्जा की कमी",
+      "ध्यान केंद्रित करने में कठिनाई",
+      "कमज़ोरी"
+    ],
     "first_aid_en": "Take adequate rest, maintain hydration, and eat a balanced diet.",
     "first_aid_hi": "पर्याप्त आराम करें, पानी पिएं और संतुलित आहार लें।",
     "prevention_en": "Maintain regular sleep schedule, exercise, manage stress, and eat nutritious food.",
@@ -116,8 +202,18 @@
     "condition_hi": "मेरे गले में खराश है",
     "description_en": "Sore throat is pain or irritation in the throat, often due to viral or bacterial infections, allergies, or strain.",
     "description_hi": "गले में खराश दर्द या जलन है, जो अक्सर वायरल या बैक्टीरियल संक्रमण, एलर्जी या गले पर दबाव के कारण होती है।",
-    "symptoms_en": ["Throat pain", "Difficulty swallowing", "Hoarseness", "Swollen glands"],
-    "symptoms_hi": ["गले में दर्द", "निगलने में कठिनाई", "आवाज़ भारी होना", "गले की ग्रंथियों में सूजन"],
+    "symptoms_en": [
+      "Throat pain",
+      "Difficulty swallowing",
+      "Hoarseness",
+      "Swollen glands"
+    ],
+    "symptoms_hi": [
+      "गले में दर्द",
+      "निगलने में कठिनाई",
+      "आवाज़ भारी होना",
+      "गले की ग्रंथियों में सूजन"
+    ],
     "first_aid_en": "Gargle with warm salt water, drink warm fluids, use lozenges, and rest.",
     "first_aid_hi": "गर्म नमक पानी से गरारे करें, गर्म तरल पिएं, लॉज़ेंज लें और आराम करें।",
     "prevention_en": "Avoid sharing utensils, wash hands, and protect from cold exposure.",
@@ -130,8 +226,18 @@
     "condition_hi": "मुझे पीठ में दर्द है",
     "description_en": "Back pain can arise from poor posture, muscle strain, injury, or underlying spinal issues like disc problems or arthritis.",
     "description_hi": "पीठ दर्द खराब मुद्रा, मांसपेशियों में खिंचाव, चोट या रीढ़ की बीमारियों जैसे डिस्क समस्या या गठिया से हो सकता है।",
-    "symptoms_en": ["Dull ache", "Sharp pain on movement", "Stiffness", "Difficulty standing upright"],
-    "symptoms_hi": ["मंद दर्द", "हरकत पर तेज़ दर्द", "जकड़न", "सीधा खड़ा होने में कठिनाई"],
+    "symptoms_en": [
+      "Dull ache",
+      "Sharp pain on movement",
+      "Stiffness",
+      "Difficulty standing upright"
+    ],
+    "symptoms_hi": [
+      "मंद दर्द",
+      "हरकत पर तेज़ दर्द",
+      "जकड़न",
+      "सीधा खड़ा होने में कठिनाई"
+    ],
     "first_aid_en": "Apply hot/cold compress, maintain posture, do gentle stretching, and rest.",
     "first_aid_hi": "गर्म/ठंडी सिकाई करें, सही मुद्रा रखें, हल्का स्ट्रेच करें और आराम करें।",
     "prevention_en": "Maintain ergonomic posture, exercise regularly, and lift objects properly.",
@@ -144,8 +250,18 @@
     "condition_hi": "मुझे अनिद्रा की बीमारी है",
     "description_en": "Insomnia is difficulty falling or staying asleep, leading to poor rest and daytime fatigue. It may be linked to stress, anxiety, poor sleep habits, or medical issues.",
     "description_hi": "अनिद्रा नींद आने या नींद बनाए रखने में कठिनाई है, जिससे पर्याप्त आराम नहीं हो पाता और दिन में थकान होती है। यह तनाव, चिंता, गलत आदतों या बीमारियों से जुड़ा हो सकता है।",
-    "symptoms_en": ["Difficulty sleeping", "Frequent waking", "Daytime fatigue", "Irritability"],
-    "symptoms_hi": ["नींद आने में कठिनाई", "बार-बार जागना", "दिन में थकान", "चिड़चिड़ापन"],
+    "symptoms_en": [
+      "Difficulty sleeping",
+      "Frequent waking",
+      "Daytime fatigue",
+      "Irritability"
+    ],
+    "symptoms_hi": [
+      "नींद आने में कठिनाई",
+      "बार-बार जागना",
+      "दिन में थकान",
+      "चिड़चिड़ापन"
+    ],
     "first_aid_en": "Maintain sleep hygiene, avoid caffeine at night, and create a relaxing bedtime routine.",
     "first_aid_hi": "नींद की स्वच्छता बनाए रखें, रात में कैफीन न लें और आरामदायक सोने की दिनचर्या बनाएं।",
     "prevention_en": "Follow a fixed sleep schedule, limit screen time before bed, and exercise regularly.",
@@ -158,8 +274,18 @@
     "condition_hi": "मुझे एक चिंता है",
     "description_en": "Anxiety is excessive worry, nervousness, or fear that can interfere with daily life. It may manifest as a mental health disorder when persistent and overwhelming.",
     "description_hi": "चिंता अत्यधिक घबराहट, बेचैनी या डर है जो दैनिक जीवन में बाधा डाल सकता है। यह लगातार और गंभीर होने पर मानसिक स्वास्थ्य समस्या बन सकती है।",
-    "symptoms_en": ["Restlessness", "Fast heartbeat", "Sweating", "Difficulty concentrating"],
-    "symptoms_hi": ["बेचैनी", "तेज़ धड़कन", "पसीना आना", "ध्यान केंद्रित करने में कठिनाई"],
+    "symptoms_en": [
+      "Restlessness",
+      "Fast heartbeat",
+      "Sweating",
+      "Difficulty concentrating"
+    ],
+    "symptoms_hi": [
+      "बेचैनी",
+      "तेज़ धड़कन",
+      "पसीना आना",
+      "ध्यान केंद्रित करने में कठिनाई"
+    ],
     "first_aid_en": "Practice deep breathing, relaxation techniques, and grounding exercises.",
     "first_aid_hi": "गहरी सांस लें, विश्राम तकनीक अपनाएं और ग्राउंडिंग व्यायाम करें।",
     "prevention_en": "Exercise, meditation, and limiting caffeine/alcohol help manage anxiety.",
@@ -172,8 +298,20 @@
     "condition_hi": "मुझे तनाव है",
     "description_en": "Stress is the body’s natural response to physical, emotional, or mental pressure. Short-term stress can be beneficial in boosting performance, but chronic stress weakens the immune system, disrupts sleep, and increases the risk of cardiovascular, digestive, and mental health problems.",
     "description_hi": "तनाव शारीरिक, भावनात्मक या मानसिक दबाव पर शरीर की प्राकृतिक प्रतिक्रिया है। अल्पकालिक तनाव प्रदर्शन को बेहतर बना सकता है, लेकिन लगातार तनाव प्रतिरक्षा प्रणाली को कमजोर करता है, नींद बिगाड़ता है और हृदय, पाचन और मानसिक स्वास्थ्य समस्याओं का जोखिम बढ़ाता है।",
-    "symptoms_en": ["Irritability", "Sleep disturbance", "Headaches", "Digestive problems", "Low energy"],
-    "symptoms_hi": ["चिड़चिड़ापन", "नींद की समस्या", "सिरदर्द", "पाचन समस्याएं", "ऊर्जा की कमी"],
+    "symptoms_en": [
+      "Irritability",
+      "Sleep disturbance",
+      "Headaches",
+      "Digestive problems",
+      "Low energy"
+    ],
+    "symptoms_hi": [
+      "चिड़चिड़ापन",
+      "नींद की समस्या",
+      "सिरदर्द",
+      "पाचन समस्याएं",
+      "ऊर्जा की कमी"
+    ],
     "first_aid_en": "Practice relaxation techniques, breathing exercises, yoga, and take breaks.",
     "first_aid_hi": "विश्राम तकनीक, श्वसन अभ्यास, योग करें और बीच-बीच में विराम लें।",
     "prevention_en": "Maintain work-life balance, exercise regularly, and seek social support.",
@@ -186,8 +324,20 @@
     "condition_hi": "मुझे एलर्जी है",
     "description_en": "Allergy is the immune system’s overreaction to harmless substances like pollen, dust, food, or medication. It can cause mild discomfort or life-threatening anaphylaxis.",
     "description_hi": "एलर्जी प्रतिरक्षा प्रणाली की हानिरहित पदार्थों जैसे परागकण, धूल, भोजन या दवाओं पर अत्यधिक प्रतिक्रिया है। यह हल्की परेशानी से लेकर जानलेवा एनाफिलेक्सिस तक का कारण बन सकती है।",
-    "symptoms_en": ["Sneezing", "Itchy eyes", "Skin rash", "Swelling", "Breathing difficulty"],
-    "symptoms_hi": ["छींक आना", "आंखों में खुजली", "त्वचा पर दाने", "सूजन", "सांस लेने में कठिनाई"],
+    "symptoms_en": [
+      "Sneezing",
+      "Itchy eyes",
+      "Skin rash",
+      "Swelling",
+      "Breathing difficulty"
+    ],
+    "symptoms_hi": [
+      "छींक आना",
+      "आंखों में खुजली",
+      "त्वचा पर दाने",
+      "सूजन",
+      "सांस लेने में कठिनाई"
+    ],
     "first_aid_en": "Avoid allergen exposure, take antihistamines, and use prescribed inhalers if needed.",
     "first_aid_hi": "एलर्जन से बचें, एंटीहिस्टामिन लें और आवश्यकता पड़ने पर इनहेलर का उपयोग करें।",
     "prevention_en": "Keep surroundings clean, use masks during pollen season, and check food labels.",
@@ -200,8 +350,18 @@
     "condition_hi": "मुझे रैश हो गया है",
     "description_en": "A rash is a change in the skin’s appearance, often red, itchy, or inflamed. Causes include infections, allergies, heat, or skin conditions like eczema.",
     "description_hi": "दाने त्वचा की उपस्थिति में बदलाव हैं, जो अक्सर लाल, खुजलीदार या सूजे हुए होते हैं। यह संक्रमण, एलर्जी, गर्मी या एक्जिमा जैसी त्वचा समस्याओं के कारण हो सकते हैं।",
-    "symptoms_en": ["Red patches", "Itching", "Swelling", "Skin irritation"],
-    "symptoms_hi": ["लाल धब्बे", "खुजली", "सूजन", "त्वचा में जलन"],
+    "symptoms_en": [
+      "Red patches",
+      "Itching",
+      "Swelling",
+      "Skin irritation"
+    ],
+    "symptoms_hi": [
+      "लाल धब्बे",
+      "खुजली",
+      "सूजन",
+      "त्वचा में जलन"
+    ],
     "first_aid_en": "Keep skin clean, avoid scratching, and apply soothing lotion or calamine.",
     "first_aid_hi": "त्वचा को साफ रखें, खुजलाएं नहीं और शांत करने वाली लोशन या कैलामाइन लगाएं।",
     "prevention_en": "Avoid known allergens, maintain hygiene, and wear breathable clothing.",
@@ -214,8 +374,20 @@
     "condition_hi": "मैं जल गया हूं",
     "description_en": "Burns are skin injuries caused by heat, chemicals, electricity, or radiation. Severity ranges from minor superficial burns to deep, life-threatening injuries.",
     "description_hi": "जलन गर्मी, रसायन, बिजली या विकिरण से होने वाली त्वचा की चोट है। यह हल्की सतही जलन से लेकर गंभीर जानलेवा चोट तक हो सकती है।",
-    "symptoms_en": ["Redness", "Blisters", "Pain", "Swelling", "Peeling skin"],
-    "symptoms_hi": ["लालिमा", "छाले", "दर्द", "सूजन", "त्वचा छिलना"],
+    "symptoms_en": [
+      "Redness",
+      "Blisters",
+      "Pain",
+      "Swelling",
+      "Peeling skin"
+    ],
+    "symptoms_hi": [
+      "लालिमा",
+      "छाले",
+      "दर्द",
+      "सूजन",
+      "त्वचा छिलना"
+    ],
     "first_aid_en": "Cool burn with running water for 10–20 minutes, cover with sterile gauze, avoid ice.",
     "first_aid_hi": "जली हुई जगह को 10–20 मिनट तक ठंडे पानी से धोएं, साफ पट्टी से ढकें और बर्फ का उपयोग न करें।",
     "prevention_en": "Handle fire, hot objects, and chemicals carefully; keep first aid ready.",
@@ -224,12 +396,22 @@
     "disclaimer_hi": "यदि जलन बड़ी, गहरी या रसायन/बिजली से हो तो तुरंत आपातकालीन मदद लें।"
   },
   {
-   "condition_en": "I have a cut",
+    "condition_en": "I have a cut",
     "condition_hi": "मैंने कटिंग करवाई है",
     "description_en": "Cuts are skin injuries caused by sharp objects, accidents, or falls. They may range from superficial scratches to deep wounds requiring stitches.",
     "description_hi": "काटना तेज वस्तुओं, दुर्घटनाओं या गिरने से होने वाली त्वचा की चोट है। यह हल्की खरोंच से लेकर टांके लगाने योग्य गहरे घाव तक हो सकती है।",
-    "symptoms_en": ["Bleeding", "Pain", "Swelling", "Visible wound"],
-    "symptoms_hi": ["खून बहना", "दर्द", "सूजन", "घाव दिखाई देना"],
+    "symptoms_en": [
+      "Bleeding",
+      "Pain",
+      "Swelling",
+      "Visible wound"
+    ],
+    "symptoms_hi": [
+      "खून बहना",
+      "दर्द",
+      "सूजन",
+      "घाव दिखाई देना"
+    ],
     "first_aid_en": "Clean wound with water, apply antiseptic, and cover with sterile bandage.",
     "first_aid_hi": "घाव को पानी से साफ करें, एंटीसेप्टिक लगाएं और साफ पट्टी से ढकें।",
     "prevention_en": "Use protective gear, handle sharp tools safely, and keep surroundings hazard-free.",
@@ -242,8 +424,18 @@
     "condition_hi": "मुझे रक्तस्राव हो रहा है",
     "description_en": "Bleeding is the loss of blood due to cuts, injuries, or medical conditions. It may be external (visible) or internal (hidden inside the body).",
     "description_hi": "खून बहना कट, चोट या चिकित्सकीय स्थितियों के कारण रक्त का बहना है। यह बाहरी (दिखाई देने वाला) या आंतरिक (शरीर के भीतर) हो सकता है।",
-    "symptoms_en": ["Blood loss", "Weakness", "Pale skin", "Shock in severe cases"],
-    "symptoms_hi": ["खून बहना", "कमज़ोरी", "पीली त्वचा", "गंभीर मामलों में शॉक"],
+    "symptoms_en": [
+      "Blood loss",
+      "Weakness",
+      "Pale skin",
+      "Shock in severe cases"
+    ],
+    "symptoms_hi": [
+      "खून बहना",
+      "कमज़ोरी",
+      "पीली त्वचा",
+      "गंभीर मामलों में शॉक"
+    ],
     "first_aid_en": "Apply pressure with clean cloth, elevate injured part, and seek medical help if bleeding continues.",
     "first_aid_hi": "साफ कपड़े से दबाव डालें, घायल हिस्से को ऊपर उठाएं और यदि खून न रुके तो डॉक्टर से मिलें।",
     "prevention_en": "Use protective gear, handle sharp tools safely, and avoid risky environments.",
@@ -256,8 +448,18 @@
     "condition_hi": "मुझे मोच आ गई है",
     "description_en": "A sprain is an injury to ligaments, usually caused by twisting or overstretching. Common in ankles, wrists, and knees.",
     "description_hi": "मरोड़ लिगामेंट की चोट है, जो आमतौर पर अचानक मोड़ने या खिंचाव से होती है। यह टखनों, कलाई और घुटनों में आम है।",
-    "symptoms_en": ["Pain", "Swelling", "Bruising", "Limited movement"],
-    "symptoms_hi": ["दर्द", "सूजन", "नील पड़ना", "हरकत में कमी"],
+    "symptoms_en": [
+      "Pain",
+      "Swelling",
+      "Bruising",
+      "Limited movement"
+    ],
+    "symptoms_hi": [
+      "दर्द",
+      "सूजन",
+      "नील पड़ना",
+      "हरकत में कमी"
+    ],
     "first_aid_en": "Follow RICE method: Rest, Ice, Compression, Elevation.",
     "first_aid_hi": "आराम, बर्फ, दबाव और ऊंचाई (RICE विधि) अपनाएं।",
     "prevention_en": "Warm up before exercise, wear proper footwear, and strengthen muscles.",
@@ -270,8 +472,18 @@
     "condition_hi": "मुझे फ़्रैक्चर हो गया है",
     "description_en": "Fracture is a break in a bone caused by trauma, accidents, or medical conditions like osteoporosis. It may be simple or compound (bone protrudes through skin).",
     "description_hi": "हड्डी टूटना आघात, दुर्घटनाओं या ऑस्टियोपोरोसिस जैसी बीमारियों के कारण होता है। यह साधारण या खुला (हड्डी त्वचा से बाहर आना) हो सकता है।",
-    "symptoms_en": ["Severe pain", "Swelling", "Deformity", "Inability to move limb"],
-    "symptoms_hi": ["तेज़ दर्द", "सूजन", "अंग का आकार बिगड़ना", "हिलाने में असमर्थता"],
+    "symptoms_en": [
+      "Severe pain",
+      "Swelling",
+      "Deformity",
+      "Inability to move limb"
+    ],
+    "symptoms_hi": [
+      "तेज़ दर्द",
+      "सूजन",
+      "अंग का आकार बिगड़ना",
+      "हिलाने में असमर्थता"
+    ],
     "first_aid_en": "Immobilize the part, avoid movement, apply splint, and seek immediate medical care.",
     "first_aid_hi": "अंग को स्थिर करें, हिलाएं नहीं, स्प्लिंट लगाएं और तुरंत डॉक्टर के पास जाएं।",
     "prevention_en": "Ensure calcium-rich diet, exercise, and use protective gear during sports.",
@@ -284,8 +496,18 @@
     "condition_hi": "मुझे सीने में दर्द है",
     "description_en": "Chest pain can be due to heart problems (angina, heart attack), lung conditions, muscle strain, or digestive issues. It is a potentially life-threatening symptom.",
     "description_hi": "सीने में दर्द हृदय की समस्या (एंजाइना, हार्ट अटैक), फेफड़ों की बीमारी, मांसपेशियों में खिंचाव या पाचन समस्याओं के कारण हो सकता है। यह संभावित रूप से जानलेवा लक्षण है।",
-    "symptoms_en": ["Tightness in chest", "Pain radiating to arm/jaw", "Shortness of breath", "Sweating"],
-    "symptoms_hi": ["सीने में जकड़न", "दर्द का हाथ/जबड़े तक फैलना", "सांस फूलना", "पसीना आना"],
+    "symptoms_en": [
+      "Tightness in chest",
+      "Pain radiating to arm/jaw",
+      "Shortness of breath",
+      "Sweating"
+    ],
+    "symptoms_hi": [
+      "सीने में जकड़न",
+      "दर्द का हाथ/जबड़े तक फैलना",
+      "सांस फूलना",
+      "पसीना आना"
+    ],
     "first_aid_en": "Sit down, rest, loosen clothing, and call emergency services immediately.",
     "first_aid_hi": "बैठें, आराम करें, कपड़े ढीले करें और तुरंत आपातकालीन सेवा बुलाएं।",
     "prevention_en": "Maintain heart health with exercise, healthy diet, and avoiding smoking.",
@@ -298,8 +520,18 @@
     "condition_hi": "मुझे सांस लेने में तकलीफ़ हो रही है",
     "description_en": "Shortness of breath (dyspnea) is difficulty in breathing. It can be due to asthma, heart disease, lung infection, anemia, or anxiety.",
     "description_hi": "सांस फूलना (डिस्प्निया) सांस लेने में कठिनाई है। यह अस्थमा, हृदय रोग, फेफड़ों के संक्रमण, एनीमिया या चिंता के कारण हो सकता है।",
-    "symptoms_en": ["Rapid breathing", "Chest tightness", "Wheezing", "Bluish lips"],
-    "symptoms_hi": ["तेज़ सांस लेना", "सीने में जकड़न", "घरघराहट", "होठ नीले पड़ना"],
+    "symptoms_en": [
+      "Rapid breathing",
+      "Chest tightness",
+      "Wheezing",
+      "Bluish lips"
+    ],
+    "symptoms_hi": [
+      "तेज़ सांस लेना",
+      "सीने में जकड़न",
+      "घरघराहट",
+      "होठ नीले पड़ना"
+    ],
     "first_aid_en": "Sit upright, loosen clothing, take slow breaths, and use inhaler if prescribed.",
     "first_aid_hi": "सीधे बैठें, कपड़े ढीले करें, धीरे-धीरे सांस लें और इनहेलर का उपयोग करें यदि डॉक्टर ने लिखा हो।",
     "prevention_en": "Avoid smoking, reduce exposure to allergens, and treat underlying conditions.",
@@ -307,13 +539,23 @@
     "disclaimer_en": "Severe or sudden shortness of breath requires emergency medical care.",
     "disclaimer_hi": "अचानक या गंभीर सांस फूलना आपातकालीन चिकित्सा स्थिति है।"
   },
-   {
+  {
     "condition_en": "I have a vomiting",
     "condition_hi": "मुझे उल्टी हो रही है",
     "description_en": "Vomiting is the forceful expulsion of stomach contents through the mouth. It is a protective reflex against toxins, infections, or gastrointestinal irritation. Causes include food poisoning, motion sickness, infections, or pregnancy.",
     "description_hi": "उल्टी पेट की सामग्री को मुंह के माध्यम से जोर से बाहर निकालना है। यह विषाक्त पदार्थों, संक्रमण या जठरांत्र में जलन के खिलाफ एक सुरक्षात्मक प्रतिक्रिया है। कारणों में फूड पॉयजनिंग, यात्रा के दौरान उल्टी, संक्रमण या गर्भावस्था शामिल हो सकते हैं।",
-    "symptoms_en": ["Nausea", "Abdominal discomfort", "Dehydration", "Loss of appetite"],
-    "symptoms_hi": ["मतली", "पेट में असहजता", "निर्जलीकरण", "भूख न लगना"],
+    "symptoms_en": [
+      "Nausea",
+      "Abdominal discomfort",
+      "Dehydration",
+      "Loss of appetite"
+    ],
+    "symptoms_hi": [
+      "मतली",
+      "पेट में असहजता",
+      "निर्जलीकरण",
+      "भूख न लगना"
+    ],
     "first_aid_en": "Sip clear fluids, avoid solid food temporarily, and rest. Oral rehydration solution (ORS) is recommended.",
     "first_aid_hi": "पारदर्शी तरल पदार्थ धीरे-धीरे पिएं, ठोस भोजन से अस्थायी रूप से बचें और आराम करें। ओरल रिहाइड्रेशन सॉल्यूशन (ORS) लेना उचित है।",
     "prevention_en": "Eat hygienic food, wash hands before meals, and avoid overeating.",
@@ -326,8 +568,18 @@
     "condition_hi": "मुझे दस्त हो गया है",
     "description_en": "Diarrhea is the passage of loose or watery stools more frequently than usual. It is commonly caused by infections, contaminated food or water, or digestive disorders.",
     "description_hi": "दस्त सामान्य से अधिक बार ढीले या पानी जैसे मल का निकलना है। यह अक्सर संक्रमण, दूषित भोजन या पानी, या पाचन विकारों के कारण होता है।",
-    "symptoms_en": ["Frequent loose stools", "Abdominal cramps", "Dehydration", "Fatigue"],
-    "symptoms_hi": ["बार-बार ढीला मल", "पेट में ऐंठन", "निर्जलीकरण", "थकान"],
+    "symptoms_en": [
+      "Frequent loose stools",
+      "Abdominal cramps",
+      "Dehydration",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "बार-बार ढीला मल",
+      "पेट में ऐंठन",
+      "निर्जलीकरण",
+      "थकान"
+    ],
     "first_aid_en": "Drink oral rehydration solution (ORS), clear fluids, and avoid oily or spicy food.",
     "first_aid_hi": "ORS, साफ तरल पदार्थ पिएं और तैलीय या मसालेदार भोजन से बचें।",
     "prevention_en": "Practice good hand hygiene, consume clean water, and maintain food safety.",
@@ -340,8 +592,16 @@
     "condition_hi": "मुझे कब्ज है",
     "description_en": "Constipation is difficulty in passing stools or infrequent bowel movements. It can result from low fiber diet, dehydration, or sedentary lifestyle.",
     "description_hi": "कब्ज मल त्यागने में कठिनाई या कम बार शौच जाना है। यह कम फाइबर वाले भोजन, पानी की कमी या निष्क्रिय जीवनशैली के कारण हो सकता है।",
-    "symptoms_en": ["Hard stools", "Straining during bowel movement", "Abdominal discomfort"],
-    "symptoms_hi": ["कठोर मल", "शौच के समय जोर लगाना", "पेट में असहजता"],
+    "symptoms_en": [
+      "Hard stools",
+      "Straining during bowel movement",
+      "Abdominal discomfort"
+    ],
+    "symptoms_hi": [
+      "कठोर मल",
+      "शौच के समय जोर लगाना",
+      "पेट में असहजता"
+    ],
     "first_aid_en": "Increase water intake, eat fiber-rich food, and exercise regularly.",
     "first_aid_hi": "पानी अधिक पिएं, फाइबरयुक्त भोजन करें और नियमित व्यायाम करें।",
     "prevention_en": "Maintain high-fiber diet, stay active, and develop a regular toilet routine.",
@@ -354,8 +614,18 @@
     "condition_hi": "मुझे अपच है",
     "description_en": "Indigestion, or dyspepsia, is discomfort or pain in the upper abdomen after eating. It may be linked to overeating, stress, gastritis, or ulcers.",
     "description_hi": "अपच या डिस्पेप्सिया खाने के बाद ऊपरी पेट में असहजता या दर्द है। यह ज्यादा खाने, तनाव, गैस्ट्राइटिस या अल्सर से जुड़ा हो सकता है।",
-    "symptoms_en": ["Abdominal discomfort", "Bloating", "Nausea", "Belching"],
-    "symptoms_hi": ["पेट में असहजता", "पेट फूलना", "मतली", "डकार आना"],
+    "symptoms_en": [
+      "Abdominal discomfort",
+      "Bloating",
+      "Nausea",
+      "Belching"
+    ],
+    "symptoms_hi": [
+      "पेट में असहजता",
+      "पेट फूलना",
+      "मतली",
+      "डकार आना"
+    ],
     "first_aid_en": "Eat small meals, avoid spicy/fatty foods, and stay upright after eating.",
     "first_aid_hi": "छोटे भोजन करें, मसालेदार/तैलीय भोजन से बचें और खाने के बाद सीधे बैठें।",
     "prevention_en": "Eat slowly, avoid overeating, and manage stress effectively.",
@@ -368,8 +638,16 @@
     "condition_hi": "मुझे सीने में जलन हो रही है",
     "description_en": "Heartburn is a burning sensation in the chest caused by stomach acid reflux into the esophagus. It is commonly associated with gastroesophageal reflux disease (GERD).",
     "description_hi": "सीने में जलन पेट के अम्ल के अन्नप्रणाली में वापस आने से होती है। यह आमतौर पर गैस्ट्रोएसोफेगल रिफ्लक्स डिजीज (GERD) से जुड़ी होती है।",
-    "symptoms_en": ["Burning chest pain", "Regurgitation", "Sour taste in mouth"],
-    "symptoms_hi": ["सीने में जलन", "भोजन का वापस आना", "मुंह में खट्टा स्वाद"],
+    "symptoms_en": [
+      "Burning chest pain",
+      "Regurgitation",
+      "Sour taste in mouth"
+    ],
+    "symptoms_hi": [
+      "सीने में जलन",
+      "भोजन का वापस आना",
+      "मुंह में खट्टा स्वाद"
+    ],
     "first_aid_en": "Avoid lying down after meals, eat small portions, and take antacids if needed.",
     "first_aid_hi": "खाने के बाद लेटें नहीं, छोटे हिस्सों में खाएं और आवश्यकता पड़ने पर एंटासिड लें।",
     "prevention_en": "Maintain healthy weight, avoid alcohol and smoking, and eat on time.",
@@ -382,8 +660,18 @@
     "condition_hi": "मेरे दांत में दर्द है",
     "description_en": "Toothache is pain in or around a tooth, often caused by dental cavities, infections, or gum disease.",
     "description_hi": "दांत दर्द दांत में या उसके आसपास दर्द है, जो अक्सर कैविटी, संक्रमण या मसूड़े की बीमारी के कारण होता है।",
-    "symptoms_en": ["Sharp or throbbing pain", "Swelling", "Sensitivity to hot/cold", "Bad breath"],
-    "symptoms_hi": ["तेज या धड़कन जैसा दर्द", "सूजन", "गरम/ठंडे के प्रति संवेदनशीलता", "मुंह से बदबू"],
+    "symptoms_en": [
+      "Sharp or throbbing pain",
+      "Swelling",
+      "Sensitivity to hot/cold",
+      "Bad breath"
+    ],
+    "symptoms_hi": [
+      "तेज या धड़कन जैसा दर्द",
+      "सूजन",
+      "गरम/ठंडे के प्रति संवेदनशीलता",
+      "मुंह से बदबू"
+    ],
     "first_aid_en": "Rinse mouth with warm salt water, apply clove oil, and take pain relievers if needed.",
     "first_aid_hi": "गुनगुने नमक पानी से कुल्ला करें, लौंग का तेल लगाएं और आवश्यकता होने पर दर्द निवारक लें।",
     "prevention_en": "Brush twice daily, floss regularly, and visit dentist for check-ups.",
@@ -396,8 +684,18 @@
     "condition_hi": "मेरे कान में दर्द है",
     "description_en": "Ear pain may result from infections, fluid buildup, injury, or pressure changes. It is common in children but can affect all ages.",
     "description_hi": "कान दर्द संक्रमण, तरल पदार्थ का जमा होना, चोट या दबाव में बदलाव के कारण हो सकता है। यह बच्चों में आम है लेकिन सभी आयु वर्ग को प्रभावित कर सकता है।",
-    "symptoms_en": ["Sharp or dull ear pain", "Hearing loss", "Discharge", "Fever in infection"],
-    "symptoms_hi": ["तेज या हल्का कान दर्द", "सुनने में कमी", "पानी/मवाद आना", "संक्रमण में बुखार"],
+    "symptoms_en": [
+      "Sharp or dull ear pain",
+      "Hearing loss",
+      "Discharge",
+      "Fever in infection"
+    ],
+    "symptoms_hi": [
+      "तेज या हल्का कान दर्द",
+      "सुनने में कमी",
+      "पानी/मवाद आना",
+      "संक्रमण में बुखार"
+    ],
     "first_aid_en": "Apply warm compress, avoid inserting objects, and use prescribed ear drops if needed.",
     "first_aid_hi": "गर्म सेंक करें, कान में कोई वस्तु न डालें और आवश्यकता पड़ने पर डॉक्टर द्वारा बताई गई कान की दवा डालें।",
     "prevention_en": "Maintain ear hygiene, avoid loud noise, and protect ears from water during swimming.",
@@ -410,8 +708,18 @@
     "condition_hi": "मेरी आँखों में तनाव है",
     "description_en": "Eye strain occurs due to prolonged screen use, poor lighting, or uncorrected vision problems. It is increasingly common in digital device users.",
     "description_hi": "आंखों में तनाव लंबे समय तक स्क्रीन देखने, खराब रोशनी या अपूर्ण दृष्टि समस्याओं के कारण होता है। यह डिजिटल उपकरण उपयोगकर्ताओं में आम होता जा रहा है।",
-    "symptoms_en": ["Eye discomfort", "Dryness", "Blurred vision", "Headache"],
-    "symptoms_hi": ["आंखों में असहजता", "सूखापन", "धुंधली दृष्टि", "सिरदर्द"],
+    "symptoms_en": [
+      "Eye discomfort",
+      "Dryness",
+      "Blurred vision",
+      "Headache"
+    ],
+    "symptoms_hi": [
+      "आंखों में असहजता",
+      "सूखापन",
+      "धुंधली दृष्टि",
+      "सिरदर्द"
+    ],
     "first_aid_en": "Follow the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds.",
     "first_aid_hi": "20-20-20 नियम अपनाएं: हर 20 मिनट बाद 20 फीट दूर किसी चीज़ को 20 सेकंड देखें।",
     "prevention_en": "Take regular screen breaks, use proper lighting, and adjust screen brightness.",
@@ -424,8 +732,18 @@
     "condition_hi": "मेरी आँखें लाल हैं",
     "description_en": "Red eyes occur when blood vessels in the eye become irritated or inflamed. Causes include allergies, infections, dryness, or fatigue.",
     "description_hi": "लाल आंखें तब होती हैं जब आंख की रक्त वाहिकाएं उत्तेजित या सूजन हो जाती हैं। इसके कारण एलर्जी, संक्रमण, सूखापन या थकान हो सकते हैं।",
-    "symptoms_en": ["Eye redness", "Itching", "Tearing", "Discomfort"],
-    "symptoms_hi": ["आंखों का लाल होना", "खुजली", "आंसू आना", "असहजता"],
+    "symptoms_en": [
+      "Eye redness",
+      "Itching",
+      "Tearing",
+      "Discomfort"
+    ],
+    "symptoms_hi": [
+      "आंखों का लाल होना",
+      "खुजली",
+      "आंसू आना",
+      "असहजता"
+    ],
     "first_aid_en": "Use lubricating eye drops, apply cold compress, and avoid rubbing eyes.",
     "first_aid_hi": "लुब्रिकेटिंग आई ड्रॉप्स का उपयोग करें, ठंडी सिकाई करें और आंखें न रगड़ें।",
     "prevention_en": "Maintain eye hygiene, avoid allergens, and take screen breaks.",
@@ -438,8 +756,18 @@
     "condition_hi": "मुझे नेत्रश्लेष्मलाशोथ है",
     "description_en": "Conjunctivitis, also called pink eye, is inflammation of the thin membrane covering the eye and eyelid. It may be viral, bacterial, or allergic in origin.",
     "description_hi": "कंजंक्टिवाइटिस, जिसे पिंक आई भी कहते हैं, आंख और पलकों को ढकने वाली पतली झिल्ली की सूजन है। यह वायरल, बैक्टीरियल या एलर्जिक हो सकता है।",
-    "symptoms_en": ["Red eyes", "Itching", "Discharge", "Watery eyes"],
-    "symptoms_hi": ["लाल आंखें", "खुजली", "पानी या मवाद आना", "पानी भरी आंखें"],
+    "symptoms_en": [
+      "Red eyes",
+      "Itching",
+      "Discharge",
+      "Watery eyes"
+    ],
+    "symptoms_hi": [
+      "लाल आंखें",
+      "खुजली",
+      "पानी या मवाद आना",
+      "पानी भरी आंखें"
+    ],
     "first_aid_en": "Keep eyes clean, wash hands, and avoid sharing towels or cosmetics.",
     "first_aid_hi": "आंखों को साफ रखें, हाथ धोएं और तौलिया या कॉस्मेटिक साझा न करें।",
     "prevention_en": "Avoid touching eyes, maintain hygiene, and use protective eyewear.",
@@ -448,12 +776,22 @@
     "disclaimer_hi": "बैक्टीरियल कंजंक्टिवाइटिस के लिए एंटीबायोटिक आई ड्रॉप्स की आवश्यकता हो सकती है।"
   },
   {
-   "condition_en": "I have a asthma",
+    "condition_en": "I have a asthma",
     "condition_hi": "मुझे अस्थमा है",
     "description_en": "Asthma is a chronic respiratory condition characterized by inflammation and narrowing of the airways, leading to difficulty in breathing. Triggers include allergens, respiratory infections, exercise, cold air, and stress.",
     "description_hi": "अस्थमा एक दीर्घकालिक श्वसन रोग है जिसमें वायुमार्ग में सूजन और संकीर्णता होती है, जिससे सांस लेने में कठिनाई होती है। ट्रिगर में एलर्जन, श्वसन संक्रमण, व्यायाम, ठंडी हवा और तनाव शामिल हैं।",
-    "symptoms_en": ["Shortness of breath", "Wheezing", "Chest tightness", "Coughing, especially at night"],
-    "symptoms_hi": ["सांस लेने में कठिनाई", "साँस में सीटी जैसी आवाज़", "छाती में दबाव", "खांसी, विशेषकर रात में"],
+    "symptoms_en": [
+      "Shortness of breath",
+      "Wheezing",
+      "Chest tightness",
+      "Coughing, especially at night"
+    ],
+    "symptoms_hi": [
+      "सांस लेने में कठिनाई",
+      "साँस में सीटी जैसी आवाज़",
+      "छाती में दबाव",
+      "खांसी, विशेषकर रात में"
+    ],
     "first_aid_en": "Use a prescribed inhaler, sit upright, remain calm, and seek medical attention if symptoms persist.",
     "first_aid_hi": "निर्धारित इनहेलर का उपयोग करें, सीधे बैठें, शांत रहें और यदि लक्षण बने रहें तो डॉक्टर से मिलें।",
     "prevention_en": "Avoid triggers, follow asthma action plan, take prescribed medications, and monitor symptoms regularly.",
@@ -462,12 +800,22 @@
     "disclaimer_hi": "गंभीर अस्थमा अटैक जानलेवा हो सकते हैं। तुरंत चिकित्सा सहायता आवश्यक है।"
   },
   {
-    "condition_en":"I have a bronchitis",
+    "condition_en": "I have a bronchitis",
     "condition_hi": "मुझे ब्रोंकाइटिस है",
     "description_en": "Bronchitis is inflammation of the bronchial tubes, which carry air to the lungs. It can be acute (usually due to infection) or chronic (linked to smoking or pollution).",
     "description_hi": "ब्रोंकाइटिस ब्रोंकियल ट्यूब्स की सूजन है, जो फेफड़ों तक हवा पहुंचाती हैं। यह तीव्र (अक्सर संक्रमण से) या पुरानी (धूम्रपान या प्रदूषण से) हो सकती है।",
-    "symptoms_en": ["Cough with mucus", "Fatigue", "Shortness of breath", "Mild fever"],
-    "symptoms_hi": ["बलगम वाली खांसी", "थकान", "सांस लेने में कठिनाई", "हल्का बुखार"],
+    "symptoms_en": [
+      "Cough with mucus",
+      "Fatigue",
+      "Shortness of breath",
+      "Mild fever"
+    ],
+    "symptoms_hi": [
+      "बलगम वाली खांसी",
+      "थकान",
+      "सांस लेने में कठिनाई",
+      "हल्का बुखार"
+    ],
     "first_aid_en": "Rest, drink plenty of fluids, use a humidifier, and take prescribed medications.",
     "first_aid_hi": "आराम करें, पर्याप्त तरल पदार्थ पिएं, ह्यूमिडिफ़ायर का उपयोग करें और निर्धारित दवा लें।",
     "prevention_en": "Avoid smoking and pollutants, maintain hygiene, and get vaccinated for influenza.",
@@ -480,8 +828,22 @@
     "condition_hi": "मुझे फ्लू है",
     "description_en": "Influenza (flu) is a contagious respiratory infection caused by influenza viruses. It affects the nose, throat, and sometimes lungs, and spreads through droplets from coughs or sneezes.",
     "description_hi": "इन्फ्लूएंजा (फ्लू) एक संक्रामक श्वसन संक्रमण है जो इन्फ्लूएंजा वायरस से होता है। यह नाक, गला और कभी-कभी फेफड़ों को प्रभावित करता है और खांसी या छींक से फैलता है।",
-    "symptoms_en": ["Fever", "Cough", "Sore throat", "Muscle aches", "Fatigue", "Runny nose"],
-    "symptoms_hi": ["बुखार", "खांसी", "गले में दर्द", "मांसपेशियों में दर्द", "थकान", "नाक बहना"],
+    "symptoms_en": [
+      "Fever",
+      "Cough",
+      "Sore throat",
+      "Muscle aches",
+      "Fatigue",
+      "Runny nose"
+    ],
+    "symptoms_hi": [
+      "बुखार",
+      "खांसी",
+      "गले में दर्द",
+      "मांसपेशियों में दर्द",
+      "थकान",
+      "नाक बहना"
+    ],
     "first_aid_en": "Rest, stay hydrated, use fever reducers if needed, and consult a doctor if severe.",
     "first_aid_hi": "आराम करें, तरल पदार्थ पिएं, आवश्यकता होने पर बुखार कम करने वाली दवा लें और गंभीर होने पर डॉक्टर से मिलें।",
     "prevention_en": "Get annual flu vaccination, practice hand hygiene, and avoid close contact with infected individuals.",
@@ -490,12 +852,24 @@
     "disclaimer_hi": "उच्च बुखार, सांस लेने में कठिनाई या लक्षणों में बिगड़ने पर डॉक्टर से मिलें।"
   },
   {
-    "condition_en":"I have a sinus infection",
+    "condition_en": "I have a sinus infection",
     "condition_hi": "मुझे साइनस का संक्रमण है",
     "description_en": "A sinus infection (sinusitis) is inflammation or infection of the sinuses, often due to viruses, bacteria, or allergies. It leads to mucus buildup and pressure in the face.",
     "description_hi": "साइनस संक्रमण (साइनसाइटिस) साइनस की सूजन या संक्रमण है, अक्सर वायरस, बैक्टीरिया या एलर्जी के कारण। इससे बलगम का जमाव और चेहरे में दबाव होता है।",
-    "symptoms_en": ["Nasal congestion", "Facial pain or pressure", "Headache", "Runny nose", "Fever"],
-    "symptoms_hi": ["नाक बंद होना", "चेहरे में दर्द या दबाव", "सिरदर्द", "नाक बहना", "बुखार"],
+    "symptoms_en": [
+      "Nasal congestion",
+      "Facial pain or pressure",
+      "Headache",
+      "Runny nose",
+      "Fever"
+    ],
+    "symptoms_hi": [
+      "नाक बंद होना",
+      "चेहरे में दर्द या दबाव",
+      "सिरदर्द",
+      "नाक बहना",
+      "बुखार"
+    ],
     "first_aid_en": "Stay hydrated, use saline nasal sprays, apply warm compresses, and rest.",
     "first_aid_hi": "तरल पदार्थ पिएं, सलाइन नेज़ल स्प्रे का उपयोग करें, गर्म सिकाई करें और आराम करें।",
     "prevention_en": "Avoid allergens, practice good hygiene, and manage allergies effectively.",
@@ -504,12 +878,24 @@
     "disclaimer_hi": "लगातार या गंभीर साइनस संक्रमण में एंटीबायोटिक या विशेषज्ञ से परामर्श आवश्यक हो सकता है।"
   },
   {
-    "condition_en":"I have a migraine",
+    "condition_en": "I have a migraine",
     "condition_hi": "मुझे माइग्रेन है",
     "description_en": "Migraine is a neurological disorder marked by intense, recurring headaches, often accompanied by nausea, vomiting, and sensitivity to light or sound.",
     "description_hi": "माइग्रेन एक न्यूरोलॉजिकल विकार है जिसमें तीव्र, दोहराए जाने वाले सिरदर्द होते हैं, अक्सर मतली, उल्टी और प्रकाश या ध्वनि के प्रति संवेदनशीलता के साथ।",
-    "symptoms_en": ["Severe headache", "Nausea", "Vomiting", "Sensitivity to light and sound", "Visual disturbances"],
-    "symptoms_hi": ["तीव्र सिरदर्द", "मतली", "उल्टी", "प्रकाश और ध्वनि के प्रति संवेदनशीलता", "दृष्टि में बदलाव"],
+    "symptoms_en": [
+      "Severe headache",
+      "Nausea",
+      "Vomiting",
+      "Sensitivity to light and sound",
+      "Visual disturbances"
+    ],
+    "symptoms_hi": [
+      "तीव्र सिरदर्द",
+      "मतली",
+      "उल्टी",
+      "प्रकाश और ध्वनि के प्रति संवेदनशीलता",
+      "दृष्टि में बदलाव"
+    ],
     "first_aid_en": "Rest in a quiet, dark room, use prescribed pain relief medications, and stay hydrated.",
     "first_aid_hi": "शांत और अंधेरे कमरे में आराम करें, निर्धारित दर्द निवारक दवा लें और तरल पदार्थ पिएं।",
     "prevention_en": "Identify and avoid triggers, maintain regular sleep, manage stress, and follow medical advice.",
@@ -522,8 +908,18 @@
     "condition_hi": "मुझे उच्च रक्तचाप है",
     "description_en": "Hypertension, or high blood pressure, is a chronic condition where blood pressure in the arteries is elevated. It increases risk for heart disease, stroke, and kidney problems.",
     "description_hi": "हाई ब्लड प्रेशर या हाइपरटेंशन एक दीर्घकालिक स्थिति है जिसमें धमनी में रक्तचाप बढ़ा रहता है। यह हृदय रोग, स्ट्रोक और गुर्दे की समस्याओं का जोखिम बढ़ाता है।",
-    "symptoms_en": ["Often asymptomatic", "Headache", "Dizziness", "Blurred vision in severe cases"],
-    "symptoms_hi": ["अक्सर कोई लक्षण नहीं", "सिरदर्द", "चक्कर", "गंभीर मामलों में धुंधली दृष्टि"],
+    "symptoms_en": [
+      "Often asymptomatic",
+      "Headache",
+      "Dizziness",
+      "Blurred vision in severe cases"
+    ],
+    "symptoms_hi": [
+      "अक्सर कोई लक्षण नहीं",
+      "सिरदर्द",
+      "चक्कर",
+      "गंभीर मामलों में धुंधली दृष्टि"
+    ],
     "first_aid_en": "Monitor blood pressure, reduce salt intake, manage stress, and take prescribed medications.",
     "first_aid_hi": "रक्तचाप की निगरानी करें, नमक कम करें, तनाव नियंत्रित करें और निर्धारित दवा लें।",
     "prevention_en": "Maintain healthy diet and weight, exercise regularly, avoid smoking and alcohol.",
@@ -532,12 +928,24 @@
     "disclaimer_hi": "बहुत उच्च रक्तचाप में तुरंत चिकित्सा सहायता आवश्यक हो सकती है।"
   },
   {
-    "condition_en":"I have a low blood pressure",
+    "condition_en": "I have a low blood pressure",
     "condition_hi": "मेरा रक्तचाप कम है",
     "description_en": "Low blood pressure (hypotension) occurs when blood pressure is below the normal range, potentially causing dizziness, fainting, and inadequate blood flow to organs.",
     "description_hi": "लो ब्लड प्रेशर (हाइपोटेंशन) तब होता है जब रक्तचाप सामान्य सीमा से कम होता है, जिससे चक्कर, बेहोशी और अंगों में पर्याप्त रक्त प्रवाह की कमी हो सकती है।",
-    "symptoms_en": ["Dizziness", "Fainting", "Blurred vision", "Fatigue", "Nausea"],
-    "symptoms_hi": ["चक्कर", "बेहोशी", "धुंधली दृष्टि", "थकान", "मतली"],
+    "symptoms_en": [
+      "Dizziness",
+      "Fainting",
+      "Blurred vision",
+      "Fatigue",
+      "Nausea"
+    ],
+    "symptoms_hi": [
+      "चक्कर",
+      "बेहोशी",
+      "धुंधली दृष्टि",
+      "थकान",
+      "मतली"
+    ],
     "first_aid_en": "Sit or lie down, drink water, increase salt intake if advised, and monitor blood pressure.",
     "first_aid_hi": "बैठ जाएं या लेट जाएं, पानी पिएं, आवश्यकता होने पर नमक बढ़ाएं और रक्तचाप की निगरानी करें।",
     "prevention_en": "Stay hydrated, rise slowly from sitting/lying positions, and follow medical advice.",
@@ -550,8 +958,20 @@
     "condition_hi": "मेरा रक्तचाप कम है",
     "description_en": "Diabetes mellitus is a metabolic disorder characterized by high blood sugar levels due to insufficient insulin production or action. Chronic hyperglycemia can damage organs over time.",
     "description_hi": "डायबिटीज मेलिटस एक चयापचय विकार है जिसमें इंसुलिन की अपर्याप्तता या क्रिया के कारण रक्त शर्करा का स्तर उच्च होता है। दीर्घकालिक उच्च रक्त शर्करा अंगों को नुकसान पहुंचा सकता है।",
-    "symptoms_en": ["Frequent urination", "Excessive thirst", "Unexplained weight loss", "Fatigue", "Blurred vision"],
-    "symptoms_hi": ["बार-बार पेशाब आना", "अत्यधिक प्यास", "अनजाने वजन घटना", "थकान", "धुंधली दृष्टि"],
+    "symptoms_en": [
+      "Frequent urination",
+      "Excessive thirst",
+      "Unexplained weight loss",
+      "Fatigue",
+      "Blurred vision"
+    ],
+    "symptoms_hi": [
+      "बार-बार पेशाब आना",
+      "अत्यधिक प्यास",
+      "अनजाने वजन घटना",
+      "थकान",
+      "धुंधली दृष्टि"
+    ],
     "first_aid_en": "Monitor blood sugar, follow prescribed medications or insulin, maintain hydration, and eat balanced meals.",
     "first_aid_hi": "रक्त शर्करा की निगरानी करें, निर्धारित दवा या इंसुलिन लें, हाइड्रेटेड रहें और संतुलित भोजन करें।",
     "prevention_en": "Maintain healthy diet, regular physical activity, avoid obesity, and monitor blood sugar levels.",
@@ -564,8 +984,20 @@
     "condition_hi": "मुझे निर्जलीकरण है",
     "description_en": "Dehydration occurs when the body loses more fluids than it takes in, leading to impaired body functions. Causes include excessive sweating, diarrhea, vomiting, or inadequate fluid intake.",
     "description_hi": "निर्जलीकरण तब होता है जब शरीर में पानी की कमी होती है, जिससे शरीर की कार्यप्रणाली प्रभावित होती है। कारणों में अत्यधिक पसीना, दस्त, उल्टी या पर्याप्त तरल न लेना शामिल हैं।",
-    "symptoms_en": ["Thirst", "Dry mouth and skin", "Fatigue", "Dizziness", "Dark urine"],
-    "symptoms_hi": ["प्यास", "मुंह और त्वचा का सूखापन", "थकान", "चक्कर", "गहरा पेशाब"],
+    "symptoms_en": [
+      "Thirst",
+      "Dry mouth and skin",
+      "Fatigue",
+      "Dizziness",
+      "Dark urine"
+    ],
+    "symptoms_hi": [
+      "प्यास",
+      "मुंह और त्वचा का सूखापन",
+      "थकान",
+      "चक्कर",
+      "गहरा पेशाब"
+    ],
     "first_aid_en": "Drink water or oral rehydration solution (ORS) slowly, rest in a cool place.",
     "first_aid_hi": "धीरे-धीरे पानी या ORS पिएं और ठंडी जगह पर आराम करें।",
     "prevention_en": "Maintain adequate fluid intake, especially in hot weather or during illness.",
@@ -578,8 +1010,20 @@
     "condition_hi": "मैं जल गया हूं",
     "description_en": "A burn is tissue damage caused by heat, chemicals, electricity, radiation, or friction. Burns are classified as first, second, or third degree based on severity and depth.",
     "description_hi": "जलन ऊतक क्षति है जो गर्मी, रसायन, बिजली, विकिरण या घर्षण से होती है। जलन की गंभीरता और गहराई के आधार पर इसे प्रथम, द्वितीय या तृतीय डिग्री में वर्गीकृत किया जाता है।",
-    "symptoms_en": ["Redness", "Pain", "Blisters", "Swelling", "Peeling skin in severe burns"],
-    "symptoms_hi": ["लालिमा", "दर्द", "छाले", "सूजन", "गंभीर जलन में त्वचा का छिलना"],
+    "symptoms_en": [
+      "Redness",
+      "Pain",
+      "Blisters",
+      "Swelling",
+      "Peeling skin in severe burns"
+    ],
+    "symptoms_hi": [
+      "लालिमा",
+      "दर्द",
+      "छाले",
+      "सूजन",
+      "गंभीर जलन में त्वचा का छिलना"
+    ],
     "first_aid_en": "Cool the burn under running water, cover with clean cloth, avoid applying ice or butter, and seek medical care for severe burns.",
     "first_aid_hi": "जलन को चलती पानी के नीचे ठंडा करें, साफ कपड़े से ढकें, बर्फ या मक्खन न लगाएं और गंभीर जलन में डॉक्टर से मिलें।",
     "prevention_en": "Handle hot objects carefully, use protective equipment, and keep chemicals out of reach.",
@@ -587,13 +1031,25 @@
     "disclaimer_en": "Severe burns may require immediate medical attention and specialized care.",
     "disclaimer_hi": "गंभीर जलन में तुरंत चिकित्सा और विशेषज्ञ देखभाल की आवश्यकता होती है।"
   },
-   {
-    "condition_en":"I have a sunburn",
+  {
+    "condition_en": "I have a sunburn",
     "condition_hi": "मुझे सनबर्न हो गया है",
     "description_en": "Sunburn is skin damage caused by excessive exposure to ultraviolet (UV) rays from the sun. It leads to redness, pain, and in severe cases, blistering or peeling of the skin.",
     "description_hi": "सनबर्न त्वचा की क्षति है जो सूर्य की अल्ट्रावायलेट (UV) किरणों के अत्यधिक संपर्क से होती है। इससे त्वचा में लालिमा, दर्द और गंभीर मामलों में छाले या त्वचा का छिलना हो सकता है।",
-    "symptoms_en": ["Red, painful skin", "Swelling", "Blisters", "Peeling skin", "Itchiness"],
-    "symptoms_hi": ["लाल, दर्दनाक त्वचा", "सूजन", "छाले", "त्वचा का छिलना", "खुजली"],
+    "symptoms_en": [
+      "Red, painful skin",
+      "Swelling",
+      "Blisters",
+      "Peeling skin",
+      "Itchiness"
+    ],
+    "symptoms_hi": [
+      "लाल, दर्दनाक त्वचा",
+      "सूजन",
+      "छाले",
+      "त्वचा का छिलना",
+      "खुजली"
+    ],
     "first_aid_en": "Move to shade, cool the skin with cold water or compress, apply soothing aloe vera gel, and stay hydrated.",
     "first_aid_hi": "छाया में जाएं, त्वचा को ठंडे पानी या सिकाई से ठंडा करें, एलोवेरा जेल लगाएं और हाइड्रेटेड रहें।",
     "prevention_en": "Use sunscreen, wear protective clothing, and avoid prolonged sun exposure, especially during peak hours.",
@@ -602,12 +1058,24 @@
     "disclaimer_hi": "छाले या बुखार वाले गंभीर सनबर्न में डॉक्टर से मिलें।"
   },
   {
-    "condition_en":"I have a acne",
+    "condition_en": "I have a acne",
     "condition_hi": "मुझे मुँहासा है",
     "description_en": "Acne is a common skin condition caused by clogged hair follicles and excess oil production, often leading to pimples, blackheads, or cysts.",
     "description_hi": "मुंहासे एक सामान्य त्वचा रोग है जो बालों के रोम छिद्रों के बंद होने और तेल के अत्यधिक उत्पादन के कारण होता है, जिससे पिंपल, ब्लैकहेड या सिस्ट बन सकते हैं।",
-    "symptoms_en": ["Pimples", "Blackheads", "Whiteheads", "Oily skin", "Inflamed lesions"],
-    "symptoms_hi": ["पिंपल", "ब्लैकहेड", "व्हाइटहेड", "तेल वाली त्वचा", "सूजन वाले घाव"],
+    "symptoms_en": [
+      "Pimples",
+      "Blackheads",
+      "Whiteheads",
+      "Oily skin",
+      "Inflamed lesions"
+    ],
+    "symptoms_hi": [
+      "पिंपल",
+      "ब्लैकहेड",
+      "व्हाइटहेड",
+      "तेल वाली त्वचा",
+      "सूजन वाले घाव"
+    ],
     "first_aid_en": "Cleanse skin gently, avoid picking pimples, use over-the-counter acne treatments, and maintain hygiene.",
     "first_aid_hi": "त्वचा को धीरे-धीरे साफ करें, पिंपल न तोड़ें, ओवर-द-काउंटर मुंहासे दवा का उपयोग करें और स्वच्छता बनाए रखें।",
     "prevention_en": "Maintain a regular skincare routine, avoid excessive oily cosmetics, and follow a healthy diet.",
@@ -620,8 +1088,20 @@
     "condition_hi": "मुझे एक्जिमा है",
     "description_en": "Eczema, or atopic dermatitis, is a chronic inflammatory skin condition causing itchy, red, and dry patches. It is often triggered by allergens, irritants, or stress.",
     "description_hi": "एक्जिमा या एटोपिक डर्मेटाइटिस एक दीर्घकालिक सूजन वाली त्वचा की स्थिति है जो खुजली, लाल और सूखी त्वचा के पैच पैदा करती है। यह अक्सर एलर्जन, उत्तेजक पदार्थ या तनाव से होता है।",
-    "symptoms_en": ["Itchy skin", "Red patches", "Dry or scaly skin", "Swelling", "Crusting in severe cases"],
-    "symptoms_hi": ["खुजली वाली त्वचा", "लाल पैच", "सूखी या रूखी त्वचा", "सूजन", "गंभीर मामलों में क्रस्ट बनना"],
+    "symptoms_en": [
+      "Itchy skin",
+      "Red patches",
+      "Dry or scaly skin",
+      "Swelling",
+      "Crusting in severe cases"
+    ],
+    "symptoms_hi": [
+      "खुजली वाली त्वचा",
+      "लाल पैच",
+      "सूखी या रूखी त्वचा",
+      "सूजन",
+      "गंभीर मामलों में क्रस्ट बनना"
+    ],
     "first_aid_en": "Apply moisturizers, avoid scratching, use prescribed topical steroids, and identify triggers.",
     "first_aid_hi": "मॉइस्चराइज़र लगाएं, खुरचने से बचें, निर्धारित टॉपिकल स्टेरॉयड का उपयोग करें और ट्रिगर पहचानें।",
     "prevention_en": "Maintain skin hydration, avoid irritants, wear soft clothing, and manage stress.",
@@ -634,8 +1114,18 @@
     "condition_hi": "मुझे सोरायसिस है",
     "description_en": "Psoriasis is a chronic autoimmune skin disorder causing rapid skin cell buildup, resulting in thick, red, scaly patches often on elbows, knees, or scalp.",
     "description_hi": "सोरायसिस एक दीर्घकालिक ऑटोइम्यून त्वचा रोग है जिसमें त्वचा कोशिकाओं का तेज़ निर्माण होता है, जिससे कोहनियों, घुटनों या सिर की त्वचा पर मोटे, लाल और रूखे पैच बनते हैं।",
-    "symptoms_en": ["Red, scaly patches", "Itching", "Dry or cracked skin", "Nail changes"],
-    "symptoms_hi": ["लाल, रूखे पैच", "खुजली", "सूखी या फटी त्वचा", "नाखून में बदलाव"],
+    "symptoms_en": [
+      "Red, scaly patches",
+      "Itching",
+      "Dry or cracked skin",
+      "Nail changes"
+    ],
+    "symptoms_hi": [
+      "लाल, रूखे पैच",
+      "खुजली",
+      "सूखी या फटी त्वचा",
+      "नाखून में बदलाव"
+    ],
     "first_aid_en": "Use moisturizers, follow prescribed topical treatments, avoid triggers, and maintain hygiene.",
     "first_aid_hi": "मॉइस्चराइज़र का उपयोग करें, निर्धारित टॉपिकल दवा लें, ट्रिगर से बचें और स्वच्छता बनाए रखें।",
     "prevention_en": "Manage stress, avoid skin injuries, maintain healthy lifestyle, and adhere to medical treatment.",
@@ -648,8 +1138,18 @@
     "condition_hi": "मेरे बाल झड़ रहे हैं",
     "description_en": "Hair loss (alopecia) refers to partial or complete loss of hair on the scalp or body. Causes include genetics, hormonal changes, stress, illness, or nutritional deficiencies.",
     "description_hi": "बाल झड़ना (एलोपेसिया) का मतलब है सिर या शरीर पर बालों का आंशिक या पूर्ण रूप से झड़ना। कारणों में आनुवंशिकी, हार्मोनल बदलाव, तनाव, बीमारी या पोषण की कमी शामिल हैं।",
-    "symptoms_en": ["Thinning hair", "Bald patches", "Excessive shedding", "Itchy scalp in some cases"],
-    "symptoms_hi": ["बालों का पतलापन", "टूटे हुए पैच", "अत्यधिक झड़ना", "कुछ मामलों में खुजली वाली खोपड़ी"],
+    "symptoms_en": [
+      "Thinning hair",
+      "Bald patches",
+      "Excessive shedding",
+      "Itchy scalp in some cases"
+    ],
+    "symptoms_hi": [
+      "बालों का पतलापन",
+      "टूटे हुए पैच",
+      "अत्यधिक झड़ना",
+      "कुछ मामलों में खुजली वाली खोपड़ी"
+    ],
     "first_aid_en": "Maintain gentle hair care, ensure balanced diet, avoid harsh chemicals, and consult dermatologist if persistent.",
     "first_aid_hi": "नरम बालों की देखभाल रखें, संतुलित आहार लें, कठोर रसायनों से बचें और लगातार बाल झड़ने पर त्वचा विशेषज्ञ से मिलें।",
     "prevention_en": "Reduce stress, eat nutritious food, avoid tight hairstyles, and follow proper hair care routines.",
@@ -662,8 +1162,18 @@
     "condition_hi": "मुझे मूत्र संक्रमण है",
     "description_en": "Urinary tract infection (UTI) is an infection of the urinary system, usually caused by bacteria. It can affect the bladder, urethra, or kidneys.",
     "description_hi": "मूत्रमार्ग संक्रमण (UTI) मूत्र प्रणाली का संक्रमण है, जो आमतौर पर बैक्टीरिया के कारण होता है। यह मूत्राशय, मूत्रमार्ग या किडनी को प्रभावित कर सकता है।",
-    "symptoms_en": ["Burning sensation during urination", "Frequent urination", "Lower abdominal pain", "Cloudy or strong-smelling urine"],
-    "symptoms_hi": ["पेशाब करते समय जलन", "बार-बार पेशाब आना", "निचले पेट में दर्द", "धुंधला या बदबू वाला पेशाब"],
+    "symptoms_en": [
+      "Burning sensation during urination",
+      "Frequent urination",
+      "Lower abdominal pain",
+      "Cloudy or strong-smelling urine"
+    ],
+    "symptoms_hi": [
+      "पेशाब करते समय जलन",
+      "बार-बार पेशाब आना",
+      "निचले पेट में दर्द",
+      "धुंधला या बदबू वाला पेशाब"
+    ],
     "first_aid_en": "Drink plenty of water, maintain hygiene, and take prescribed antibiotics if confirmed.",
     "first_aid_hi": "पर्याप्त पानी पिएं, स्वच्छता बनाए रखें और पुष्टि होने पर निर्धारित एंटीबायोटिक लें।",
     "prevention_en": "Urinate regularly, wipe from front to back, maintain hygiene, and avoid holding urine for long.",
@@ -672,12 +1182,22 @@
     "disclaimer_hi": "UTI का इलाज न होने पर किडनी संक्रमण हो सकता है। तुरंत डॉक्टर से मिलें।"
   },
   {
-   "condition_en": "I have a kidney stone",
+    "condition_en": "I have a kidney stone",
     "condition_hi": "मुझे गुर्दे में पथरी है",
     "description_en": "Kidney stones are hard deposits of minerals and salts that form inside the kidneys. They can cause severe pain and urinary complications.",
     "description_hi": "किडनी स्टोन खनिजों और नमकों के सख्त जमाव हैं जो किडनी में बनते हैं। यह गंभीर दर्द और मूत्र संबंधी समस्याएं पैदा कर सकते हैं।",
-    "symptoms_en": ["Severe flank pain", "Blood in urine", "Frequent urination", "Nausea and vomiting"],
-    "symptoms_hi": ["तीव्र पीठ/किडनी दर्द", "पेशाब में खून", "बार-बार पेशाब आना", "मतली और उल्टी"],
+    "symptoms_en": [
+      "Severe flank pain",
+      "Blood in urine",
+      "Frequent urination",
+      "Nausea and vomiting"
+    ],
+    "symptoms_hi": [
+      "तीव्र पीठ/किडनी दर्द",
+      "पेशाब में खून",
+      "बार-बार पेशाब आना",
+      "मतली और उल्टी"
+    ],
     "first_aid_en": "Drink plenty of water, use pain relievers as prescribed, and seek urologist care for large stones.",
     "first_aid_hi": "पर्याप्त पानी पिएं, निर्धारित अनुसार दर्द निवारक लें और बड़े पत्थरों के लिए यूरोलॉजिस्ट से मिलें।",
     "prevention_en": "Stay hydrated, limit salt intake, maintain healthy diet, and avoid dehydration.",
@@ -690,8 +1210,20 @@
     "condition_hi": "मुझे पित्ताशय की पथरी है",
     "description_en": "Gallstones are solid particles that form in the gallbladder due to imbalances in bile components. They can block bile flow and cause pain or infection.",
     "description_hi": "गॉलस्टोन पित्ताशय में ठोस कण होते हैं जो पित्त के घटकों में असंतुलन के कारण बनते हैं। यह पित्त प्रवाह को रोक सकते हैं और दर्द या संक्रमण पैदा कर सकते हैं।",
-    "symptoms_en": ["Abdominal pain (especially right upper quadrant)", "Nausea", "Vomiting", "Indigestion", "Jaundice in severe cases"],
-    "symptoms_hi": ["पेट में दर्द (विशेषकर दाहिने ऊपरी हिस्से में)", "मतली", "उल्टी", "अपच", "गंभीर मामलों में पीलिया"],
+    "symptoms_en": [
+      "Abdominal pain (especially right upper quadrant)",
+      "Nausea",
+      "Vomiting",
+      "Indigestion",
+      "Jaundice in severe cases"
+    ],
+    "symptoms_hi": [
+      "पेट में दर्द (विशेषकर दाहिने ऊपरी हिस्से में)",
+      "मतली",
+      "उल्टी",
+      "अपच",
+      "गंभीर मामलों में पीलिया"
+    ],
     "first_aid_en": "Avoid fatty meals, stay hydrated, manage pain with medications, and consult a doctor for persistent symptoms.",
     "first_aid_hi": "तैलीय भोजन से बचें, हाइड्रेटेड रहें, दवा से दर्द नियंत्रित करें और लगातार लक्षण होने पर डॉक्टर से मिलें।",
     "prevention_en": "Maintain healthy weight, eat balanced diet, avoid rapid weight loss, and exercise regularly.",
@@ -704,8 +1236,20 @@
     "condition_hi": "मुझे गठिया रोग है",
     "description_en": "Arthritis is inflammation of one or more joints, causing pain, stiffness, and reduced mobility. Common types include osteoarthritis and rheumatoid arthritis.",
     "description_hi": "आर्थराइटिस एक या अधिक जोड़ो में सूजन है, जिससे दर्द, अकड़न और गतिशीलता में कमी होती है। सामान्य प्रकारों में ऑस्टियोआर्थराइटिस और रुमेटॉयड आर्थराइटिस शामिल हैं।",
-    "symptoms_en": ["Joint pain", "Swelling", "Stiffness", "Reduced range of motion", "Warmth around joints"],
-    "symptoms_hi": ["जोड़ों में दर्द", "सूजन", "कठोरपन", "गतिशीलता में कमी", "जोड़ों के आसपास गर्मी"],
+    "symptoms_en": [
+      "Joint pain",
+      "Swelling",
+      "Stiffness",
+      "Reduced range of motion",
+      "Warmth around joints"
+    ],
+    "symptoms_hi": [
+      "जोड़ों में दर्द",
+      "सूजन",
+      "कठोरपन",
+      "गतिशीलता में कमी",
+      "जोड़ों के आसपास गर्मी"
+    ],
     "first_aid_en": "Rest affected joints, apply ice or heat as advised, use prescribed medications, and perform gentle exercises.",
     "first_aid_hi": "प्रभावित जोड़ को आराम दें, चिकित्सकीय अनुसार बर्फ या गर्मी लगाएं, निर्धारित दवा लें और हल्के व्यायाम करें।",
     "prevention_en": "Maintain healthy weight, stay physically active, avoid joint injuries, and follow medical advice.",
@@ -718,8 +1262,20 @@
     "condition_hi": "मुझे जोड़ों में दर्द है",
     "description_en": "Joint pain (arthralgia) is discomfort or soreness in any joint. Causes include arthritis, injury, infection, or overuse.",
     "description_hi": "जोड़ दर्द (आर्थलगिया) किसी भी जोड़ में असहजता या दर्द है। कारणों में आर्थराइटिस, चोट, संक्रमण या अधिक उपयोग शामिल हैं।",
-    "symptoms_en": ["Pain", "Stiffness", "Swelling", "Redness", "Limited movement"],
-    "symptoms_hi": ["दर्द", "कठोरपन", "सूजन", "लालिमा", "गतिशीलता में कमी"],
+    "symptoms_en": [
+      "Pain",
+      "Stiffness",
+      "Swelling",
+      "Redness",
+      "Limited movement"
+    ],
+    "symptoms_hi": [
+      "दर्द",
+      "कठोरपन",
+      "सूजन",
+      "लालिमा",
+      "गतिशीलता में कमी"
+    ],
     "first_aid_en": "Rest the joint, apply ice or heat, take over-the-counter pain relievers, and avoid strenuous activity.",
     "first_aid_hi": "जोड़ को आराम दें, बर्फ या गर्मी लगाएं, ओवर-द-काउंटर दर्द निवारक लें और भारी गतिविधि से बचें।",
     "prevention_en": "Maintain healthy weight, warm-up before exercise, avoid repetitive stress, and strengthen muscles around joints.",
@@ -727,13 +1283,23 @@
     "disclaimer_en": "Persistent or severe joint pain should be evaluated by a healthcare professional.",
     "disclaimer_hi": "लगातार या गंभीर जोड़ दर्द में स्वास्थ्य विशेषज्ञ से मिलें।"
   },
-   {
+  {
     "condition_en": "I have a muscle cramp",
     "condition_hi": "मुझे मांसपेशियों में ऐंठन है",
     "description_en": "Muscle cramps are sudden, involuntary contractions of a muscle or group of muscles, causing pain and temporary immobility. They often occur due to dehydration, electrolyte imbalance, or overuse.",
     "description_hi": "मांसपेशियों के ऐंठन अचानक, अनैच्छिक मांसपेशी संकुचन हैं, जो दर्द और अस्थायी गतिहीनता पैदा करते हैं। यह अक्सर निर्जलीकरण, इलेक्ट्रोलाइट असंतुलन या अधिक उपयोग के कारण होता है।",
-    "symptoms_en": ["Sudden sharp pain", "Muscle tightness", "Visible twitching", "Difficulty moving the affected muscle"],
-    "symptoms_hi": ["अचानक तीव्र दर्द", "मांसपेशियों में कड़कापन", "दिखने वाला झटका", "प्रभावित मांसपेशी को हिलाने में कठिनाई"],
+    "symptoms_en": [
+      "Sudden sharp pain",
+      "Muscle tightness",
+      "Visible twitching",
+      "Difficulty moving the affected muscle"
+    ],
+    "symptoms_hi": [
+      "अचानक तीव्र दर्द",
+      "मांसपेशियों में कड़कापन",
+      "दिखने वाला झटका",
+      "प्रभावित मांसपेशी को हिलाने में कठिनाई"
+    ],
     "first_aid_en": "Stretch and massage the affected muscle, hydrate well, and apply heat if needed.",
     "first_aid_hi": "प्रभावित मांसपेशी को खींचें और मालिश करें, पर्याप्त पानी पिएं और आवश्यकता पड़ने पर गर्मी लगाएं।",
     "prevention_en": "Stay hydrated, maintain electrolyte balance, warm up before exercise, and avoid overexertion.",
@@ -742,12 +1308,22 @@
     "disclaimer_hi": "बार-बार या गंभीर ऐंठन अंतर्निहित चिकित्सा स्थितियों का संकेत हो सकती है, इसके लिए जाँच आवश्यक है।"
   },
   {
-   "condition_en": "I have a sciatica",
+    "condition_en": "I have a sciatica",
     "condition_hi": "मुझे साइटिका है",
     "description_en": "Sciatica is pain along the sciatic nerve, which runs from the lower back down to the legs. It is commonly caused by a herniated disc, spinal stenosis, or nerve compression.",
     "description_hi": "सियाटिका दर्द सियाटिक तंत्रिका के साथ होता है, जो निचली पीठ से पैर तक जाती है। यह आमतौर पर हर्नियेटेड डिस्क, स्पाइनल स्टेनोसिस या नस के दबाव के कारण होता है।",
-    "symptoms_en": ["Lower back pain", "Pain radiating down the leg", "Numbness or tingling", "Muscle weakness in leg"],
-    "symptoms_hi": ["निचली पीठ में दर्द", "पैर तक फैलता हुआ दर्द", "सुनापन या झुनझुनी", "पैर में मांसपेशियों की कमजोरी"],
+    "symptoms_en": [
+      "Lower back pain",
+      "Pain radiating down the leg",
+      "Numbness or tingling",
+      "Muscle weakness in leg"
+    ],
+    "symptoms_hi": [
+      "निचली पीठ में दर्द",
+      "पैर तक फैलता हुआ दर्द",
+      "सुनापन या झुनझुनी",
+      "पैर में मांसपेशियों की कमजोरी"
+    ],
     "first_aid_en": "Rest, apply ice or heat, gentle stretching exercises, and take pain relievers as needed.",
     "first_aid_hi": "आराम करें, बर्फ या गर्मी लगाएं, हल्के स्ट्रेचिंग व्यायाम करें और आवश्यकता पड़ने पर दर्द निवारक लें।",
     "prevention_en": "Maintain proper posture, strengthen core muscles, avoid heavy lifting, and exercise regularly.",
@@ -760,8 +1336,18 @@
     "condition_hi": "मुझे सुन्नपन है",
     "description_en": "Numbness is a loss of sensation or feeling in a part of the body, often due to nerve compression, poor circulation, or neurological disorders.",
     "description_hi": "सुनापन शरीर के किसी हिस्से में संवेदनशीलता या महसूस करने की क्षमता का नुकसान है, अक्सर नसों के दबाव, खराब परिसंचरण या तंत्रिका संबंधी विकारों के कारण होता है।",
-    "symptoms_en": ["Loss of feeling", "Tingling or prickling sensation", "Muscle weakness", "Difficulty in movement"],
-    "symptoms_hi": ["संवेदनशीलता का नुकसान", "झुनझुनी या चुभन जैसी अनुभूति", "मांसपेशियों की कमजोरी", "गतिशीलता में कठिनाई"],
+    "symptoms_en": [
+      "Loss of feeling",
+      "Tingling or prickling sensation",
+      "Muscle weakness",
+      "Difficulty in movement"
+    ],
+    "symptoms_hi": [
+      "संवेदनशीलता का नुकसान",
+      "झुनझुनी या चुभन जैसी अनुभूति",
+      "मांसपेशियों की कमजोरी",
+      "गतिशीलता में कठिनाई"
+    ],
     "first_aid_en": "Move the affected limb, avoid prolonged pressure, and consult a doctor if numbness persists.",
     "first_aid_hi": "प्रभावित अंग को हिलाएं, लंबे समय तक दबाव से बचें और यदि सुनापन बना रहे तो डॉक्टर से मिलें।",
     "prevention_en": "Maintain good posture, avoid prolonged immobility, manage chronic conditions like diabetes, and exercise regularly.",
@@ -774,8 +1360,18 @@
     "condition_hi": "मुझे झुनझुनी हो रही है",
     "description_en": "Tingling is a prickling or 'pins and needles' sensation often caused by temporary nerve compression, poor circulation, or nerve damage.",
     "description_hi": "झुनझुनी या 'सुइयों और सुई जैसी' अनुभूति अक्सर अस्थायी नसों के दबाव, खराब परिसंचरण या नसों की चोट के कारण होती है।",
-    "symptoms_en": ["Prickling sensation", "Numbness", "Mild burning", "Temporary weakness"],
-    "symptoms_hi": ["झुनझुनी", "सुनापन", "हल्की जलन", "अस्थायी कमजोरी"],
+    "symptoms_en": [
+      "Prickling sensation",
+      "Numbness",
+      "Mild burning",
+      "Temporary weakness"
+    ],
+    "symptoms_hi": [
+      "झुनझुनी",
+      "सुनापन",
+      "हल्की जलन",
+      "अस्थायी कमजोरी"
+    ],
     "first_aid_en": "Move and stretch the affected area, improve posture, and ensure proper blood circulation.",
     "first_aid_hi": "प्रभावित क्षेत्र को हिलाएं और खींचें, सही मुद्रा बनाए रखें और उचित रक्त संचार सुनिश्चित करें।",
     "prevention_en": "Avoid prolonged sitting or pressure on limbs, maintain healthy circulation, and manage underlying conditions.",
@@ -788,8 +1384,18 @@
     "condition_hi": "मुझे सूजन हो रखी है",
     "description_en": "Swelling (edema) is an abnormal enlargement of body parts due to fluid accumulation in tissues. Causes include injury, infection, inflammation, or systemic conditions like heart or kidney disease.",
     "description_hi": "सूजन (एडेमा) शरीर के हिस्सों का असामान्य रूप से बढ़ना है, जो ऊतकों में तरल पदार्थ जमा होने के कारण होता है। कारणों में चोट, संक्रमण, सूजन या हृदय/किडनी जैसी प्रणालीगत स्थिति शामिल हैं।",
-    "symptoms_en": ["Puffiness", "Stretched skin", "Pain or tenderness", "Reduced mobility"],
-    "symptoms_hi": ["सूजन", "खींची हुई त्वचा", "दर्द या कोमलता", "गतिशीलता में कमी"],
+    "symptoms_en": [
+      "Puffiness",
+      "Stretched skin",
+      "Pain or tenderness",
+      "Reduced mobility"
+    ],
+    "symptoms_hi": [
+      "सूजन",
+      "खींची हुई त्वचा",
+      "दर्द या कोमलता",
+      "गतिशीलता में कमी"
+    ],
     "first_aid_en": "Elevate the affected area, apply cold compress, reduce salt intake, and seek medical advice if severe.",
     "first_aid_hi": "प्रभावित क्षेत्र को ऊँचा रखें, ठंडी सिकाई करें, नमक का सेवन कम करें और गंभीर स्थिति में डॉक्टर से मिलें।",
     "prevention_en": "Stay active, manage underlying conditions, maintain healthy diet, and avoid prolonged immobility.",
@@ -802,8 +1408,20 @@
     "condition_hi": "मुझे पीलिया है",
     "description_en": "Jaundice is a yellowing of the skin and eyes due to elevated bilirubin levels in the blood. It often indicates liver dysfunction or bile duct obstruction.",
     "description_hi": "पीलिया रक्त में बिलिरुबिन के बढ़े हुए स्तर के कारण त्वचा और आंखों का पीला पड़ना है। यह अक्सर जिगर की खराबी या पित्त नलिका के अवरोध का संकेत देता है।",
-    "symptoms_en": ["Yellow skin and eyes", "Dark urine", "Fatigue", "Abdominal pain", "Nausea"],
-    "symptoms_hi": ["पीली त्वचा और आंखें", "गहरा पेशाब", "थकान", "पेट में दर्द", "मतली"],
+    "symptoms_en": [
+      "Yellow skin and eyes",
+      "Dark urine",
+      "Fatigue",
+      "Abdominal pain",
+      "Nausea"
+    ],
+    "symptoms_hi": [
+      "पीली त्वचा और आंखें",
+      "गहरा पेशाब",
+      "थकान",
+      "पेट में दर्द",
+      "मतली"
+    ],
     "first_aid_en": "Stay hydrated, rest, avoid alcohol, and seek medical evaluation to identify the cause.",
     "first_aid_hi": "हाइड्रेटेड रहें, आराम करें, शराब से बचें और कारण पहचानने के लिए डॉक्टर से मिलें।",
     "prevention_en": "Practice good hygiene, avoid contaminated food/water, vaccinate against hepatitis, and maintain liver health.",
@@ -816,8 +1434,20 @@
     "condition_hi": "मुझे हेपेटाइटिस है",
     "description_en": "Hepatitis is inflammation of the liver, commonly caused by viral infections (hepatitis A, B, C), alcohol, toxins, or autoimmune conditions.",
     "description_hi": "हेपेटाइटिस जिगर की सूजन है, जो आमतौर पर वायरल संक्रमण (हेपेटाइटिस A, B, C), शराब, विष या ऑटोइम्यून स्थितियों के कारण होती है।",
-    "symptoms_en": ["Fatigue", "Jaundice", "Abdominal pain", "Loss of appetite", "Nausea and vomiting"],
-    "symptoms_hi": ["थकान", "पीलिया", "पेट में दर्द", "भूख न लगना", "मतली और उल्टी"],
+    "symptoms_en": [
+      "Fatigue",
+      "Jaundice",
+      "Abdominal pain",
+      "Loss of appetite",
+      "Nausea and vomiting"
+    ],
+    "symptoms_hi": [
+      "थकान",
+      "पीलिया",
+      "पेट में दर्द",
+      "भूख न लगना",
+      "मतली और उल्टी"
+    ],
     "first_aid_en": "Rest, stay hydrated, avoid alcohol and hepatotoxic drugs, and seek medical care promptly.",
     "first_aid_hi": "आराम करें, हाइड्रेटेड रहें, शराब और जिगर को हानि पहुँचाने वाली दवाओं से बचें और तुरंत डॉक्टर से मिलें।",
     "prevention_en": "Vaccinate against hepatitis, practice good hygiene, avoid unsafe food/water, and avoid sharing needles.",
@@ -830,8 +1460,18 @@
     "condition_hi": "मुझे सर्दी जुकाम है",
     "description_en": "Cold sores are painful blisters around the lips or mouth caused by herpes simplex virus (HSV-1). They are contagious and can recur periodically.",
     "description_hi": "कोल्ड सोर होंठ या मुंह के आसपास दर्दनाक छाले हैं, जो हर्पीस सिम्प्लेक्स वायरस (HSV-1) के कारण होते हैं। ये संक्रामक हैं और समय-समय पर दोबारा हो सकते हैं।",
-    "symptoms_en": ["Blisters on lips", "Itching or burning sensation", "Pain", "Crusting as blisters heal"],
-    "symptoms_hi": ["होंठों पर छाले", "खुजली या जलन", "दर्द", "छाले ठीक होने पर क्रस्ट बनना"],
+    "symptoms_en": [
+      "Blisters on lips",
+      "Itching or burning sensation",
+      "Pain",
+      "Crusting as blisters heal"
+    ],
+    "symptoms_hi": [
+      "होंठों पर छाले",
+      "खुजली या जलन",
+      "दर्द",
+      "छाले ठीक होने पर क्रस्ट बनना"
+    ],
     "first_aid_en": "Apply antiviral creams, keep area clean, avoid touching or sharing items, and manage pain with OTC medications.",
     "first_aid_hi": "एंटीवायरल क्रीम लगाएं, क्षेत्र को साफ रखें, छूने या साझा करने से बचें और दर्द में ओटीसी दवा लें।",
     "prevention_en": "Avoid close contact with infected individuals, do not share utensils, and maintain good hygiene.",
@@ -840,12 +1480,22 @@
     "disclaimer_hi": "बार-बार या गंभीर कोल्ड सोर में निर्धारित एंटीवायरल इलाज आवश्यक हो सकता है।"
   },
   {
-    "condition_en":"I have a mouth ulcer",
+    "condition_en": "I have a mouth ulcer",
     "condition_hi": "मुझे मुंह में अल्सर है",
     "description_en": "Mouth ulcers are painful sores inside the mouth, often caused by injury, stress, vitamin deficiencies, or infections.",
     "description_hi": "मुंह के अल्सर मुंह के अंदर दर्दनाक घाव हैं, जो अक्सर चोट, तनाव, विटामिन की कमी या संक्रमण के कारण होते हैं।",
-    "symptoms_en": ["Painful sores", "Red or white lesions", "Difficulty eating or speaking", "Mild swelling around ulcer"],
-    "symptoms_hi": ["दर्दनाक घाव", "लाल या सफेद घाव", "खाने या बोलने में कठिनाई", "अल्सर के आसपास हल्की सूजन"],
+    "symptoms_en": [
+      "Painful sores",
+      "Red or white lesions",
+      "Difficulty eating or speaking",
+      "Mild swelling around ulcer"
+    ],
+    "symptoms_hi": [
+      "दर्दनाक घाव",
+      "लाल या सफेद घाव",
+      "खाने या बोलने में कठिनाई",
+      "अल्सर के आसपास हल्की सूजन"
+    ],
     "first_aid_en": "Rinse mouth with salt water, apply topical gels, avoid spicy/acidic food, and maintain oral hygiene.",
     "first_aid_hi": "नमक पानी से कुल्ला करें, टॉपिकल जेल लगाएं, मसालेदार/अम्लीय भोजन से बचें और मौखिक स्वच्छता बनाए रखें।",
     "prevention_en": "Maintain oral hygiene, avoid trauma to mouth, eat balanced diet, and manage stress.",
@@ -858,8 +1508,18 @@
     "condition_hi": "मुझे गले में संक्रमण है",
     "description_en": "Throat infections are inflammations of the pharynx or tonsils, commonly caused by viruses or bacteria, leading to pain, swelling, and difficulty swallowing.",
     "description_hi": "गले का संक्रमण फेफड़ों या टॉन्सिल की सूजन है, जो आमतौर पर वायरस या बैक्टीरिया के कारण होती है, जिससे दर्द, सूजन और निगलने में कठिनाई होती है।",
-    "symptoms_en": ["Sore throat", "Difficulty swallowing", "Redness or swelling", "Fever in bacterial infections"],
-    "symptoms_hi": ["गले में दर्द", "निगलने में कठिनाई", "लालिमा या सूजन", "बैक्टीरियल संक्रमण में बुखार"],
+    "symptoms_en": [
+      "Sore throat",
+      "Difficulty swallowing",
+      "Redness or swelling",
+      "Fever in bacterial infections"
+    ],
+    "symptoms_hi": [
+      "गले में दर्द",
+      "निगलने में कठिनाई",
+      "लालिमा या सूजन",
+      "बैक्टीरियल संक्रमण में बुखार"
+    ],
     "first_aid_en": "Gargle with warm salt water, stay hydrated, rest, and use pain relievers as needed.",
     "first_aid_hi": "गुनगुने नमक पानी से गरारा करें, हाइड्रेटेड रहें, आराम करें और आवश्यकता पड़ने पर दर्द निवारक लें।",
     "prevention_en": "Practice good hygiene, avoid close contact with sick individuals, and maintain healthy immunity.",
@@ -872,8 +1532,20 @@
     "condition_hi": "मुझे टॉन्सिलाइटिस है",
     "description_en": "Tonsillitis is the inflammation of the tonsils, typically caused by viral or bacterial infections. It results in sore throat, difficulty swallowing, and swollen tonsils.",
     "description_hi": "टॉन्सिलाइटिस टॉन्सिल की सूजन है, जो आमतौर पर वायरल या बैक्टीरियल संक्रमण के कारण होती है। यह गले में दर्द, निगलने में कठिनाई और टॉन्सिल में सूजन पैदा करता है।",
-    "symptoms_en": ["Sore throat", "Difficulty swallowing", "Swollen tonsils", "Fever", "Bad breath"],
-    "symptoms_hi": ["गले में दर्द", "निगलने में कठिनाई", "टॉन्सिल की सूजन", "बुखार", "मुंह से बदबू"],
+    "symptoms_en": [
+      "Sore throat",
+      "Difficulty swallowing",
+      "Swollen tonsils",
+      "Fever",
+      "Bad breath"
+    ],
+    "symptoms_hi": [
+      "गले में दर्द",
+      "निगलने में कठिनाई",
+      "टॉन्सिल की सूजन",
+      "बुखार",
+      "मुंह से बदबू"
+    ],
     "first_aid_en": "Rest, stay hydrated, gargle warm salt water, and take pain relievers or antibiotics if prescribed.",
     "first_aid_hi": "आराम करें, हाइड्रेटेड रहें, गुनगुने नमक पानी से गरारा करें और आवश्यकता पड़ने पर दर्द निवारक या एंटीबायोटिक लें।",
     "prevention_en": "Maintain good hygiene, avoid close contact with infected individuals, and strengthen immunity.",
@@ -886,8 +1558,20 @@
     "condition_hi": "मुझे अपेंडिसाइटिस है",
     "description_en": "Appendicitis is inflammation of the appendix, often requiring urgent surgical removal. It can cause severe abdominal pain and may lead to life-threatening complications if untreated.",
     "description_hi": "एपेंडिसाइटिस एपेंडिक्स की सूजन है, जिसे अक्सर तुरंत शल्य चिकित्सा द्वारा हटाना पड़ता है। यह गंभीर पेट दर्द पैदा कर सकता है और अगर इलाज न हो तो जीवन के लिए खतरे वाला हो सकता है।",
-    "symptoms_en": ["Severe lower right abdominal pain", "Nausea", "Vomiting", "Fever", "Loss of appetite"],
-    "symptoms_hi": ["नीचे दाएं पेट में तीव्र दर्द", "मतली", "उल्टी", "बुखार", "भूख न लगना"],
+    "symptoms_en": [
+      "Severe lower right abdominal pain",
+      "Nausea",
+      "Vomiting",
+      "Fever",
+      "Loss of appetite"
+    ],
+    "symptoms_hi": [
+      "नीचे दाएं पेट में तीव्र दर्द",
+      "मतली",
+      "उल्टी",
+      "बुखार",
+      "भूख न लगना"
+    ],
     "first_aid_en": "Seek immediate medical attention; do not take laxatives or apply heat.",
     "first_aid_hi": "तुरंत चिकित्सकीय मदद लें; रेचक दवा न लें और गर्मी न लगाएं।",
     "prevention_en": "No proven preventive measures; maintain a high-fiber diet may reduce risk.",
@@ -896,12 +1580,24 @@
     "disclaimer_hi": "एपेंडिसाइटिस एक चिकित्सकीय आपात स्थिति है; देरी घातक हो सकती है।"
   },
   {
-    "condition_en":"I have a pneumonia",
+    "condition_en": "I have a pneumonia",
     "condition_hi": "मुझे निमोनिया है",
     "description_en": "Pneumonia is an infection of the lungs causing inflammation in the air sacs (alveoli), which may fill with fluid. It is commonly caused by bacteria, viruses, or fungi.",
     "description_hi": "न्यूमोनिया फेफड़ों का संक्रमण है, जिससे वायुमार्ग की थैलियां (एवेलोई) सूज जाती हैं और तरल पदार्थ भर सकता है। यह आमतौर पर बैक्टीरिया, वायरस या फंगस के कारण होता है।",
-    "symptoms_en": ["Cough with phlegm", "Fever", "Shortness of breath", "Chest pain", "Fatigue"],
-    "symptoms_hi": ["कफ के साथ खांसी", "बुखार", "सांस लेने में कठिनाई", "सीने में दर्द", "थकान"],
+    "symptoms_en": [
+      "Cough with phlegm",
+      "Fever",
+      "Shortness of breath",
+      "Chest pain",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "कफ के साथ खांसी",
+      "बुखार",
+      "सांस लेने में कठिनाई",
+      "सीने में दर्द",
+      "थकान"
+    ],
     "first_aid_en": "Seek medical care promptly, rest, hydrate, and follow prescribed antibiotics or antivirals.",
     "first_aid_hi": "तुरंत चिकित्सकीय देखभाल लें, आराम करें, हाइड्रेट रहें और निर्धारित एंटीबायोटिक या एंटीवायरल लें।",
     "prevention_en": "Vaccinate against pneumococcal infections, practice good hygiene, and avoid smoking.",
@@ -914,8 +1610,20 @@
     "condition_hi": "मुझे मासिक धर्म में ऐंठन होती है",
     "description_en": "Menstrual cramps are abdominal pains during menstruation caused by uterine contractions. They are common in reproductive-age women.",
     "description_hi": "मासिक धर्म के दौरान पेट में दर्द को मासिक धर्म की ऐंठन कहते हैं, जो गर्भाशय की सिकुचन के कारण होती हैं। यह प्रजनन आयु की महिलाओं में आम है।",
-    "symptoms_en": ["Lower abdominal pain", "Back pain", "Nausea", "Bloating", "Fatigue"],
-    "symptoms_hi": ["निचले पेट में दर्द", "पीठ में दर्द", "मतली", "पेट फूलना", "थकान"],
+    "symptoms_en": [
+      "Lower abdominal pain",
+      "Back pain",
+      "Nausea",
+      "Bloating",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "निचले पेट में दर्द",
+      "पीठ में दर्द",
+      "मतली",
+      "पेट फूलना",
+      "थकान"
+    ],
     "first_aid_en": "Use heat therapy, gentle exercise, hydration, and over-the-counter pain relief medications.",
     "first_aid_hi": "गर्मी का उपचार, हल्का व्यायाम, हाइड्रेशन और ओवर-द-काउंटर दर्द निवारक लें।",
     "prevention_en": "Regular exercise, balanced diet, stress management, and avoiding smoking may reduce cramps.",
@@ -924,12 +1632,22 @@
     "disclaimer_hi": "गंभीर ऐंठन जो दैनिक जीवन को प्रभावित करे, डॉक्टर से जाँच कराएं।"
   },
   {
-    "condition_en":"I have a irregular periods",
+    "condition_en": "I have a irregular periods",
     "condition_hi": "मेरा मासिक धर्म अनियमित है",
     "description_en": "Irregular periods refer to menstrual cycles that are inconsistent in timing, duration, or flow. Causes include hormonal imbalance, stress, obesity, or underlying health conditions.",
     "description_hi": "अनियमित मासिक धर्म से तात्पर्य ऐसे चक्र से है जो समय, अवधि या प्रवाह में असंगत हो। इसके कारण हार्मोन असंतुलन, तनाव, मोटापा या अंतर्निहित स्वास्थ्य समस्याएं हो सकती हैं।",
-    "symptoms_en": ["Irregular cycle", "Unexpected bleeding", "Heavy or light flow", "Missed periods"],
-    "symptoms_hi": ["अनियमित चक्र", "अचानक रक्तस्राव", "भारी या हल्का प्रवाह", "मासिक धर्म छूटना"],
+    "symptoms_en": [
+      "Irregular cycle",
+      "Unexpected bleeding",
+      "Heavy or light flow",
+      "Missed periods"
+    ],
+    "symptoms_hi": [
+      "अनियमित चक्र",
+      "अचानक रक्तस्राव",
+      "भारी या हल्का प्रवाह",
+      "मासिक धर्म छूटना"
+    ],
     "first_aid_en": "Track cycles, maintain a healthy lifestyle, manage stress, and consult a doctor if irregularity persists.",
     "first_aid_hi": "चक्र को ट्रैक करें, स्वस्थ जीवनशैली अपनाएं, तनाव प्रबंधित करें और अनियमितता बनी रहे तो डॉक्टर से मिलें।",
     "prevention_en": "Balanced diet, regular exercise, stress management, and routine medical check-ups may help.",
@@ -942,8 +1660,20 @@
     "condition_hi": "मुझे गर्भावस्था के लक्षण हैं",
     "description_en": "Pregnancy symptoms include physical and hormonal changes indicating conception, such as missed periods, nausea, breast tenderness, and fatigue.",
     "description_hi": "गर्भावस्था के लक्षण में शारीरिक और हार्मोनल परिवर्तन शामिल हैं, जो गर्भधारण का संकेत देते हैं, जैसे मासिक धर्म का छूटना, मतली, स्तनों में दर्द और थकान।",
-    "symptoms_en": ["Missed periods", "Morning sickness", "Breast tenderness", "Fatigue", "Frequent urination"],
-    "symptoms_hi": ["मासिक धर्म का छूटना", "सुबह की मतली", "स्तनों में दर्द", "थकान", "बार-बार पेशाब आना"],
+    "symptoms_en": [
+      "Missed periods",
+      "Morning sickness",
+      "Breast tenderness",
+      "Fatigue",
+      "Frequent urination"
+    ],
+    "symptoms_hi": [
+      "मासिक धर्म का छूटना",
+      "सुबह की मतली",
+      "स्तनों में दर्द",
+      "थकान",
+      "बार-बार पेशाब आना"
+    ],
     "first_aid_en": "Confirm pregnancy with a test, maintain a healthy diet, hydrate, rest, and consult an obstetrician.",
     "first_aid_hi": "गर्भावस्था की पुष्टि करें, स्वस्थ आहार लें, हाइड्रेटेड रहें, आराम करें और स्त्री रोग विशेषज्ञ से परामर्श करें।",
     "prevention_en": "Prenatal care, avoid harmful substances, maintain hygiene, and follow medical advice.",
@@ -956,8 +1686,20 @@
     "condition_hi": "मुझे मोशन सिकनेस है",
     "description_en": "Motion sickness is nausea, dizziness, and discomfort caused by movement during travel. It occurs when the inner ear and eyes send conflicting signals to the brain.",
     "description_hi": "मोशन सिकनेस मतली, चक्कर और असहजता है, जो यात्रा के दौरान गति के कारण होती है। यह तब होता है जब आंतरिक कान और आंखें मस्तिष्क को विरोधाभासी संकेत भेजती हैं।",
-    "symptoms_en": ["Nausea", "Vomiting", "Dizziness", "Cold sweats", "Pale skin"],
-    "symptoms_hi": ["मतली", "उल्टी", "चक्कर", "ठंडी पसीने", "पीली त्वचा"],
+    "symptoms_en": [
+      "Nausea",
+      "Vomiting",
+      "Dizziness",
+      "Cold sweats",
+      "Pale skin"
+    ],
+    "symptoms_hi": [
+      "मतली",
+      "उल्टी",
+      "चक्कर",
+      "ठंडी पसीने",
+      "पीली त्वचा"
+    ],
     "first_aid_en": "Sit facing forward, avoid reading, take fresh air, and use motion sickness medications if needed.",
     "first_aid_hi": "सामने की ओर बैठें, पढ़ने से बचें, ताजी हवा लें और आवश्यकता पड़ने पर मोशन सिकनेस दवा लें।",
     "prevention_en": "Travel on empty stomach, focus on horizon, avoid strong odors, and take preventive medication for susceptible individuals.",
@@ -966,12 +1708,24 @@
     "disclaimer_hi": "गंभीर मोशन सिकनेस में चिकित्सकीय मदद आवश्यक हो सकती है।"
   },
   {
-    "condition_en":"I have a heat stroke",
+    "condition_en": "I have a heat stroke",
     "condition_hi": "मुझे हीट स्ट्रोक हुआ है",
     "description_en": "Heat stroke is a severe heat-related illness caused by prolonged exposure to high temperatures, leading to failure of the body's thermoregulatory system.",
     "description_hi": "हीट स्ट्रोक गंभीर गर्मी संबंधी बीमारी है, जो उच्च तापमान के लंबे समय तक संपर्क के कारण होती है और शरीर की ताप नियंत्रक प्रणाली विफल हो जाती है।",
-    "symptoms_en": ["High body temperature", "Confusion", "Nausea", "Rapid heartbeat", "Loss of consciousness"],
-    "symptoms_hi": ["उच्च शरीर तापमान", "भ्रम", "मतली", "तेज़ धड़कन", "चेतना का नुकसान"],
+    "symptoms_en": [
+      "High body temperature",
+      "Confusion",
+      "Nausea",
+      "Rapid heartbeat",
+      "Loss of consciousness"
+    ],
+    "symptoms_hi": [
+      "उच्च शरीर तापमान",
+      "भ्रम",
+      "मतली",
+      "तेज़ धड़कन",
+      "चेतना का नुकसान"
+    ],
     "first_aid_en": "Move to a cool place, hydrate, apply cool compresses, and seek emergency medical care immediately.",
     "first_aid_hi": "ठंडी जगह पर जाएं, हाइड्रेटेड रहें, ठंडी सिकाई करें और तुरंत आपातकालीन चिकित्सा सहायता लें।",
     "prevention_en": "Stay hydrated, avoid direct sun during peak hours, wear light clothing, and take breaks in shade.",
@@ -980,12 +1734,24 @@
     "disclaimer_hi": "हीट स्ट्रोक एक चिकित्सकीय आपात स्थिति है; तत्काल इलाज महत्वपूर्ण है।"
   },
   {
-    "condition_en":"I have a food poisoning",
+    "condition_en": "I have a food poisoning",
     "condition_hi": "मुझे फ़ूड पॉइज़निंग हो गई है",
     "description_en": "Food poisoning occurs due to consumption of contaminated food or water containing bacteria, viruses, or toxins, causing gastrointestinal illness.",
     "description_hi": "फूड पॉइजनिंग दूषित भोजन या पानी खाने के कारण होती है, जिसमें बैक्टीरिया, वायरस या विषाक्त पदार्थ होते हैं, जिससे जठरांत्र संबंधी बीमारी होती है।",
-    "symptoms_en": ["Nausea", "Vomiting", "Diarrhea", "Abdominal cramps", "Fever"],
-    "symptoms_hi": ["मतली", "उल्टी", "दस्त", "पेट में ऐंठन", "बुखार"],
+    "symptoms_en": [
+      "Nausea",
+      "Vomiting",
+      "Diarrhea",
+      "Abdominal cramps",
+      "Fever"
+    ],
+    "symptoms_hi": [
+      "मतली",
+      "उल्टी",
+      "दस्त",
+      "पेट में ऐंठन",
+      "बुखार"
+    ],
     "first_aid_en": "Hydrate with ORS, rest, avoid solid foods initially, and seek medical care if severe symptoms occur.",
     "first_aid_hi": "ORS से हाइड्रेट रहें, आराम करें, शुरुआत में ठोस भोजन से बचें और गंभीर लक्षण होने पर डॉक्टर से मिलें।",
     "prevention_en": "Maintain food hygiene, cook food thoroughly, wash hands, and avoid expired food.",
@@ -998,8 +1764,20 @@
     "condition_hi": "मुझे डिप्रेशन है",
     "description_en": "Depression is a mental health disorder characterized by persistent sadness, loss of interest in daily activities, and functional impairment. It can result from genetic, biological, environmental, or psychological factors.",
     "description_hi": "डिप्रेशन मानसिक स्वास्थ्य विकार है, जिसे लगातार उदासी, दैनिक गतिविधियों में रुचि की कमी और कार्यक्षमता में कमी से पहचाना जाता है। यह आनुवंशिक, जैविक, पर्यावरणीय या मनोवैज्ञानिक कारकों के कारण हो सकता है।",
-    "symptoms_en": ["Persistent sadness", "Loss of interest", "Fatigue", "Changes in appetite or sleep", "Difficulty concentrating"],
-    "symptoms_hi": ["लगातार उदासी", "रुचि की कमी", "थकान", "भूख या नींद में बदलाव", "ध्यान केंद्रित करने में कठिनाई"],
+    "symptoms_en": [
+      "Persistent sadness",
+      "Loss of interest",
+      "Fatigue",
+      "Changes in appetite or sleep",
+      "Difficulty concentrating"
+    ],
+    "symptoms_hi": [
+      "लगातार उदासी",
+      "रुचि की कमी",
+      "थकान",
+      "भूख या नींद में बदलाव",
+      "ध्यान केंद्रित करने में कठिनाई"
+    ],
     "first_aid_en": "Encourage seeking professional help, maintain supportive environment, stay active, and avoid isolation.",
     "first_aid_hi": "पेशेवर मदद लेने के लिए प्रेरित करें, सहायक वातावरण बनाए रखें, सक्रिय रहें और अलगाव से बचें।",
     "prevention_en": "Maintain mental wellness, social connections, manage stress, and seek early intervention if symptoms appear.",
@@ -1008,12 +1786,26 @@
     "disclaimer_hi": "गंभीर या लगातार डिप्रेशन में मानसिक स्वास्थ्य पेशेवर से मूल्यांकन आवश्यक है।"
   },
   {
-   "condition_en": "I have a panic attack",
+    "condition_en": "I have a panic attack",
     "condition_hi": "मुझे घबराहट का दौरा पड़ रहा है",
     "description_en": "A panic attack is a sudden episode of intense fear or discomfort accompanied by physical and emotional symptoms. It may occur unexpectedly or in response to specific triggers.",
     "description_hi": "पैनिक अटैक अचानक होने वाला तीव्र भय या असहजता का एपिसोड है, जिसमें शारीरिक और भावनात्मक लक्षण शामिल होते हैं। यह अचानक या किसी विशेष ट्रिगर के कारण हो सकता है।",
-    "symptoms_en": ["Rapid heartbeat", "Shortness of breath", "Sweating", "Shaking", "Chest pain", "Fear of losing control"],
-    "symptoms_hi": ["तेज़ धड़कन", "सांस फूलना", "पसीना आना", "कंपकंपी", "सीने में दर्द", "नियंत्रण खोने का भय"],
+    "symptoms_en": [
+      "Rapid heartbeat",
+      "Shortness of breath",
+      "Sweating",
+      "Shaking",
+      "Chest pain",
+      "Fear of losing control"
+    ],
+    "symptoms_hi": [
+      "तेज़ धड़कन",
+      "सांस फूलना",
+      "पसीना आना",
+      "कंपकंपी",
+      "सीने में दर्द",
+      "नियंत्रण खोने का भय"
+    ],
     "first_aid_en": "Encourage slow breathing, provide a calm environment, and seek professional help if attacks are frequent.",
     "first_aid_hi": "धीमी सांस लेने के लिए प्रेरित करें, शांत वातावरण प्रदान करें, और बार-बार होने पर पेशेवर मदद लें।",
     "prevention_en": "Practice stress management, relaxation techniques, adequate sleep, and therapy if needed.",
@@ -1022,12 +1814,24 @@
     "disclaimer_hi": "बार-बार पैनिक अटैक होने पर मानसिक स्वास्थ्य विशेषज्ञ से जाँच कराएं।"
   },
   {
-    "condition_en":"I have a palpitations",
+    "condition_en": "I have a palpitations",
     "condition_hi": "मुझे घबराहट हो रही है",
     "description_en": "Palpitations are sensations of a rapid, strong, or irregular heartbeat. They can occur due to stress, anxiety, caffeine, medications, or underlying heart conditions.",
     "description_hi": "पलपिटेशन तेज़, मजबूत या अनियमित धड़कन की संवेदना है। यह तनाव, चिंता, कैफीन, दवाओं या हृदय की बीमारियों के कारण हो सकता है।",
-    "symptoms_en": ["Fluttering in chest", "Rapid heartbeat", "Dizziness", "Shortness of breath", "Anxiety"],
-    "symptoms_hi": ["सीने में धड़कन का महसूस होना", "तेज़ धड़कन", "चक्कर", "सांस फूलना", "चिंता"],
+    "symptoms_en": [
+      "Fluttering in chest",
+      "Rapid heartbeat",
+      "Dizziness",
+      "Shortness of breath",
+      "Anxiety"
+    ],
+    "symptoms_hi": [
+      "सीने में धड़कन का महसूस होना",
+      "तेज़ धड़कन",
+      "चक्कर",
+      "सांस फूलना",
+      "चिंता"
+    ],
     "first_aid_en": "Sit calmly, practice deep breathing, avoid stimulants, and seek medical evaluation for recurrent episodes.",
     "first_aid_hi": "शांत बैठें, गहरी सांस लें, उत्तेजक चीज़ों से बचें और बार-बार होने पर चिकित्सकीय जाँच कराएं।",
     "prevention_en": "Limit caffeine and alcohol, manage stress, maintain heart-healthy lifestyle.",
@@ -1040,8 +1844,18 @@
     "condition_hi": "मेरा वजन ज़्यादा है",
     "description_en": "Being overweight refers to having excess body weight compared to height, primarily due to fat accumulation. It increases the risk of chronic diseases like diabetes, hypertension, and heart disease.",
     "description_hi": "अधिक वजन होने का मतलब है कि ऊँचाई की तुलना में शरीर में अतिरिक्त वजन है, जो मुख्यतः वसा संचय के कारण होता है। यह डायबिटीज, उच्च रक्तचाप और हृदय रोग जैसी पुरानी बीमारियों के जोखिम को बढ़ाता है।",
-    "symptoms_en": ["Increased body weight", "Fat accumulation", "Low stamina", "Joint stress"],
-    "symptoms_hi": ["शरीर का बढ़ा हुआ वजन", "वसा संचय", "कम सहनशक्ति", "जोड़ों पर दबाव"],
+    "symptoms_en": [
+      "Increased body weight",
+      "Fat accumulation",
+      "Low stamina",
+      "Joint stress"
+    ],
+    "symptoms_hi": [
+      "शरीर का बढ़ा हुआ वजन",
+      "वसा संचय",
+      "कम सहनशक्ति",
+      "जोड़ों पर दबाव"
+    ],
     "first_aid_en": "Adopt balanced diet, regular exercise, reduce calorie intake, and consult a nutritionist if needed.",
     "first_aid_hi": "संतुलित आहार, नियमित व्यायाम, कैलोरी कम करें और आवश्यकता पड़ने पर पोषण विशेषज्ञ से परामर्श लें।",
     "prevention_en": "Maintain healthy diet, physical activity, monitor weight regularly.",
@@ -1054,8 +1868,20 @@
     "condition_hi": "मुझे मोटापा है",
     "description_en": "Obesity is a medical condition characterized by excessive body fat accumulation that presents health risks. It often results from sedentary lifestyle, high-calorie diet, and genetic factors.",
     "description_hi": "मोटापा एक चिकित्सकीय स्थिति है, जिसे शरीर में अत्यधिक वसा संचय द्वारा पहचाना जाता है, जो स्वास्थ्य के लिए जोखिम पैदा करता है। यह अक्सर निष्क्रिय जीवनशैली, उच्च कैलोरी आहार और आनुवंशिक कारणों से होता है।",
-    "symptoms_en": ["Excess body fat", "Shortness of breath", "Fatigue", "Joint pain", "Increased risk of chronic diseases"],
-    "symptoms_hi": ["अत्यधिक शरीर वसा", "सांस फूलना", "थकान", "जोड़ों में दर्द", "पुरानी बीमारियों का बढ़ा जोखिम"],
+    "symptoms_en": [
+      "Excess body fat",
+      "Shortness of breath",
+      "Fatigue",
+      "Joint pain",
+      "Increased risk of chronic diseases"
+    ],
+    "symptoms_hi": [
+      "अत्यधिक शरीर वसा",
+      "सांस फूलना",
+      "थकान",
+      "जोड़ों में दर्द",
+      "पुरानी बीमारियों का बढ़ा जोखिम"
+    ],
     "first_aid_en": "Implement dietary modifications, regular physical activity, behavioral therapy, and medical supervision for weight management.",
     "first_aid_hi": "आहार में बदलाव, नियमित शारीरिक गतिविधि, व्यवहारिक थेरेपी और वजन प्रबंधन के लिए चिकित्सकीय निगरानी अपनाएं।",
     "prevention_en": "Promote healthy eating, regular exercise, avoid sedentary habits, monitor BMI regularly.",
@@ -1068,8 +1894,20 @@
     "condition_hi": "मेरा वजन कम है",
     "description_en": "Being underweight refers to having a body weight lower than the healthy range for a given height, often due to malnutrition, chronic illness, or genetic factors.",
     "description_hi": "कम वजन का मतलब है कि किसी विशेष ऊँचाई के लिए शरीर का वजन स्वस्थ सीमा से कम है, जो अक्सर कुपोषण, पुरानी बीमारी या आनुवंशिक कारणों से होता है।",
-    "symptoms_en": ["Low body weight", "Fatigue", "Weak immunity", "Hair loss", "Delayed growth in children"],
-    "symptoms_hi": ["कम शरीर वजन", "थकान", "प्रतिरक्षा कमजोर होना", "बाल झड़ना", "बच्चों में विकास में देरी"],
+    "symptoms_en": [
+      "Low body weight",
+      "Fatigue",
+      "Weak immunity",
+      "Hair loss",
+      "Delayed growth in children"
+    ],
+    "symptoms_hi": [
+      "कम शरीर वजन",
+      "थकान",
+      "प्रतिरक्षा कमजोर होना",
+      "बाल झड़ना",
+      "बच्चों में विकास में देरी"
+    ],
     "first_aid_en": "Increase calorie-rich balanced diet, frequent meals, nutrient supplementation, and consult a doctor for underlying causes.",
     "first_aid_hi": "कैलोरी युक्त संतुलित आहार बढ़ाएं, बार-बार भोजन करें, पोषक तत्व पूरक लें और अंतर्निहित कारणों के लिए डॉक्टर से मिलें।",
     "prevention_en": "Maintain adequate nutrition, regular health check-ups, and monitor weight changes.",
@@ -1082,8 +1920,20 @@
     "condition_hi": "मुझे कुपोषण है",
     "description_en": "Malnutrition occurs when the body does not get enough nutrients, or the right balance, to maintain health. It can result in stunted growth, weakened immunity, and other health complications.",
     "description_hi": "कुपोषण तब होता है जब शरीर को पर्याप्त पोषक तत्व नहीं मिलते या सही संतुलन नहीं होता, जिससे स्वास्थ्य बनाए रखा जा सके। इसके कारण विकास रुकना, प्रतिरक्षा कमजोर होना और अन्य स्वास्थ्य जटिलताएं हो सकती हैं।",
-    "symptoms_en": ["Weight loss or underweight", "Fatigue", "Weak immunity", "Hair and skin changes", "Delayed growth in children"],
-    "symptoms_hi": ["वजन कम होना या कम वजन", "थकान", "कमजोर प्रतिरक्षा", "बाल और त्वचा में बदलाव", "बच्चों में विकास में देरी"],
+    "symptoms_en": [
+      "Weight loss or underweight",
+      "Fatigue",
+      "Weak immunity",
+      "Hair and skin changes",
+      "Delayed growth in children"
+    ],
+    "symptoms_hi": [
+      "वजन कम होना या कम वजन",
+      "थकान",
+      "कमजोर प्रतिरक्षा",
+      "बाल और त्वचा में बदलाव",
+      "बच्चों में विकास में देरी"
+    ],
     "first_aid_en": "Provide nutrient-rich diet, treat underlying causes, and consult a healthcare professional for supplementation.",
     "first_aid_hi": "पोषक तत्वों से भरपूर आहार दें, अंतर्निहित कारणों का इलाज करें और पूरक के लिए चिकित्सक से मिलें।",
     "prevention_en": "Ensure balanced diet, regular health monitoring, and address socio-economic factors affecting nutrition.",
@@ -1096,8 +1946,20 @@
     "condition_hi": "मुझे एनीमिया है",
     "description_en": "Anemia is a condition in which the blood lacks sufficient healthy red blood cells or hemoglobin, reducing oxygen transport to the body's tissues. It can result from iron deficiency, chronic disease, or vitamin deficiency.",
     "description_hi": "अनीमिया एक ऐसी स्थिति है जिसमें रक्त में पर्याप्त स्वस्थ लाल रक्त कोशिकाएं या हीमोग्लोबिन नहीं होते, जिससे शरीर के ऊतकों तक ऑक्सीजन का परिवहन कम हो जाता है। यह आयरन की कमी, पुरानी बीमारी या विटामिन की कमी के कारण हो सकता है।",
-    "symptoms_en": ["Fatigue", "Pale skin", "Shortness of breath", "Dizziness", "Cold hands and feet"],
-    "symptoms_hi": ["थकान", "फीकी त्वचा", "सांस फूलना", "चक्कर", "हाथ-पैर ठंडे होना"],
+    "symptoms_en": [
+      "Fatigue",
+      "Pale skin",
+      "Shortness of breath",
+      "Dizziness",
+      "Cold hands and feet"
+    ],
+    "symptoms_hi": [
+      "थकान",
+      "फीकी त्वचा",
+      "सांस फूलना",
+      "चक्कर",
+      "हाथ-पैर ठंडे होना"
+    ],
     "first_aid_en": "Consume iron-rich foods, vitamin B12 and folate supplements if prescribed, and seek medical evaluation.",
     "first_aid_hi": "आयरन युक्त भोजन लें, विटामिन B12 और फोलेट पूरक लें और चिकित्सकीय जाँच कराएं।",
     "prevention_en": "Maintain balanced diet with iron, vitamins, and minerals, monitor hemoglobin levels.",
@@ -1110,8 +1972,20 @@
     "condition_hi": "मुझे कैंसर है",
     "description_en": "Cancer is a group of diseases characterized by uncontrolled growth and spread of abnormal cells. It can affect any organ and often requires multidisciplinary medical care.",
     "description_hi": "कैंसर रोगों का एक समूह है, जिसे असामान्य कोशिकाओं की अनियंत्रित वृद्धि और प्रसार द्वारा पहचाना जाता है। यह किसी भी अंग को प्रभावित कर सकता है और अक्सर बहुविषयक चिकित्सा देखभाल की आवश्यकता होती है।",
-    "symptoms_en": ["Unexplained weight loss", "Fatigue", "Lumps or swelling", "Persistent pain", "Changes in skin or bodily functions"],
-    "symptoms_hi": ["अनजान वजन कम होना", "थकान", "गांठ या सूजन", "लगातार दर्द", "त्वचा या शारीरिक कार्यों में बदलाव"],
+    "symptoms_en": [
+      "Unexplained weight loss",
+      "Fatigue",
+      "Lumps or swelling",
+      "Persistent pain",
+      "Changes in skin or bodily functions"
+    ],
+    "symptoms_hi": [
+      "अनजान वजन कम होना",
+      "थकान",
+      "गांठ या सूजन",
+      "लगातार दर्द",
+      "त्वचा या शारीरिक कार्यों में बदलाव"
+    ],
     "first_aid_en": "Seek prompt medical evaluation, follow recommended diagnostic tests and treatment plan including surgery, chemotherapy, or radiotherapy.",
     "first_aid_hi": "तुरंत चिकित्सकीय जाँच कराएं, अनुशंसित डायग्नोस्टिक परीक्षण और उपचार योजना का पालन करें, जिसमें सर्जरी, कीमोथेरापी या रेडियोथेरापी शामिल हैं।",
     "prevention_en": "Avoid tobacco, maintain healthy diet, exercise regularly, vaccination against HPV and hepatitis where applicable.",
@@ -1124,8 +1998,18 @@
     "condition_hi": "मुझे ट्यूमर है",
     "description_en": "A tumor is an abnormal growth of tissue that can be benign (non-cancerous) or malignant (cancerous). Tumors may cause local symptoms depending on their location and size.",
     "description_hi": "ट्यूमर ऊतक की असामान्य वृद्धि है, जो सौम्य (गैर-कैंसर) या घातक (कैंसर) हो सकती है। ट्यूमर अपने स्थान और आकार के आधार पर स्थानीय लक्षण उत्पन्न कर सकता है।",
-    "symptoms_en": ["Lump or swelling", "Pain", "Pressure on nearby organs", "Functional impairment depending on location"],
-    "symptoms_hi": ["गांठ या सूजन", "दर्द", "नजदीकी अंगों पर दबाव", "स्थान के अनुसार कार्यात्मक कमी"],
+    "symptoms_en": [
+      "Lump or swelling",
+      "Pain",
+      "Pressure on nearby organs",
+      "Functional impairment depending on location"
+    ],
+    "symptoms_hi": [
+      "गांठ या सूजन",
+      "दर्द",
+      "नजदीकी अंगों पर दबाव",
+      "स्थान के अनुसार कार्यात्मक कमी"
+    ],
     "first_aid_en": "Seek medical evaluation for diagnosis, imaging tests, and treatment options based on type and severity.",
     "first_aid_hi": "निदान, इमेजिंग परीक्षण और प्रकार और गंभीरता के आधार पर उपचार विकल्पों के लिए चिकित्सकीय जाँच करें।",
     "prevention_en": "No guaranteed prevention; maintain healthy lifestyle, avoid carcinogens, and early detection is crucial.",
@@ -1138,8 +2022,20 @@
     "condition_hi": "मुझे फ़्रैक्चर हो गया है",
     "description_en": "A fracture is a break in a bone caused by trauma, falls, accidents, or medical conditions that weaken bones. It can be complete or partial, and may involve displacement of bone fragments.",
     "description_hi": "फ्रैक्चर हड्डी का टूटना है, जो चोट, गिरने, दुर्घटना या हड्डियों को कमजोर करने वाली चिकित्सा स्थितियों के कारण हो सकता है। यह पूर्ण या आंशिक हो सकता है और हड्डी के टुकड़ों का विस्थापन शामिल हो सकता है।",
-    "symptoms_en": ["Pain at site", "Swelling", "Bruising", "Deformity", "Inability to move limb"],
-    "symptoms_hi": ["जगह पर दर्द", "सूजन", "नीला पड़ना", "विकृति", "अंग को हिलाने में असमर्थता"],
+    "symptoms_en": [
+      "Pain at site",
+      "Swelling",
+      "Bruising",
+      "Deformity",
+      "Inability to move limb"
+    ],
+    "symptoms_hi": [
+      "जगह पर दर्द",
+      "सूजन",
+      "नीला पड़ना",
+      "विकृति",
+      "अंग को हिलाने में असमर्थता"
+    ],
     "first_aid_en": "Immobilize the limb, apply ice packs, avoid moving the injured area, and seek immediate medical care.",
     "first_aid_hi": "अंग को स्थिर करें, बर्फ के पैक लगाएं, घायल क्षेत्र को हिलाने से बचें और तुरंत चिकित्सकीय मदद लें।",
     "prevention_en": "Practice safety measures, use protective gear, ensure bone health with diet and exercise.",
@@ -1152,8 +2048,20 @@
     "condition_hi": "मुझे मिर्गी है",
     "description_en": "Epilepsy is a neurological disorder characterized by recurrent seizures due to abnormal electrical activity in the brain. It can have genetic or acquired causes.",
     "description_hi": "एपिलेप्सी एक न्यूरोलॉजिकल विकार है, जिसमें मस्तिष्क में असामान्य विद्युत गतिविधि के कारण आवर्ती दौरे होते हैं। इसके आनुवंशिक या अर्जित कारण हो सकते हैं।",
-    "symptoms_en": ["Seizures", "Temporary confusion", "Staring spells", "Loss of consciousness", "Uncontrollable jerking movements"],
-    "symptoms_hi": ["दौरे", "क्षणिक भ्रम", "घूरते रहना", "चेतना का नुकसान", "अनियंत्रित झटकेदार आंदोलन"],
+    "symptoms_en": [
+      "Seizures",
+      "Temporary confusion",
+      "Staring spells",
+      "Loss of consciousness",
+      "Uncontrollable jerking movements"
+    ],
+    "symptoms_hi": [
+      "दौरे",
+      "क्षणिक भ्रम",
+      "घूरते रहना",
+      "चेतना का नुकसान",
+      "अनियंत्रित झटकेदार आंदोलन"
+    ],
     "first_aid_en": "Keep person safe from injury during a seizure, do not restrain, place on side, and seek medical help if seizure is prolonged.",
     "first_aid_hi": "दौरे के दौरान व्यक्ति को चोट से सुरक्षित रखें, रोकें नहीं, उसे करवट पर रखें और यदि दौरा लंबा चले तो चिकित्सकीय मदद लें।",
     "prevention_en": "Medication adherence, avoid seizure triggers, maintain regular sleep, and follow neurologist guidance.",
@@ -1166,8 +2074,20 @@
     "condition_hi": "मुझे दौरा पड़ा है",
     "description_en": "A seizure is a sudden, uncontrolled electrical disturbance in the brain that can cause changes in behavior, movements, feelings, or consciousness.",
     "description_hi": "सिज़र मस्तिष्क में अचानक, अनियंत्रित विद्युत विक्षेपण है, जो व्यवहार, आंदोलनों, भावनाओं या चेतना में बदलाव पैदा कर सकता है।",
-    "symptoms_en": ["Jerking movements", "Loss of consciousness", "Staring", "Confusion", "Temporary inability to respond"],
-    "symptoms_hi": ["झटकेदार आंदोलन", "चेतना का नुकसान", "घूरना", "भ्रम", "क्षणिक प्रतिक्रिया की अक्षमता"],
+    "symptoms_en": [
+      "Jerking movements",
+      "Loss of consciousness",
+      "Staring",
+      "Confusion",
+      "Temporary inability to respond"
+    ],
+    "symptoms_hi": [
+      "झटकेदार आंदोलन",
+      "चेतना का नुकसान",
+      "घूरना",
+      "भ्रम",
+      "क्षणिक प्रतिक्रिया की अक्षमता"
+    ],
     "first_aid_en": "Protect the person from injury, place on side, do not put anything in mouth, and seek urgent medical care if prolonged.",
     "first_aid_hi": "व्यक्ति को चोट से सुरक्षित रखें, करवट पर रखें, मुंह में कोई वस्तु न डालें और लंबा दौरा होने पर तुरंत चिकित्सकीय मदद लें।",
     "prevention_en": "Follow medical advice, take medications on time, avoid seizure triggers, ensure adequate rest.",
@@ -1180,8 +2100,20 @@
     "condition_hi": "मुझे दौरा पड़ा है",
     "description_en": "Stroke occurs when blood flow to a part of the brain is interrupted or reduced, causing brain cells to die. It can be ischemic or hemorrhagic in nature.",
     "description_hi": "स्ट्रोक तब होता है जब मस्तिष्क के किसी हिस्से में रक्त प्रवाह बाधित या कम हो जाता है, जिससे मस्तिष्क की कोशिकाएं मर जाती हैं। यह इस्कीमिक या हेमोरेजिक प्रकार का हो सकता है।",
-    "symptoms_en": ["Sudden numbness or weakness", "Difficulty speaking", "Vision problems", "Severe headache", "Loss of balance"],
-    "symptoms_hi": ["अचानक सुन्नता या कमजोरी", "बोलने में कठिनाई", "दृष्टि समस्याएं", "तीव्र सिरदर्द", "संतुलन खोना"],
+    "symptoms_en": [
+      "Sudden numbness or weakness",
+      "Difficulty speaking",
+      "Vision problems",
+      "Severe headache",
+      "Loss of balance"
+    ],
+    "symptoms_hi": [
+      "अचानक सुन्नता या कमजोरी",
+      "बोलने में कठिनाई",
+      "दृष्टि समस्याएं",
+      "तीव्र सिरदर्द",
+      "संतुलन खोना"
+    ],
     "first_aid_en": "Call emergency services immediately, keep person safe, note time of symptom onset, do not give food or drink.",
     "first_aid_hi": "तुरंत आपातकालीन सेवाओं को कॉल करें, व्यक्ति को सुरक्षित रखें, लक्षण शुरू होने का समय नोट करें, भोजन या पानी न दें।",
     "prevention_en": "Manage blood pressure, control diabetes, avoid smoking/alcohol, maintain healthy diet and exercise.",
@@ -1194,8 +2126,18 @@
     "condition_hi": "मुझे लकवा मार गया है",
     "description_en": "Paralysis is the loss of muscle function in part or all of the body, which may result from stroke, nerve injury, trauma, or neurological disorders.",
     "description_hi": "पैरालिसिस शरीर के किसी हिस्से या पूरे शरीर में मांसपेशियों के कार्य का नुकसान है, जो स्ट्रोक, तंत्रिका चोट, चोट या न्यूरोलॉजिकल विकारों के कारण हो सकता है।",
-    "symptoms_en": ["Inability to move affected area", "Muscle weakness", "Loss of sensation", "Difficulty speaking or swallowing if severe"],
-    "symptoms_hi": ["प्रभावित क्षेत्र को हिलाने में असमर्थता", "मांसपेशियों में कमजोरी", "संवेदनाओं का नुकसान", "यदि गंभीर हो तो बोलने या निगलने में कठिनाई"],
+    "symptoms_en": [
+      "Inability to move affected area",
+      "Muscle weakness",
+      "Loss of sensation",
+      "Difficulty speaking or swallowing if severe"
+    ],
+    "symptoms_hi": [
+      "प्रभावित क्षेत्र को हिलाने में असमर्थता",
+      "मांसपेशियों में कमजोरी",
+      "संवेदनाओं का नुकसान",
+      "यदि गंभीर हो तो बोलने या निगलने में कठिनाई"
+    ],
     "first_aid_en": "Seek urgent medical care, prevent injuries to the affected area, and follow rehabilitation plan.",
     "first_aid_hi": "तुरंत चिकित्सकीय मदद लें, प्रभावित क्षेत्र को चोट से बचाएं और पुनर्वास योजना का पालन करें।",
     "prevention_en": "Prevent strokes and injuries, maintain overall health, follow medical advice for chronic conditions.",
@@ -1208,8 +2150,20 @@
     "condition_hi": "मुझे मनोभ्रंश है",
     "description_en": "Dementia is a general term for a decline in cognitive function severe enough to interfere with daily life. Causes include Alzheimer's, vascular disease, or other neurological conditions.",
     "description_hi": "डिमेंशिया एक सामान्य शब्द है, जो संज्ञानात्मक कार्य में इतना गिरावट को दर्शाता है कि यह दैनिक जीवन में बाधा डालता है। कारणों में अल्ज़ाइमर, संवहनी रोग या अन्य न्यूरोलॉजिकल स्थितियां शामिल हैं।",
-    "symptoms_en": ["Memory loss", "Difficulty thinking or planning", "Confusion", "Mood changes", "Personality changes"],
-    "symptoms_hi": ["स्मरण शक्ति में कमी", "सोचने या योजना बनाने में कठिनाई", "भ्रम", "मूड में बदलाव", "व्यक्तित्व में बदलाव"],
+    "symptoms_en": [
+      "Memory loss",
+      "Difficulty thinking or planning",
+      "Confusion",
+      "Mood changes",
+      "Personality changes"
+    ],
+    "symptoms_hi": [
+      "स्मरण शक्ति में कमी",
+      "सोचने या योजना बनाने में कठिनाई",
+      "भ्रम",
+      "मूड में बदलाव",
+      "व्यक्तित्व में बदलाव"
+    ],
     "first_aid_en": "Ensure safety, provide structured environment, encourage mental and social activities, consult healthcare professional.",
     "first_aid_hi": "सुरक्षा सुनिश्चित करें, संरचित वातावरण प्रदान करें, मानसिक और सामाजिक गतिविधियों को प्रोत्साहित करें, और चिकित्सक से सलाह लें।",
     "prevention_en": "Maintain cognitive activity, healthy diet, physical exercise, manage cardiovascular risk factors.",
@@ -1222,8 +2176,20 @@
     "condition_hi": "मुझे अल्जाइमर है",
     "description_en": "Alzheimer's disease is a progressive neurological disorder causing memory loss, cognitive decline, and behavioral changes. It is the most common cause of dementia.",
     "description_hi": "अल्ज़ाइमर रोग एक प्रगतिशील न्यूरोलॉजिकल विकार है, जो स्मृति हानि, संज्ञानात्मक गिरावट और व्यवहार परिवर्तन का कारण बनता है। यह डिमेंशिया का सबसे आम कारण है।",
-    "symptoms_en": ["Memory loss", "Confusion", "Difficulty performing familiar tasks", "Personality changes", "Language problems"],
-    "symptoms_hi": ["स्मृति हानि", "भ्रम", "परिचित कार्यों को करना मुश्किल", "व्यक्तित्व में बदलाव", "भाषा की समस्याएं"],
+    "symptoms_en": [
+      "Memory loss",
+      "Confusion",
+      "Difficulty performing familiar tasks",
+      "Personality changes",
+      "Language problems"
+    ],
+    "symptoms_hi": [
+      "स्मृति हानि",
+      "भ्रम",
+      "परिचित कार्यों को करना मुश्किल",
+      "व्यक्तित्व में बदलाव",
+      "भाषा की समस्याएं"
+    ],
     "first_aid_en": "Ensure safety, maintain routine, provide cognitive stimulation, and follow medical treatment plan.",
     "first_aid_hi": "सुरक्षा सुनिश्चित करें, दिनचर्या बनाए रखें, संज्ञानात्मक उत्तेजना प्रदान करें और चिकित्सकीय उपचार योजना का पालन करें।",
     "prevention_en": "Engage in cognitive exercises, maintain healthy lifestyle, control cardiovascular risk factors.",
@@ -1236,8 +2202,20 @@
     "condition_hi": "मुझे पार्किंसन है",
     "description_en": "Parkinson's disease is a chronic neurological disorder affecting movement, characterized by tremors, rigidity, and bradykinesia (slowness of movement).",
     "description_hi": "पार्किंसंस रोग एक पुरानी न्यूरोलॉजिकल स्थिति है, जो गति को प्रभावित करती है, और इसे कम्पन, कठोरता और गति में धीमता (ब्रैडीकाइनेसिया) द्वारा पहचाना जाता है।",
-    "symptoms_en": ["Tremors", "Muscle stiffness", "Slowed movement", "Balance problems", "Speech changes"],
-    "symptoms_hi": ["कंपन", "मांसपेशियों की कठोरता", "धीमी गति", "संतुलन की समस्या", "भाषा में बदलाव"],
+    "symptoms_en": [
+      "Tremors",
+      "Muscle stiffness",
+      "Slowed movement",
+      "Balance problems",
+      "Speech changes"
+    ],
+    "symptoms_hi": [
+      "कंपन",
+      "मांसपेशियों की कठोरता",
+      "धीमी गति",
+      "संतुलन की समस्या",
+      "भाषा में बदलाव"
+    ],
     "first_aid_en": "Encourage safety, provide supportive care, follow neurologist-prescribed medication and therapy.",
     "first_aid_hi": "सुरक्षा को प्रोत्साहित करें, सहायक देखभाल दें, न्यूरोलॉजिस्ट द्वारा बताई गई दवा और थेरेपी का पालन करें।",
     "prevention_en": "No definitive prevention; maintain healthy lifestyle and follow medical guidance for symptom management.",
@@ -1250,8 +2228,20 @@
     "condition_hi": "मुझे टीबी है",
     "description_en": "Tuberculosis (TB) is a contagious bacterial infection caused by Mycobacterium tuberculosis, primarily affecting the lungs but can involve other organs.",
     "description_hi": "क्षय रोग (टीबी) एक संक्रामक बैक्टीरियल संक्रमण है, जो मुख्य रूप से फेफड़ों को प्रभावित करता है, लेकिन अन्य अंगों को भी प्रभावित कर सकता है। इसका कारण मायकोबैक्टीरियम ट्यूबरकुलोसिस है।",
-    "symptoms_en": ["Persistent cough", "Fever", "Night sweats", "Weight loss", "Fatigue"],
-    "symptoms_hi": ["लगातार खाँसी", "बुखार", "रात में पसीना", "वजन कम होना", "थकान"],
+    "symptoms_en": [
+      "Persistent cough",
+      "Fever",
+      "Night sweats",
+      "Weight loss",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "लगातार खाँसी",
+      "बुखार",
+      "रात में पसीना",
+      "वजन कम होना",
+      "थकान"
+    ],
     "first_aid_en": "Seek medical evaluation for diagnosis, follow full course of anti-TB treatment, and isolate to prevent spread.",
     "first_aid_hi": "निदान के लिए चिकित्सकीय जाँच कराएं, पूरी एंटी-टीबी दवा का कोर्स पूरा करें, और फैलाव रोकने के लिए अलग रखें।",
     "prevention_en": "Vaccination (BCG), good ventilation, avoid close contact with TB patients, and early treatment.",
@@ -1264,8 +2254,22 @@
     "condition_hi": "मुझे मलेरिया है",
     "description_en": "Malaria is a mosquito-borne infectious disease caused by Plasmodium parasites, leading to fever, chills, and flu-like symptoms. Severe cases can be life-threatening.",
     "description_hi": "मलेरिया एक मच्छर जनित संक्रामक रोग है, जो प्लास्मोडियम परजीवी के कारण होता है, जिससे बुखार, ठंड लगना और फ्लू जैसे लक्षण होते हैं। गंभीर मामले जीवन के लिए खतरे वाले हो सकते हैं।",
-    "symptoms_en": ["Fever", "Chills", "Sweating", "Headache", "Muscle aches", "Fatigue"],
-    "symptoms_hi": ["बुखार", "ठंड लगना", "पसीना आना", "सिरदर्द", "मांसपेशियों में दर्द", "थकान"],
+    "symptoms_en": [
+      "Fever",
+      "Chills",
+      "Sweating",
+      "Headache",
+      "Muscle aches",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "बुखार",
+      "ठंड लगना",
+      "पसीना आना",
+      "सिरदर्द",
+      "मांसपेशियों में दर्द",
+      "थकान"
+    ],
     "first_aid_en": "Seek immediate medical care, take prescribed antimalarial medications, and stay hydrated.",
     "first_aid_hi": "तुरंत चिकित्सकीय मदद लें, निर्धारित एंटीमलेरियल दवाएं लें और हाइड्रेटेड रहें।",
     "prevention_en": "Use mosquito nets, repellents, eliminate standing water, and take prophylactic medications in endemic areas.",
@@ -1278,8 +2282,20 @@
     "condition_hi": "मुझे डेंगू है",
     "description_en": "Dengue is a mosquito-borne viral infection causing high fever, severe headache, joint and muscle pain, rash, and bleeding tendencies. It is prevalent in tropical and subtropical regions.",
     "description_hi": "डेंगू एक मच्छर जनित वायरल संक्रमण है, जिससे उच्च बुखार, गंभीर सिरदर्द, जोड़ों और मांसपेशियों में दर्द, दाने और रक्तस्राव की प्रवृत्ति होती है। यह उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में आम है।",
-    "symptoms_en": ["High fever", "Severe headache", "Joint and muscle pain", "Rash", "Bleeding gums or nose"],
-    "symptoms_hi": ["उच्च बुखार", "गंभीर सिरदर्द", "जोड़ों और मांसपेशियों में दर्द", "दाने", "मसूड़ों या नाक से रक्तस्राव"],
+    "symptoms_en": [
+      "High fever",
+      "Severe headache",
+      "Joint and muscle pain",
+      "Rash",
+      "Bleeding gums or nose"
+    ],
+    "symptoms_hi": [
+      "उच्च बुखार",
+      "गंभीर सिरदर्द",
+      "जोड़ों और मांसपेशियों में दर्द",
+      "दाने",
+      "मसूड़ों या नाक से रक्तस्राव"
+    ],
     "first_aid_en": "Maintain hydration, rest, take acetaminophen for fever/pain, and seek medical care for severe symptoms.",
     "first_aid_hi": "हाइड्रेशन बनाए रखें, आराम करें, बुखार/दर्द के लिए पैरासिटामोल लें और गंभीर लक्षणों पर चिकित्सकीय मदद लें।",
     "prevention_en": "Avoid mosquito bites using nets and repellents, eliminate standing water, and community vector control.",
@@ -1292,8 +2308,22 @@
     "condition_hi": "मुझे चिकनगुनिया है",
     "description_en": "Chikungunya is a viral disease transmitted by Aedes mosquitoes, causing fever, severe joint pain, muscle pain, headache, and rash.",
     "description_hi": "चिकनगुनिया एक वायरल रोग है, जो एडीज मच्छरों द्वारा फैलता है, और बुखार, गंभीर जोड़ों का दर्द, मांसपेशियों में दर्द, सिरदर्द और दाने पैदा करता है।",
-    "symptoms_en": ["High fever", "Severe joint pain", "Muscle pain", "Headache", "Rash", "Fatigue"],
-    "symptoms_hi": ["उच्च बुखार", "गंभीर जोड़ों का दर्द", "मांसपेशियों में दर्द", "सिरदर्द", "दाने", "थकान"],
+    "symptoms_en": [
+      "High fever",
+      "Severe joint pain",
+      "Muscle pain",
+      "Headache",
+      "Rash",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "उच्च बुखार",
+      "गंभीर जोड़ों का दर्द",
+      "मांसपेशियों में दर्द",
+      "सिरदर्द",
+      "दाने",
+      "थकान"
+    ],
     "first_aid_en": "Rest, stay hydrated, take pain relievers like acetaminophen, and consult a doctor if symptoms persist.",
     "first_aid_hi": "आराम करें, हाइड्रेटेड रहें, पैरासिटामोल जैसी दवा लें और लक्षण बने रहने पर डॉक्टर से मिलें।",
     "prevention_en": "Prevent mosquito bites, eliminate standing water, and use repellents.",
@@ -1306,8 +2336,22 @@
     "condition_hi": "मुझे कोविड है",
     "description_en": "COVID-19 is a respiratory illness caused by SARS-CoV-2 virus, leading to fever, cough, fatigue, breathing difficulties, and in severe cases, pneumonia or multi-organ failure.",
     "description_hi": "कोविड-19 एक श्वसन रोग है, जो SARS-CoV-2 वायरस के कारण होता है, जिससे बुखार, खांसी, थकान, सांस लेने में कठिनाई और गंभीर मामलों में निमोनिया या बहु-अंग विफलता हो सकती है।",
-    "symptoms_en": ["Fever", "Cough", "Fatigue", "Loss of taste or smell", "Shortness of breath", "Sore throat"],
-    "symptoms_hi": ["बुखार", "खांसी", "थकान", "स्वाद या गंध की कमी", "सांस लेने में कठिनाई", "गले में दर्द"],
+    "symptoms_en": [
+      "Fever",
+      "Cough",
+      "Fatigue",
+      "Loss of taste or smell",
+      "Shortness of breath",
+      "Sore throat"
+    ],
+    "symptoms_hi": [
+      "बुखार",
+      "खांसी",
+      "थकान",
+      "स्वाद या गंध की कमी",
+      "सांस लेने में कठिनाई",
+      "गले में दर्द"
+    ],
     "first_aid_en": "Isolate, rest, maintain hydration, monitor symptoms, and seek medical care if breathing difficulty develops.",
     "first_aid_hi": "अलग रहें, आराम करें, हाइड्रेटेड रहें, लक्षणों की निगरानी करें और सांस लेने में कठिनाई होने पर चिकित्सकीय मदद लें।",
     "prevention_en": "Wear masks, practice hand hygiene, maintain social distancing, and get vaccinated.",
@@ -1320,8 +2364,20 @@
     "condition_hi": "मुझे हैजा हो गया है",
     "description_en": "Cholera is an acute diarrheal infection caused by ingestion of food or water contaminated with Vibrio cholerae bacteria. It can lead to severe dehydration and death if untreated.",
     "description_hi": "हॉलेरा एक तीव्र दस्त संक्रमण है, जो वाइब्रियो कॉलरे बैक्टीरिया से दूषित भोजन या पानी के सेवन से होता है। यदि उपचार न किया जाए तो यह गंभीर निर्जलीकरण और मृत्यु का कारण बन सकता है।",
-    "symptoms_en": ["Watery diarrhea", "Vomiting", "Rapid dehydration", "Muscle cramps", "Weakness"],
-    "symptoms_hi": ["पानी जैसे दस्त", "उल्टी", "तेजी से निर्जलीकरण", "मांसपेशियों में ऐंठन", "कमज़ोरी"],
+    "symptoms_en": [
+      "Watery diarrhea",
+      "Vomiting",
+      "Rapid dehydration",
+      "Muscle cramps",
+      "Weakness"
+    ],
+    "symptoms_hi": [
+      "पानी जैसे दस्त",
+      "उल्टी",
+      "तेजी से निर्जलीकरण",
+      "मांसपेशियों में ऐंठन",
+      "कमज़ोरी"
+    ],
     "first_aid_en": "Immediate oral rehydration solution (ORS), IV fluids for severe cases, and medical attention.",
     "first_aid_hi": "तुरंत ORS लें, गंभीर मामलों में IV फ्लूइड और चिकित्सकीय मदद लें।",
     "prevention_en": "Drink safe water, practice good sanitation, cook food thoroughly, and wash hands.",
@@ -1334,8 +2390,20 @@
     "condition_hi": "मुझे टाइफाइड है",
     "description_en": "Typhoid fever is a bacterial infection caused by Salmonella Typhi, leading to prolonged fever, abdominal pain, headache, and digestive disturbances.",
     "description_hi": "टाइफाइड बुखार एक बैक्टीरियल संक्रमण है, जो सैल्मोनेला टाइफी बैक्टीरिया के कारण होता है, जिससे लंबे समय तक बुखार, पेट दर्द, सिरदर्द और पाचन समस्याएं होती हैं।",
-    "symptoms_en": ["Prolonged fever", "Abdominal pain", "Headache", "Diarrhea or constipation", "Weakness"],
-    "symptoms_hi": ["लंबे समय तक बुखार", "पेट दर्द", "सिरदर्द", "दस्त या कब्ज", "कमज़ोरी"],
+    "symptoms_en": [
+      "Prolonged fever",
+      "Abdominal pain",
+      "Headache",
+      "Diarrhea or constipation",
+      "Weakness"
+    ],
+    "symptoms_hi": [
+      "लंबे समय तक बुखार",
+      "पेट दर्द",
+      "सिरदर्द",
+      "दस्त या कब्ज",
+      "कमज़ोरी"
+    ],
     "first_aid_en": "Seek medical evaluation for antibiotics, maintain hydration, and rest.",
     "first_aid_hi": "एंटीबायोटिक के लिए चिकित्सकीय जाँच कराएं, हाइड्रेटेड रहें और आराम करें।",
     "prevention_en": "Drink safe water, maintain hygiene, wash hands, and get vaccinated if at risk.",
@@ -1348,8 +2416,20 @@
     "condition_hi": "मुझे एक कीड़ा है",
     "description_en": "Worm infestations, or helminth infections, occur when parasitic worms enter the gastrointestinal tract, causing malnutrition, abdominal discomfort, and anemia.",
     "description_hi": "कृमि संक्रमण तब होता है जब परजीवी कृमियाँ जठरांत्र में प्रवेश करती हैं, जिससे कुपोषण, पेट में असहजता और एनीमिया होता है।",
-    "symptoms_en": ["Abdominal pain", "Diarrhea", "Weight loss", "Fatigue", "Visible worms in stool"],
-    "symptoms_hi": ["पेट दर्द", "दस्त", "वजन घटना", "थकान", "मल में दिखाई देने वाले कृमि"],
+    "symptoms_en": [
+      "Abdominal pain",
+      "Diarrhea",
+      "Weight loss",
+      "Fatigue",
+      "Visible worms in stool"
+    ],
+    "symptoms_hi": [
+      "पेट दर्द",
+      "दस्त",
+      "वजन घटना",
+      "थकान",
+      "मल में दिखाई देने वाले कृमि"
+    ],
     "first_aid_en": "Consult doctor for deworming medication, maintain hygiene, and drink clean water.",
     "first_aid_hi": "कृमि निवारक दवा के लिए डॉक्टर से परामर्श करें, स्वच्छता बनाए रखें और साफ पानी पिएं।",
     "prevention_en": "Wash hands before eating, cook food properly, avoid contaminated soil and water.",
@@ -1362,8 +2442,20 @@
     "condition_hi": "मुझे त्वचा का संक्रमण है",
     "description_en": "Skin infections occur when bacteria, viruses, or fungi invade the skin, leading to redness, swelling, pain, and sometimes pus formation.",
     "description_hi": "त्वचा संक्रमण तब होता है जब बैक्टीरिया, वायरस या कवक त्वचा में प्रवेश करते हैं, जिससे लालिमा, सूजन, दर्द और कभी-कभी मवाद बनता है।",
-    "symptoms_en": ["Redness", "Swelling", "Pain", "Pus or blisters", "Itching"],
-    "symptoms_hi": ["लालिमा", "सूजन", "दर्द", "मवाद या फफोले", "खुजली"],
+    "symptoms_en": [
+      "Redness",
+      "Swelling",
+      "Pain",
+      "Pus or blisters",
+      "Itching"
+    ],
+    "symptoms_hi": [
+      "लालिमा",
+      "सूजन",
+      "दर्द",
+      "मवाद या फफोले",
+      "खुजली"
+    ],
     "first_aid_en": "Clean affected area, apply antiseptic/antibiotic creams, and seek medical evaluation for severe infections.",
     "first_aid_hi": "प्रभावित क्षेत्र को साफ करें, एंटीसेप्टिक/एंटीबायोटिक क्रीम लगाएं और गंभीर संक्रमण में चिकित्सकीय जाँच करें।",
     "prevention_en": "Maintain personal hygiene, avoid sharing personal items, and protect wounds from contamination.",
@@ -1376,8 +2468,20 @@
     "condition_hi": "मुझे फंगल संक्रमण है",
     "description_en": "Fungal infections are caused by fungi invading skin, nails, or mucous membranes, leading to redness, itching, scaling, and sometimes pain.",
     "description_hi": "कवक संक्रमण तब होता है जब कवक त्वचा, नाखून या श्लेष्म झिल्ली में प्रवेश करता है, जिससे लालिमा, खुजली, छालापन और कभी-कभी दर्द होता है।",
-    "symptoms_en": ["Redness", "Itching", "Scaling or flaking skin", "Nail discoloration", "Rash"],
-    "symptoms_hi": ["लालिमा", "खुजली", "छालापन या त्वचा का उतरना", "नाखून का रंग बदलना", "दाने"],
+    "symptoms_en": [
+      "Redness",
+      "Itching",
+      "Scaling or flaking skin",
+      "Nail discoloration",
+      "Rash"
+    ],
+    "symptoms_hi": [
+      "लालिमा",
+      "खुजली",
+      "छालापन या त्वचा का उतरना",
+      "नाखून का रंग बदलना",
+      "दाने"
+    ],
     "first_aid_en": "Apply antifungal creams or medications as prescribed, keep area dry and clean.",
     "first_aid_hi": "निर्धारित अनुसार एंटीफंगल क्रीम या दवा लगाएं, प्रभावित क्षेत्र को सूखा और साफ रखें।",
     "prevention_en": "Maintain hygiene, avoid damp or sweaty clothing, and do not share personal items.",
@@ -1390,8 +2494,20 @@
     "condition_hi": "मुझे यीस्ट संक्रमण है",
     "description_en": "Yeast infections are caused by overgrowth of Candida species in moist areas of the body, commonly affecting genitals, mouth, or skin folds.",
     "description_hi": "यीस्ट संक्रमण शरीर के नम क्षेत्रों में कैंडिडा प्रजातियों के अत्यधिक वृद्धि के कारण होता है, आमतौर पर जननांग, मुंह या त्वचा के मोड़ प्रभावित होते हैं।",
-    "symptoms_en": ["Itching", "Redness", "White discharge (in genital infections)", "Burning sensation", "Rash"],
-    "symptoms_hi": ["खुजली", "लालिमा", "सफेद स्राव (जननांग संक्रमण में)", "जलन", "दाने"],
+    "symptoms_en": [
+      "Itching",
+      "Redness",
+      "White discharge (in genital infections)",
+      "Burning sensation",
+      "Rash"
+    ],
+    "symptoms_hi": [
+      "खुजली",
+      "लालिमा",
+      "सफेद स्राव (जननांग संक्रमण में)",
+      "जलन",
+      "दाने"
+    ],
     "first_aid_en": "Use antifungal medications as prescribed, keep area dry, and maintain hygiene.",
     "first_aid_hi": "निर्धारित अनुसार एंटीफंगल दवा लें, प्रभावित क्षेत्र को सूखा रखें और स्वच्छता बनाए रखें।",
     "prevention_en": "Wear breathable clothing, avoid prolonged moisture exposure, maintain hygiene, and manage diabetes if present.",
@@ -1399,13 +2515,23 @@
     "disclaimer_en": "Recurrent yeast infections require medical evaluation for underlying causes.",
     "disclaimer_hi": "बार-बार होने वाले यीस्ट संक्रमण में अंतर्निहित कारणों के लिए चिकित्सकीय जाँच आवश्यक है।"
   },
-   {
+  {
     "condition_en": "I have a hemorrhoids",
     "condition_hi": "मुझे बवासीर है",
     "description_en": "Hemorrhoids are swollen veins in the lower rectum or anus, causing pain, itching, and bleeding during bowel movements. They may be internal or external.",
     "description_hi": "बवासीर निचले मलाशय या गुदा में सूजी हुई नसें होती हैं, जिससे शौच के दौरान दर्द, खुजली और रक्तस्राव होता है। यह आंतरिक या बाहरी हो सकती है।",
-    "symptoms_en": ["Painful bowel movements", "Itching", "Bleeding", "Swelling or lumps near anus"],
-    "symptoms_hi": ["दर्दनाक शौच", "खुजली", "रक्तस्राव", "गुदा के पास सूजन या गांठ"],
+    "symptoms_en": [
+      "Painful bowel movements",
+      "Itching",
+      "Bleeding",
+      "Swelling or lumps near anus"
+    ],
+    "symptoms_hi": [
+      "दर्दनाक शौच",
+      "खुजली",
+      "रक्तस्राव",
+      "गुदा के पास सूजन या गांठ"
+    ],
     "first_aid_en": "Soak in warm water, use topical creams, avoid straining, and increase fiber intake.",
     "first_aid_hi": "गर्म पानी में बैठें, क्रीम लगाएं, जोर लगाने से बचें और फाइबर युक्त भोजन लें।",
     "prevention_en": "Eat high-fiber foods, drink plenty of water, avoid prolonged sitting, and exercise regularly.",
@@ -1414,12 +2540,24 @@
     "disclaimer_hi": "लगातार या गंभीर बवासीर के लिए चिकित्सकीय या शल्य चिकित्सा की आवश्यकता हो सकती है।"
   },
   {
-    "condition_en":"I have a varicose veins",
+    "condition_en": "I have a varicose veins",
     "condition_hi": "मुझे वैरिकोज़ वेन्स है",
     "description_en": "Varicose veins are enlarged, twisted veins, usually in the legs, caused by weak valves and poor circulation. They may cause pain, swelling, and cosmetic concerns.",
     "description_hi": "वेरिकोज़ वेन्स बड़ी और मुड़ी हुई नसें होती हैं, आमतौर पर पैरों में, जो कमजोर वाल्व और खराब रक्त प्रवाह के कारण होती हैं। इससे दर्द, सूजन और सौंदर्य संबंधी चिंता हो सकती है।",
-    "symptoms_en": ["Visible twisted veins", "Leg heaviness", "Swelling", "Pain or aching", "Skin discoloration"],
-    "symptoms_hi": ["दिखाई देने वाली मुड़ी नसें", "पैर भारी लगना", "सूजन", "दर्द या ऐंठन", "त्वचा का रंग बदलना"],
+    "symptoms_en": [
+      "Visible twisted veins",
+      "Leg heaviness",
+      "Swelling",
+      "Pain or aching",
+      "Skin discoloration"
+    ],
+    "symptoms_hi": [
+      "दिखाई देने वाली मुड़ी नसें",
+      "पैर भारी लगना",
+      "सूजन",
+      "दर्द या ऐंठन",
+      "त्वचा का रंग बदलना"
+    ],
     "first_aid_en": "Elevate legs, wear compression stockings, avoid prolonged standing, and exercise regularly.",
     "first_aid_hi": "पैर ऊपर उठाएं, कम्प्रेशन स्टॉकिंग पहनें, लंबे समय तक खड़े होने से बचें और नियमित व्यायाम करें।",
     "prevention_en": "Maintain healthy weight, stay active, and avoid crossing legs for long periods.",
@@ -1432,8 +2570,20 @@
     "condition_hi": "मुझे गैस्ट्राइटिस है",
     "description_en": "Gastritis is inflammation of the stomach lining, causing abdominal pain, nausea, vomiting, and indigestion. It may result from infection, stress, medications, or alcohol.",
     "description_hi": "गैस्ट्राइटिस पेट की परत की सूजन है, जिससे पेट दर्द, मतली, उल्टी और अपच होता है। यह संक्रमण, तनाव, दवाओं या शराब से हो सकता है।",
-    "symptoms_en": ["Abdominal pain", "Nausea", "Vomiting", "Bloating", "Loss of appetite"],
-    "symptoms_hi": ["पेट दर्द", "मतली", "उल्टी", "पेट फूलना", "भूख न लगना"],
+    "symptoms_en": [
+      "Abdominal pain",
+      "Nausea",
+      "Vomiting",
+      "Bloating",
+      "Loss of appetite"
+    ],
+    "symptoms_hi": [
+      "पेट दर्द",
+      "मतली",
+      "उल्टी",
+      "पेट फूलना",
+      "भूख न लगना"
+    ],
     "first_aid_en": "Avoid irritant foods, take antacids, stay hydrated, and rest.",
     "first_aid_hi": "जलन पैदा करने वाले भोजन से बचें, एंटासिड लें, हाइड्रेटेड रहें और आराम करें।",
     "prevention_en": "Eat smaller meals, reduce alcohol and NSAID use, and manage stress.",
@@ -1446,8 +2596,20 @@
     "condition_hi": "मुझे पेप्टिक अल्सर है",
     "description_en": "Peptic ulcers are sores in the stomach or duodenal lining, caused by H. pylori infection or prolonged NSAID use, leading to abdominal pain, indigestion, and sometimes bleeding.",
     "description_hi": "पेप्टिक अल्सर पेट या डुओडेनल परत में घाव होते हैं, जो H. pylori संक्रमण या लंबे समय तक NSAID उपयोग के कारण होते हैं, जिससे पेट दर्द, अपच और कभी-कभी रक्तस्राव होता है।",
-    "symptoms_en": ["Abdominal pain", "Nausea", "Bloating", "Heartburn", "Vomiting blood or black stools in severe cases"],
-    "symptoms_hi": ["पेट दर्द", "मतली", "पेट फूलना", "सीने में जलन", "गंभीर मामलों में रक्त के साथ उल्टी या काला मल"],
+    "symptoms_en": [
+      "Abdominal pain",
+      "Nausea",
+      "Bloating",
+      "Heartburn",
+      "Vomiting blood or black stools in severe cases"
+    ],
+    "symptoms_hi": [
+      "पेट दर्द",
+      "मतली",
+      "पेट फूलना",
+      "सीने में जलन",
+      "गंभीर मामलों में रक्त के साथ उल्टी या काला मल"
+    ],
     "first_aid_en": "Seek medical treatment for diagnosis and medications, avoid NSAIDs, and maintain diet precautions.",
     "first_aid_hi": "निदान और दवाओं के लिए चिकित्सकीय सहायता लें, NSAID से बचें और आहार संबंधी सावधानियां रखें।",
     "prevention_en": "Avoid prolonged NSAID use, manage stress, eat balanced meals, and treat H. pylori infection promptly.",
@@ -1456,12 +2618,22 @@
     "disclaimer_hi": "पेप्टिक अल्सर रक्तस्राव या छिद्रण का कारण बन सकते हैं; समय पर चिकित्सकीय देखभाल आवश्यक है।"
   },
   {
-    "condition_en":"I have a hernia",
+    "condition_en": "I have a hernia",
     "condition_hi": "मुझे हर्निया है",
     "description_en": "A hernia occurs when an organ or tissue pushes through a weak spot in the abdominal wall, causing a bulge, discomfort, and pain during activity.",
     "description_hi": "हर्निया तब होता है जब अंग या ऊतक पेट की दीवार में कमजोर स्थान से बाहर निकलता है, जिससे उभार, असहजता और गतिविधि के दौरान दर्द होता है।",
-    "symptoms_en": ["Visible bulge", "Pain or discomfort", "Weakness in the abdomen", "Nausea in severe cases"],
-    "symptoms_hi": ["दिखाई देने वाला उभार", "दर्द या असहजता", "पेट में कमजोरी", "गंभीर मामलों में मतली"],
+    "symptoms_en": [
+      "Visible bulge",
+      "Pain or discomfort",
+      "Weakness in the abdomen",
+      "Nausea in severe cases"
+    ],
+    "symptoms_hi": [
+      "दिखाई देने वाला उभार",
+      "दर्द या असहजता",
+      "पेट में कमजोरी",
+      "गंभीर मामलों में मतली"
+    ],
     "first_aid_en": "Avoid heavy lifting, rest, and seek surgical consultation for repair.",
     "first_aid_hi": "भारी वजन उठाने से बचें, आराम करें और मरम्मत के लिए शल्य चिकित्सा परामर्श लें।",
     "prevention_en": "Maintain healthy weight, strengthen abdominal muscles, and avoid straining.",
@@ -1474,8 +2646,18 @@
     "condition_hi": "मुझे शीतदंश है",
     "description_en": "Frostbite is tissue damage caused by freezing temperatures, commonly affecting extremities like fingers, toes, nose, and ears.",
     "description_hi": "फ्रॉस्टबाइट ऊतक को नुकसान है जो शीत तापमान के कारण होता है, आमतौर पर अंगुलियां, पैर की उंगलियां, नाक और कान प्रभावित होते हैं।",
-    "symptoms_en": ["Numbness", "Skin discoloration (white, blue, or gray)", "Hard or waxy skin", "Pain or tingling during rewarming"],
-    "symptoms_hi": ["संवेदनाहीनता", "त्वचा का रंग बदलना (सफेद, नीला या धूसर)", "कठोर या मोम जैसी त्वचा", "गर्म करते समय दर्द या झुनझुनी"],
+    "symptoms_en": [
+      "Numbness",
+      "Skin discoloration (white, blue, or gray)",
+      "Hard or waxy skin",
+      "Pain or tingling during rewarming"
+    ],
+    "symptoms_hi": [
+      "संवेदनाहीनता",
+      "त्वचा का रंग बदलना (सफेद, नीला या धूसर)",
+      "कठोर या मोम जैसी त्वचा",
+      "गर्म करते समय दर्द या झुनझुनी"
+    ],
     "first_aid_en": "Move to warm area, remove wet clothing, warm affected area gradually, and seek medical care for severe frostbite.",
     "first_aid_hi": "गर्म स्थान पर जाएं, गीले कपड़े हटाएं, प्रभावित क्षेत्र को धीरे-धीरे गर्म करें और गंभीर फ्रॉस्टबाइट में चिकित्सकीय मदद लें।",
     "prevention_en": "Wear insulated clothing, protect extremities, and avoid prolonged exposure to extreme cold.",
@@ -1488,8 +2670,20 @@
     "condition_hi": "मुझे हाइपोथर्मिया है",
     "description_en": "Hypothermia occurs when the body loses heat faster than it can produce, causing core temperature to drop below 35°C (95°F), impairing vital organ function.",
     "description_hi": "हाइपोथर्मिया तब होता है जब शरीर की गर्मी उतनी तेजी से खो जाती है जितनी वह उत्पन्न कर सकता है, जिससे कोर तापमान 35°C (95°F) से नीचे गिर जाता है और महत्वपूर्ण अंगों का कार्य प्रभावित होता है।",
-    "symptoms_en": ["Shivering", "Slurred speech", "Slow breathing", "Weak pulse", "Confusion or drowsiness"],
-    "symptoms_hi": ["कंपकंपी", "धुँधली बोलने की क्षमता", "धीमी साँस", "कमज़ोर नाड़ी", "भ्रम या नींद"],
+    "symptoms_en": [
+      "Shivering",
+      "Slurred speech",
+      "Slow breathing",
+      "Weak pulse",
+      "Confusion or drowsiness"
+    ],
+    "symptoms_hi": [
+      "कंपकंपी",
+      "धुँधली बोलने की क्षमता",
+      "धीमी साँस",
+      "कमज़ोर नाड़ी",
+      "भ्रम या नींद"
+    ],
     "first_aid_en": "Move to warm environment, remove wet clothes, warm gradually with blankets, and seek emergency medical help.",
     "first_aid_hi": "गर्म वातावरण में जाएं, गीले कपड़े हटाएं, कंबल से धीरे-धीरे गर्म करें और आपातकालीन चिकित्सा मदद लें।",
     "prevention_en": "Wear layered clothing, stay dry, avoid prolonged cold exposure, and maintain adequate nutrition.",
@@ -1502,8 +2696,20 @@
     "condition_hi": "मुझे साँप ने काट लिया है",
     "description_en": "Snake bite occurs when venomous or non-venomous snakes bite, causing local pain, swelling, bleeding, and systemic symptoms like nausea, dizziness, or organ damage in venomous bites.",
     "description_hi": "साँप के काटने पर विषैले या गैर-विषैले साँप काट सकते हैं, जिससे स्थानीय दर्द, सूजन, रक्तस्राव और विषैले काटने में मतली, चक्कर या अंगों को नुकसान जैसे लक्षण हो सकते हैं।",
-    "symptoms_en": ["Local pain and swelling", "Redness", "Nausea or vomiting", "Dizziness", "Difficulty breathing (in venomous bites)"],
-    "symptoms_hi": ["स्थानीय दर्द और सूजन", "लालिमा", "मतली या उल्टी", "चक्कर", "साँस लेने में कठिनाई (विषैले काटने में)"],
+    "symptoms_en": [
+      "Local pain and swelling",
+      "Redness",
+      "Nausea or vomiting",
+      "Dizziness",
+      "Difficulty breathing (in venomous bites)"
+    ],
+    "symptoms_hi": [
+      "स्थानीय दर्द और सूजन",
+      "लालिमा",
+      "मतली या उल्टी",
+      "चक्कर",
+      "साँस लेने में कठिनाई (विषैले काटने में)"
+    ],
     "first_aid_en": "Keep victim calm, immobilize bitten limb, remove constricting items, and seek emergency medical care immediately.",
     "first_aid_hi": "शिकार को शांत रखें, काटे हुए अंग को स्थिर रखें, कसने वाली वस्तुएँ हटाएं और तुरंत आपातकालीन चिकित्सा मदद लें।",
     "prevention_en": "Avoid walking barefoot in snake-prone areas, be cautious in tall grass or rocks, and educate about local snake species.",
@@ -1511,13 +2717,25 @@
     "disclaimer_en": "Snake bites can be fatal; immediate medical attention and antivenom may be required.",
     "disclaimer_hi": "साँप के काटने जानलेवा हो सकते हैं; तुरंत चिकित्सकीय मदद और एंटिवेनम आवश्यक हो सकता है।"
   },
-   {
+  {
     "condition_en": "I have cold and fever",
     "condition_hi": "मुझे सर्दी और बुखार है",
     "description_en": "Cold and fever together often indicate a viral infection such as the flu. These symptoms usually resolve in 7–10 days with proper care.",
     "description_hi": "सर्दी और बुखार एक साथ होना अक्सर वायरल संक्रमण जैसे फ्लू का संकेत है। यह लक्षण आमतौर पर 7–10 दिनों में सही देखभाल के साथ ठीक हो जाते हैं।",
-    "symptoms_en": ["Runny/stuffy nose", "Sneezing", "Sore throat", "Elevated temperature", "Body aches"],
-    "symptoms_hi": ["नाक बहना/बंद होना", "छींक आना", "गला दर्द", "शरीर का तापमान बढ़ना", "शरीर में दर्द"],
+    "symptoms_en": [
+      "Runny/stuffy nose",
+      "Sneezing",
+      "Sore throat",
+      "Elevated temperature",
+      "Body aches"
+    ],
+    "symptoms_hi": [
+      "नाक बहना/बंद होना",
+      "छींक आना",
+      "गला दर्द",
+      "शरीर का तापमान बढ़ना",
+      "शरीर में दर्द"
+    ],
     "first_aid_en": "Rest, drink plenty of fluids, use paracetamol for fever, and inhale steam for nasal relief.",
     "first_aid_hi": "आराम करें, पर्याप्त तरल पदार्थ पिएं, बुखार के लिए पैरासिटामोल लें और नाक साफ करने के लिए भाप लें।",
     "prevention_en": "Maintain hygiene, wash hands frequently, avoid contact with sick people, and get flu vaccines if recommended.",
@@ -1530,8 +2748,18 @@
     "condition_hi": "मुझे खांसी और बुखार है",
     "description_en": "Cough and fever together may indicate respiratory infection such as flu, bronchitis, or pneumonia.",
     "description_hi": "खांसी और बुखार एक साथ होना श्वसन संक्रमण जैसे फ्लू, ब्रोंकाइटिस या निमोनिया का संकेत हो सकता है।",
-    "symptoms_en": ["Persistent cough", "Elevated temperature", "Chest discomfort", "Fatigue"],
-    "symptoms_hi": ["लगातार खांसी", "शरीर का तापमान बढ़ना", "सीने में असहजता", "थकान"],
+    "symptoms_en": [
+      "Persistent cough",
+      "Elevated temperature",
+      "Chest discomfort",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "लगातार खांसी",
+      "शरीर का तापमान बढ़ना",
+      "सीने में असहजता",
+      "थकान"
+    ],
     "first_aid_en": "Stay hydrated, take rest, use warm fluids, and consult a doctor if symptoms persist.",
     "first_aid_hi": "पानी पिएं, आराम करें, गर्म तरल पदार्थ लें और लक्षण बने रहने पर डॉक्टर से मिलें।",
     "prevention_en": "Avoid cold drinks, maintain hygiene, wear a mask if coughing.",
@@ -1544,8 +2772,18 @@
     "condition_hi": "मुझे गले में दर्द और बुखार है",
     "description_en": "Sore throat with fever is usually caused by viral infections or sometimes bacterial throat infections.",
     "description_hi": "गले में दर्द और बुखार आमतौर पर वायरल संक्रमण या कभी-कभी बैक्टीरियल गले के संक्रमण से होता है।",
-    "symptoms_en": ["Pain while swallowing", "Throat redness", "Fever", "Swollen tonsils"],
-    "symptoms_hi": ["निगलते समय दर्द", "गले में लालिमा", "बुखार", "सूजे हुए टॉन्सिल"],
+    "symptoms_en": [
+      "Pain while swallowing",
+      "Throat redness",
+      "Fever",
+      "Swollen tonsils"
+    ],
+    "symptoms_hi": [
+      "निगलते समय दर्द",
+      "गले में लालिमा",
+      "बुखार",
+      "सूजे हुए टॉन्सिल"
+    ],
     "first_aid_en": "Gargle with warm salt water, drink warm fluids, use lozenges, and take paracetamol for fever.",
     "first_aid_hi": "गुनगुने नमक पानी से गरारे करें, गर्म तरल पदार्थ पिएं, लॉज़ेंज लें और बुखार के लिए पैरासिटामोल लें।",
     "prevention_en": "Avoid cold drinks, maintain oral hygiene, and wash hands frequently.",
@@ -1558,8 +2796,18 @@
     "condition_hi": "मुझे सिर दर्द और बुखार है",
     "description_en": "Headache with fever may indicate flu, sinus infection, or other viral conditions.",
     "description_hi": "सिर दर्द और बुखार फ्लू, साइनस संक्रमण या अन्य वायरल बीमारियों का संकेत हो सकता है।",
-    "symptoms_en": ["Headache", "Elevated temperature", "Body aches", "Nausea"],
-    "symptoms_hi": ["सिर दर्द", "शरीर का तापमान बढ़ना", "शरीर में दर्द", "मतली"],
+    "symptoms_en": [
+      "Headache",
+      "Elevated temperature",
+      "Body aches",
+      "Nausea"
+    ],
+    "symptoms_hi": [
+      "सिर दर्द",
+      "शरीर का तापमान बढ़ना",
+      "शरीर में दर्द",
+      "मतली"
+    ],
     "first_aid_en": "Rest in a quiet place, take fluids, use paracetamol, and consult a doctor if pain is severe.",
     "first_aid_hi": "शांत जगह पर आराम करें, तरल पदार्थ पिएं, पैरासिटामोल लें और दर्द गंभीर होने पर डॉक्टर से मिलें।",
     "prevention_en": "Maintain hydration, avoid stress, and get enough sleep.",
@@ -1572,8 +2820,18 @@
     "condition_hi": "मुझे खांसी और सर्दी है",
     "description_en": "Cough and cold together are common symptoms of viral upper respiratory infections.",
     "description_hi": "खांसी और सर्दी ऊपरी श्वसन संक्रमण के सामान्य लक्षण हैं।",
-    "symptoms_en": ["Sneezing", "Runny nose", "Cough", "Sore throat"],
-    "symptoms_hi": ["छींक आना", "नाक बहना", "खांसी", "गला दर्द"],
+    "symptoms_en": [
+      "Sneezing",
+      "Runny nose",
+      "Cough",
+      "Sore throat"
+    ],
+    "symptoms_hi": [
+      "छींक आना",
+      "नाक बहना",
+      "खांसी",
+      "गला दर्द"
+    ],
     "first_aid_en": "Drink warm fluids, inhale steam, take rest, and use lozenges for throat relief.",
     "first_aid_hi": "गर्म तरल पदार्थ पिएं, भाप लें, आराम करें और गले के आराम के लिए लॉज़ेंज लें।",
     "prevention_en": "Avoid cold exposure, maintain hygiene, and wash hands.",
@@ -1586,8 +2844,18 @@
     "condition_hi": "मुझे पेट दर्द और उल्टी हो रही है",
     "description_en": "Stomach pain with vomiting may be due to food poisoning, gastritis, or infections.",
     "description_hi": "पेट दर्द और उल्टी भोजन विषाक्तता, गैस्ट्राइटिस या संक्रमण के कारण हो सकते हैं।",
-    "symptoms_en": ["Abdominal pain", "Nausea", "Vomiting", "Loss of appetite"],
-    "symptoms_hi": ["पेट दर्द", "मतली", "उल्टी", "भूख कम लगना"],
+    "symptoms_en": [
+      "Abdominal pain",
+      "Nausea",
+      "Vomiting",
+      "Loss of appetite"
+    ],
+    "symptoms_hi": [
+      "पेट दर्द",
+      "मतली",
+      "उल्टी",
+      "भूख कम लगना"
+    ],
     "first_aid_en": "Drink ORS solution, avoid solid food until vomiting stops, rest, and consult doctor if severe.",
     "first_aid_hi": "ओआरएस घोल पिएं, उल्टी रुकने तक ठोस भोजन से बचें, आराम करें और गंभीर होने पर डॉक्टर से मिलें।",
     "prevention_en": "Eat fresh food, wash hands, avoid street food.",
@@ -1600,8 +2868,18 @@
     "condition_hi": "मुझे दस्त और बुखार है",
     "description_en": "Diarrhea with fever may indicate foodborne infection or stomach flu.",
     "description_hi": "दस्त और बुखार होना खाद्य संक्रमण या स्टमक फ्लू का संकेत हो सकता है।",
-    "symptoms_en": ["Frequent loose stools", "Fever", "Dehydration", "Abdominal cramps"],
-    "symptoms_hi": ["बार-बार पतला मल", "बुखार", "निर्जलीकरण", "पेट में मरोड़"],
+    "symptoms_en": [
+      "Frequent loose stools",
+      "Fever",
+      "Dehydration",
+      "Abdominal cramps"
+    ],
+    "symptoms_hi": [
+      "बार-बार पतला मल",
+      "बुखार",
+      "निर्जलीकरण",
+      "पेट में मरोड़"
+    ],
     "first_aid_en": "Drink ORS, stay hydrated, avoid spicy/oily food, rest.",
     "first_aid_hi": "ओआरएस पिएं, हाइड्रेटेड रहें, मसालेदार/तेल वाला खाना न खाएं, आराम करें।",
     "prevention_en": "Eat clean food, wash hands, and drink safe water.",
@@ -1614,8 +2892,18 @@
     "condition_hi": "मुझे सीने में दर्द और सांस लेने में कठिनाई है",
     "description_en": "Chest pain with shortness of breath may indicate a heart or lung emergency. This is a red flag symptom.",
     "description_hi": "सीने में दर्द और सांस लेने में कठिनाई हृदय या फेफड़ों की आपात स्थिति का संकेत हो सकता है। यह एक गंभीर लक्षण है।",
-    "symptoms_en": ["Chest discomfort", "Breathing difficulty", "Sweating", "Fatigue"],
-    "symptoms_hi": ["सीने में असहजता", "सांस लेने में कठिनाई", "पसीना आना", "थकान"],
+    "symptoms_en": [
+      "Chest discomfort",
+      "Breathing difficulty",
+      "Sweating",
+      "Fatigue"
+    ],
+    "symptoms_hi": [
+      "सीने में असहजता",
+      "सांस लेने में कठिनाई",
+      "पसीना आना",
+      "थकान"
+    ],
     "first_aid_en": "Call emergency services immediately. Keep the patient calm, loosen tight clothes, and ensure airflow.",
     "first_aid_hi": "तुरंत आपातकालीन सेवाओं को कॉल करें। रोगी को शांत रखें, तंग कपड़े ढीले करें और वेंटिलेशन सुनिश्चित करें।",
     "prevention_en": "Maintain heart health with exercise, diet, and regular checkups.",
@@ -1628,8 +2916,18 @@
     "condition_hi": "मुझे पूरे शरीर में दर्द और थकान है",
     "description_en": "Body pain with fatigue is often linked to viral infections, flu, or overexertion.",
     "description_hi": "शरीर दर्द और थकान अक्सर वायरल संक्रमण, फ्लू या अधिक मेहनत से जुड़े होते हैं।",
-    "symptoms_en": ["Muscle pain", "Weakness", "Low energy", "Headache"],
-    "symptoms_hi": ["मांसपेशियों में दर्द", "कमज़ोरी", "ऊर्जा की कमी", "सिरदर्द"],
+    "symptoms_en": [
+      "Muscle pain",
+      "Weakness",
+      "Low energy",
+      "Headache"
+    ],
+    "symptoms_hi": [
+      "मांसपेशियों में दर्द",
+      "कमज़ोरी",
+      "ऊर्जा की कमी",
+      "सिरदर्द"
+    ],
     "first_aid_en": "Take adequate rest, stay hydrated, eat light meals, and use paracetamol for relief.",
     "first_aid_hi": "पर्याप्त आराम करें, पानी पिएं, हल्का भोजन करें और राहत के लिए पैरासिटामोल लें।",
     "prevention_en": "Maintain healthy lifestyle, proper sleep, and stress management.",
@@ -1637,7 +2935,7 @@
     "disclaimer_en": "If body pain and fatigue last beyond a week, consult a doctor.",
     "disclaimer_hi": "यदि शरीर दर्द और थकान एक सप्ताह से अधिक रहे तो डॉक्टर से मिलें।"
   },
-   {
+  {
     "condition_en": "Hello",
     "condition_hi": "नमस्ते",
     "response_en": "Hi! I'm the Global Wellness assistant. How can I help you today?",
@@ -1656,45 +2954,45 @@
     "response_hi": "ख़याल रखें! अगर आपको और मदद चाहिए तो कभी भी वापस आएँ।"
   },
   {
-  "condition_en": "__fallback_1__",
-  "condition_hi": "__fallback_1__",
-  "response_en": "I can help with symptom advice, first-aid tips, and general wellness suggestions. Could you describe your symptom or question?",
-  "response_hi": "मैं लक्षणों, प्राथमिक चिकित्सा और स्वास्थ्य सुझावों में मदद कर सकता हूँ। कृपया अपना प्रश्न या लक्षण बताएँ।"
-},
-{
-  "condition_en": "__fallback_2__",
-  "condition_hi": "__fallback_2__",
-  "response_en": "Sorry, I didn't understand that. Could you rephrase or tell me if this is about a symptom, first aid, or wellness tip?",
-  "response_hi": "माफ़ कीजिए, मैं समझ नहीं पाया। क्या आप इसे दोबारा कह सकते हैं या बता सकते हैं कि यह लक्षण, प्राथमिक चिकित्सा या स्वास्थ्य सुझाव से संबंधित है?"
-},
-{
-  "condition_en": "Give me some hygiene tips",
-  "condition_hi": "स्वच्छता सुझाव",
-  "response_en": "🧼 Hygiene Tips:\n- Wash your hands with soap and water for at least 20 seconds.\n- Brush your teeth twice a day.\n- Take a bath daily and wear clean clothes.\n- Keep your surroundings clean and dispose of waste properly.\n- Cover your mouth and nose when sneezing or coughing.",
-  "response_hi": "🧼 स्वच्छता सुझाव:\n- अपने हाथों को साबुन और पानी से कम से कम 20 सेकंड तक धोएं।\n- दिन में दो बार दांत ब्रश करें।\n- रोज़ाना स्नान करें और साफ कपड़े पहनें।\n- अपने आस-पास की जगह साफ रखें और कचरा सही तरीके से फेंकें।\n- छींकते या खांसते समय अपना मुँह और नाक ढकें।"
-},
-{
-  "condition_en": "Give me wellness tips",
-  "condition_hi": "मुझे कुछ स्वच्छता संबंधी सुझाव दीजिए",
-  "response_en": "🌿 Wellness Tips:\n- Drink at least 7–8 glasses of water daily.\n- Get 7–8 hours of quality sleep every night.\n- Exercise or walk for at least 30 minutes daily.\n- Practice mindfulness or meditation for stress relief.\n- Eat a balanced diet rich in fruits and vegetables.\n- Take regular breaks from screen time.",
-  "response_hi": "🌿 स्वास्थ्य सुझाव:\n- रोज़ाना कम से कम 7–8 गिलास पानी पिएं।\n- हर रात 7–8 घंटे की अच्छी नींद लें।\n- रोज़ाना कम से कम 30 मिनट व्यायाम या पैदल चलें।\n- तनाव कम करने के लिए माइंडफुलनेस या ध्यान करें।\n- फलों और सब्जियों से भरपूर संतुलित आहार लें।\n- स्क्रीन टाइम से नियमित अंतराल पर ब्रेक लें।"
-},
-{
-  "condition_en": "What are emergency protocol",
-  "condition_hi": "आपातकालीन प्रोटोकॉल क्या हैं?",
-  "response_en": "🚨 Emergency Protocol:\n- If you or someone nearby is experiencing severe chest pain, heavy bleeding, unconsciousness, seizures, or shortness of breath — call emergency services (ambulance/108 in India) immediately.\n- Keep the person calm and safe until help arrives.\n- Do not give food, water, or medicine unless instructed by a doctor.\n- If trained, provide CPR or first-aid when necessary.\n⚠️ Remember: Always prioritize professional medical help in emergencies.",
-  "response_hi": "🚨 आपातकालीन प्रोटोकॉल:\n- यदि आप या आपके आस-पास कोई व्यक्ति तेज़ सीने में दर्द, अधिक खून बहना, बेहोशी, दौरे या सांस लेने में कठिनाई का अनुभव कर रहा है — तुरंत आपातकालीन सेवाओं (भारत में एम्बुलेंस/108) को कॉल करें।\n- मदद आने तक व्यक्ति को शांत और सुरक्षित रखें।\n- डॉक्टर की सलाह के बिना खाना, पानी या दवा न दें।\n- यदि आप प्रशिक्षित हैं, तो ज़रूरत पड़ने पर CPR या प्राथमिक चिकित्सा दें।\n⚠️ याद रखें: आपात स्थिति में हमेशा पेशेवर चिकित्सा सहायता को प्राथमिकता दें।"
-},
-{
-  "condition_en": "Call ambulance",
-  "condition_hi": "एम्बुलेंस बुलाओ",
-  "response_en": "🚑 Please call an ambulance immediately (Dial 108 in India or your local emergency number). Stay calm, keep the patient safe, and follow basic first aid until professional help arrives.",
-  "response_hi": "🚑 कृपया तुरंत एम्बुलेंस को कॉल करें (भारत में 108 डायल करें या अपने स्थानीय आपातकालीन नंबर पर कॉल करें)। शांत रहें, रोगी को सुरक्षित रखें और पेशेवर मदद आने तक प्राथमिक चिकित्सा दें।"
-},
-{
-  "condition_en": "I need emergency help",
-  "condition_hi": "मुझे आपातकालीन सहायता की आवश्यकता है",
-  "response_en": "⚠️ This seems like an emergency. Please seek immediate medical help. Dial 108 (India) or your local emergency number. Do not delay professional treatment.",
-  "response_hi": "⚠️ यह एक आपात स्थिति लगती है। कृपया तुरंत चिकित्सा सहायता लें। भारत में 108 या अपने स्थानीय आपातकालीन नंबर पर कॉल करें। पेशेवर उपचार में देर न करें।"
-}
-] 
+    "condition_en": "__fallback_1__",
+    "condition_hi": "__fallback_1__",
+    "response_en": "I can help with symptom advice, first-aid tips, and general wellness suggestions. Could you describe your symptom or question?",
+    "response_hi": "मैं लक्षणों, प्राथमिक चिकित्सा और स्वास्थ्य सुझावों में मदद कर सकता हूँ। कृपया अपना प्रश्न या लक्षण बताएँ।"
+  },
+  {
+    "condition_en": "__fallback_2__",
+    "condition_hi": "__fallback_2__",
+    "response_en": "Sorry, I didn't understand that. Could you rephrase or tell me if this is about a symptom, first aid, or wellness tip?",
+    "response_hi": "माफ़ कीजिए, मैं समझ नहीं पाया। क्या आप इसे दोबारा कह सकते हैं या बता सकते हैं कि यह लक्षण, प्राथमिक चिकित्सा या स्वास्थ्य सुझाव से संबंधित है?"
+  },
+  {
+    "condition_en": "Give me some hygiene tips",
+    "condition_hi": "स्वच्छता सुझाव",
+    "response_en": "🧼 Hygiene Tips:\n- Wash your hands with soap and water for at least 20 seconds.\n- Brush your teeth twice a day.\n- Take a bath daily and wear clean clothes.\n- Keep your surroundings clean and dispose of waste properly.\n- Cover your mouth and nose when sneezing or coughing.",
+    "response_hi": "🧼 स्वच्छता सुझाव:\n- अपने हाथों को साबुन और पानी से कम से कम 20 सेकंड तक धोएं।\n- दिन में दो बार दांत ब्रश करें।\n- रोज़ाना स्नान करें और साफ कपड़े पहनें।\n- अपने आस-पास की जगह साफ रखें और कचरा सही तरीके से फेंकें।\n- छींकते या खांसते समय अपना मुँह और नाक ढकें।"
+  },
+  {
+    "condition_en": "Give me wellness tips",
+    "condition_hi": "मुझे कुछ स्वच्छता संबंधी सुझाव दीजिए",
+    "response_en": "🌿 Wellness Tips:\n- Drink at least 7–8 glasses of water daily.\n- Get 7–8 hours of quality sleep every night.\n- Exercise or walk for at least 30 minutes daily.\n- Practice mindfulness or meditation for stress relief.\n- Eat a balanced diet rich in fruits and vegetables.\n- Take regular breaks from screen time.",
+    "response_hi": "🌿 स्वास्थ्य सुझाव:\n- रोज़ाना कम से कम 7–8 गिलास पानी पिएं।\n- हर रात 7–8 घंटे की अच्छी नींद लें।\n- रोज़ाना कम से कम 30 मिनट व्यायाम या पैदल चलें।\n- तनाव कम करने के लिए माइंडफुलनेस या ध्यान करें।\n- फलों और सब्जियों से भरपूर संतुलित आहार लें।\n- स्क्रीन टाइम से नियमित अंतराल पर ब्रेक लें।"
+  },
+  {
+    "condition_en": "What are emergency protocol",
+    "condition_hi": "आपातकालीन प्रोटोकॉल क्या हैं?",
+    "response_en": "🚨 Emergency Protocol:\n- If you or someone nearby is experiencing severe chest pain, heavy bleeding, unconsciousness, seizures, or shortness of breath — call emergency services (ambulance/108 in India) immediately.\n- Keep the person calm and safe until help arrives.\n- Do not give food, water, or medicine unless instructed by a doctor.\n- If trained, provide CPR or first-aid when necessary.\n⚠️ Remember: Always prioritize professional medical help in emergencies.",
+    "response_hi": "🚨 आपातकालीन प्रोटोकॉल:\n- यदि आप या आपके आस-पास कोई व्यक्ति तेज़ सीने में दर्द, अधिक खून बहना, बेहोशी, दौरे या सांस लेने में कठिनाई का अनुभव कर रहा है — तुरंत आपातकालीन सेवाओं (भारत में एम्बुलेंस/108) को कॉल करें।\n- मदद आने तक व्यक्ति को शांत और सुरक्षित रखें।\n- डॉक्टर की सलाह के बिना खाना, पानी या दवा न दें।\n- यदि आप प्रशिक्षित हैं, तो ज़रूरत पड़ने पर CPR या प्राथमिक चिकित्सा दें।\n⚠️ याद रखें: आपात स्थिति में हमेशा पेशेवर चिकित्सा सहायता को प्राथमिकता दें।"
+  },
+  {
+    "condition_en": "Call ambulance",
+    "condition_hi": "एम्बुलेंस बुलाओ",
+    "response_en": "🚑 Please call an ambulance immediately (Dial 108 in India or your local emergency number). Stay calm, keep the patient safe, and follow basic first aid until professional help arrives.",
+    "response_hi": "🚑 कृपया तुरंत एम्बुलेंस को कॉल करें (भारत में 108 डायल करें या अपने स्थानीय आपातकालीन नंबर पर कॉल करें)। शांत रहें, रोगी को सुरक्षित रखें और पेशेवर मदद आने तक प्राथमिक चिकित्सा दें।"
+  },
+  {
+    "condition_en": "I need emergency help",
+    "condition_hi": "मुझे आपातकालीन सहायता की आवश्यकता है",
+    "response_en": "⚠️ This seems like an emergency. Please seek immediate medical help. Dial 108 (India) or your local emergency number. Do not delay professional treatment.",
+    "response_hi": "⚠️ यह एक आपात स्थिति लगती है। कृपया तुरंत चिकित्सा सहायता लें। भारत में 108 या अपने स्थानीय आपातकालीन नंबर पर कॉल करें। पेशेवर उपचार में देर न करें।"
+  }
+]

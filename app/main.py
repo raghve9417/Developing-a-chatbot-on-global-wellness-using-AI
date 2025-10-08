@@ -5,9 +5,20 @@ from typing import Optional
 import sqlite3
 from .nlu import NLU
 
+# ---------- Global NLU ----------
 nlu = None
 
-from .database import init_db, get_conn, get_chat_history, save_chat, clear_chat_history
+# ---------- Imports ----------
+from .database import (
+    init_db,
+    get_conn,
+    get_chat_history,
+    save_chat,
+    clear_chat_history,
+    save_feedback,
+    get_feedback_stats,
+    get_failed_queries
+)
 from .schemas import UserCreate, UserLogin, Token, ProfileUpdate, ProfileOut
 from .auth import (
     hash_password,
@@ -18,9 +29,10 @@ from .auth import (
     verify_reset_token,
 )
 
-app = FastAPI(title="Global Wellness Chatbot - Auth & Profiles")
+# ---------- App Config ----------
+app = FastAPI(title="Global Wellness Chatbot - Auth, Profiles & Feedback")
 
-# Allow Streamlit frontend
+# ✅ Correct CORS setup
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],  # tighten in production
@@ -29,7 +41,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Ensure tables exist on startup
+# Initialize DB
 init_db()
 
 # ---------- DB Helpers ----------
@@ -64,17 +76,23 @@ def upsert_profile(conn: sqlite3.Connection, user_id: int, p: ProfileUpdate):
     existing = get_profile(conn, user_id)
     if existing:
         with conn:
-            conn.execute("""
+            conn.execute(
+                """
                 UPDATE profiles
                 SET age_group=?, language=?, wellness_goals=?, updated_at=CURRENT_TIMESTAMP
                 WHERE user_id=?
-            """, (p.age_group, p.language, p.wellness_goals, user_id))
+                """,
+                (p.age_group, p.language, p.wellness_goals, user_id),
+            )
     else:
         with conn:
-            conn.execute("""
+            conn.execute(
+                """
                 INSERT INTO profiles (user_id, age_group, language, wellness_goals)
                 VALUES (?, ?, ?, ?)
-            """, (user_id, p.age_group, p.language, p.wellness_goals))
+                """,
+                (user_id, p.age_group, p.language, p.wellness_goals),
+            )
 
 # ---------- Auth Dependency ----------
 def get_current_user(authorization: Optional[str] = Header(None)):
@@ -93,6 +111,14 @@ class PasswordResetRequest(BaseModel):
 class PasswordResetConfirm(BaseModel):
     token: str
     new_password: str = Field(min_length=6)
+
+# ---------- Feedback Schema ----------
+class FeedbackRequest(BaseModel):
+    chat_id: Optional[int]
+    user_email: Optional[str]
+    kb_key: Optional[str]
+    feedback: int  # 1 = 👍 , 0 = 👎
+    comment: Optional[str] = None
 
 # ---------- Routes ----------
 @app.post("/auth/signup", status_code=201)
@@ -142,15 +168,11 @@ def save_profile(update: ProfileUpdate, user=Depends(get_current_user)):
 
 @app.post("/chat")
 def chat_endpoint(payload: dict = Body(...), authorization: Optional[str] = Header(None)):
-    """
-    payload expected: {"message": "I have a headache"}
-    If user is authenticated, frontend can pass the Bearer token in Authorization header.
-    """
+    """Handles user chat requests and returns bot response."""
     text = payload.get("message") if isinstance(payload, dict) else None
     if not text:
         raise HTTPException(status_code=400, detail="Missing 'message' in body.")
 
-    # optional: decode token to attach user info
     user_email = None
     if authorization and authorization.lower().startswith("bearer "):
         token = authorization.split()[1]
@@ -158,12 +180,12 @@ def chat_endpoint(payload: dict = Body(...), authorization: Optional[str] = Head
         if decoded and decoded.get("purpose") == "access":
             user_email = decoded.get("sub")
 
-    # NLU saves chat with user_email
     result = nlu.analyze(text, user_email=user_email)
     return result
 
 @app.get("/history")
 def history(limit: int = 50, user=Depends(get_current_user)):
+    """Fetch chat history for logged-in user."""
     conn = get_conn()
     u = get_user_by_email(conn, user["sub"])
     history = get_chat_history(limit=limit, user_email=u["email"])
@@ -171,13 +193,69 @@ def history(limit: int = 50, user=Depends(get_current_user)):
 
 @app.delete("/history")
 def clear_history(user=Depends(get_current_user)):
+    """Delete user chat history."""
     deleted = clear_chat_history(user_email=user["sub"])
     return {"deleted": deleted}
 
+# ---------- Feedback Endpoints ----------
+@app.post("/feedback")
+def submit_feedback(req: FeedbackRequest, authorization: Optional[str] = Header(None)):
+    """Save thumbs-up / thumbs-down feedback (comment optional)."""
+    try:
+        # ✅ Get user_email from token if not provided
+        user_email = req.user_email
+        if not user_email and authorization and authorization.lower().startswith("bearer "):
+            token = authorization.split()[1]
+            decoded = decode_token(token)
+            if decoded and decoded.get("purpose") == "access":
+                user_email = decoded.get("sub")
+
+        feedback_id = save_feedback(
+            chat_id=req.chat_id,
+            user_email=user_email,
+            kb_key=req.kb_key,
+            feedback=req.feedback,
+            comment=req.comment,
+        )
+        return {"status": "success", "feedback_id": feedback_id}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Failed to save feedback: {e}")
+
+@app.get("/admin/feedback-stats")
+def feedback_stats():
+    """Admin: Get 7-day feedback summary for analytics dashboard."""
+    try:
+        data = get_feedback_stats(days=7)
+        return {"status": "ok", "data": data}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.get("/admin/failed-queries")
+def failed_queries(limit: int = 50):
+    """Admin: Get recent user queries with no KB match."""
+    try:
+        data = get_failed_queries(limit)
+        return {"status": "ok", "data": data}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+# ---------- 🔁 NEW: KB Reload Endpoint ----------
+@app.post("/admin/reload-kb")
+def reload_kb_endpoint():
+    """Force reload of the Knowledge Base (used by Admin Dashboard after KB edits)."""
+    global nlu
+    try:
+        if nlu is None:
+            raise HTTPException(status_code=500, detail="NLU not initialized.")
+        nlu.reload_kb()
+        return {"status": "ok", "message": "Knowledge Base reloaded successfully."}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Failed to reload KB: {e}")
+
+# ---------- Startup ----------
 @app.on_event("startup")
 def startup_event():
     global nlu
-    # Loads model once at server start (this can take a few seconds)
     nlu = NLU()
 
 # ---------- Forgot Password Flow ----------

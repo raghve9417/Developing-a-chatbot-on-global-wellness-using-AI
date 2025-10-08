@@ -4,8 +4,6 @@ import re
 import os
 import unicodedata
 from difflib import get_close_matches
-
-# transformers
 from transformers import pipeline
 import torch
 
@@ -28,49 +26,76 @@ class NLU:
         try:
             self.clf = pipeline("zero-shot-classification", model=preferred, device=self.device)
         except Exception:
+            # fallback model
             self.clf = pipeline("zero-shot-classification", model="facebook/bart-large-mnli", device=self.device)
 
-        # Candidate intents (for logging/analytics)
-        self.intents = [
-            "ask_about_symptom",
-            "greet",
-            "goodbye",
-            "thank_you",
-            "other"
-        ]
+        self.intents = ["ask_about_symptom", "greet", "goodbye", "thank_you", "other"]
 
-        # Load Knowledge Base
+        # Load Knowledge Base (and build normalized symptom list + patterns)
         self.kb = HealthKB()
+        self._build_symptom_index()
 
-        # Symptom/entity list (from JSON)
-        self.symptoms = self.kb.all_conditions()
+    def _build_symptom_index(self):
+        """Build normalized symptom list + compiled regex patterns (matches against normalized input)."""
+        # raw conditions from KB (could be en + hi phrases)
+        raw_conditions = self.kb.all_conditions() or []
+        # normalize each condition for consistent matching
+        self.symptoms = [normalize_text(s) for s in raw_conditions]
+        # mapping normalized -> original (first occurrence)
+        self._norm_to_raw = {}
+        for raw, norm in zip(raw_conditions, self.symptoms):
+            if norm not in self._norm_to_raw:
+                self._norm_to_raw[norm] = raw
+
+        # compile patterns using the normalized text and match against the normalized user input
+        # avoid \b since it does not behave consistently with Devanagari; simple substring/escape is used
         self.symptom_patterns = [re.compile(re.escape(s), flags=re.I) for s in self.symptoms]
 
+    def reload_kb(self):
+        """Reload Knowledge Base from disk and rebuild indexes (call this after admin KB edits)."""
+        self.kb = HealthKB()
+        self._build_symptom_index()
+        print("[NLU] Knowledge Base reloaded and symptom index rebuilt.")
+
     def extract_entities(self, text: str) -> List[str]:
-        """Detect entities (conditions, greetings, etc.) from text by matching JSON keys + fuzzy match."""
+        """
+        Detect entities (conditions, greetings, etc.) by:
+         - direct KB lookup of the full (normalized) utterance
+         - substring / regex matching of normalized KB phrases against normalized input
+         - fuzzy matching fallback
+        Returns a list of normalized KB keys (matching how KB lookup expects them).
+        """
         text = text or ""
         norm_text = normalize_text(text)
-        found = []
+        found: List[str] = []
 
-        # ✅ Direct KB lookup
+        # 1) direct KB lookup for whole utterance (use normalized text)
+        # HealthKB.get_entry expects normalized keys (kb_loader should have normalized them)
         if self.kb.get_entry(norm_text):
             found.append(norm_text)
 
-        # ✅ Regex search
-        for pat, name in zip(self.symptom_patterns, self.symptoms):
-            if pat.search(text):
-                found.append(name)
+        # 2) substring/regex search against normalized input
+        # iterate compiled patterns linked to normalized symptom strings
+        for pat, norm_sym in zip(self.symptom_patterns, self.symptoms):
+            if pat.search(norm_text):
+                found.append(norm_sym)
 
-        # ✅ Fuzzy matching if nothing found
-        if not found:
-            close = get_close_matches(norm_text, self.kb.all_conditions(), n=1, cutoff=0.8)
+        # 3) fuzzy match (only if nothing found) - helpful for small typos
+        if not found and norm_text:
+            # use the normalized symptom list
+            close = get_close_matches(norm_text, self.symptoms, n=1, cutoff=0.7)
             if close:
                 found.append(close[0])
 
-        return list(set(found))  # remove duplicates
+        # ensure unique and keep order
+        unique_found = []
+        for f in found:
+            if f not in unique_found:
+                unique_found.append(f)
+        return unique_found
 
     def classify_intent(self, text: str) -> Dict[str, Any]:
-        """Classify high-level intent (for logging/analytics)."""
+        """Classify high-level intent (for logging/analytics). Non-blocking — returns default on failure."""
         try:
             res = self.clf(text, self.intents, multi_label=False)
             return {"intent": res["labels"][0], "score": float(res["scores"][0])}
@@ -79,24 +104,27 @@ class NLU:
 
     def build_response(self, entities: List[str], lang: str) -> Dict[str, Any]:
         """
-        Build response directly from KB.
-        Supports both health conditions and direct responses (greetings/thanks/fallbacks).
+        Build response from KB.
+        - entities: list of normalized kb keys (strings)
+        - lang: "en" or "hi"
+        Returns: {"text": ..., "kb_key": <matched normalized key or None>}
         """
         kb_key = None
 
         if entities:
             parts = []
-            for ent in entities:
-                entry = self.kb.get_entry(ent, lang=lang)
+            for ent_norm in entities:
+                # fetch entry using normalized key (kb_loader stores lookup keys normalized)
+                entry = self.kb.get_entry(ent_norm, lang=lang)
                 if entry:
-                    kb_key = ent
-                    # Case 1: Greeting/thanks/fallback → direct response
+                    kb_key = ent_norm
+                    # direct small responses (greeting / emergency / fallback-like entries) stored as response_{lang}
                     if entry.get(f"response_{lang}"):
                         parts.append(entry.get(f"response_{lang}"))
-                    # Case 2: Health condition → detailed structured answer
                     else:
+                        # structured health condition response
                         parts.append(
-                            f"**{entry.get(f'condition_{lang}') or ent}**\n\n"
+                            f"**{entry.get(f'condition_{lang}') or self._norm_to_raw.get(ent_norm) or ent_norm}**\n\n"
                             f"**Description:** {entry.get(f'description_{lang}', '')}\n\n"
                             f"**Symptoms:** {', '.join(entry.get(f'symptoms_{lang}', []))}\n\n"
                             f"**First Aid:** {entry.get(f'first_aid_{lang}', '')}\n\n"
@@ -104,15 +132,21 @@ class NLU:
                             f"**Note:** {entry.get(f'disclaimer_{lang}', '')}"
                         )
                 else:
-                    parts.append(f"I found {ent}, but I don’t have detailed info. Please consult a doctor if needed.")
+                    # Entity string looked like a KB key but no entry found (unlikely) -> safe fallback text
+                    parts.append(f"I found '{ent_norm}', but I don’t have detailed info. Please consult a healthcare professional if needed.")
             return {"text": "\n\n---\n\n".join(parts), "kb_key": kb_key}
 
-        # If no entity found → fallback 1 from KB
-        fallback_entry = self.kb.get_entry("__fallback_1__", lang=lang)
-        return {"text": fallback_entry.get(f"response_{lang}", "Sorry, I didn’t understand."), "kb_key": "__fallback_1__"}
+        # No entities found -> use fallback response from KB but mark as failed query by returning kb_key=None
+        fallback_entry = self.kb.get_entry("__fallback_1__")
+        if fallback_entry:
+            fallback_msg = fallback_entry.get(f"response_{lang}", "Sorry, I didn’t understand your query.")
+        else:
+            fallback_msg = "Sorry, I didn’t understand your query."
+        # kb_key None => saved as failed query for later analysis
+        return {"text": fallback_msg, "kb_key": None}
 
     def analyze(self, text: str, user_email: Optional[str] = None) -> Dict[str, Any]:
-        """Analyze input, detect intent + entities, fetch KB response."""
+        """Analyze input, detect intent + entities, fetch KB response, and persist the chat."""
         text = (text or "").strip()
         if not text:
             return {"error": "No text provided."}
@@ -120,31 +154,29 @@ class NLU:
         # Auto-detect language
         lang = self.kb.detect_lang(text)
 
-        # Step 1: Intent classification (for logging/analytics)
+        # Intent classification (used for analytics; not required for KB lookup)
         intent_res = self.classify_intent(text)
 
-        # Step 2: Entity extraction
+        # Entity extraction (returns normalized KB keys)
         entities = self.extract_entities(text)
 
-        # Step 3: Build response from KB
+        # Build response from KB (kb_key will be normalized key or None)
         response_obj = self.build_response(entities, lang)
-
         response_text = response_obj["text"]
         kb_key = response_obj["kb_key"]
 
-        # ✅ Save into SQLite with language + kb_key
-        if user_email:
-            try:
-                save_chat(
-                    user_message=text,
-                    bot_response=response_text,
-                    user_email=user_email,
-                    metadata={"intent_score": intent_res.get("score")},
-                    language=lang,
-                    kb_key=kb_key
-                )
-            except Exception as e:
-                print(f"[DB ERROR] Could not save conversation: {e}")
+        # Save chat (kb_key None means failed query)
+        try:
+            save_chat(
+                user_message=text,
+                bot_response=response_text,
+                user_email=user_email,
+                metadata={"intent": intent_res.get("intent"), "intent_score": intent_res.get("score")},
+                language=lang,
+                kb_key=kb_key,
+            )
+        except Exception as e:
+            print(f"[DB ERROR] Could not save chat: {e}")
 
         return {
             "message": text,
@@ -153,5 +185,5 @@ class NLU:
             "entities": entities,
             "response": response_text,
             "kb_key": kb_key,
-            "language": lang
+            "language": lang,
         }
